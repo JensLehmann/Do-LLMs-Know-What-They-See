@@ -1,0 +1,4166 @@
+{
+  "status": "complete",
+  "completed_utc": "2026-11-07T08:32:47.496780+00:00",
+  "scope": {
+    "observations": 31072,
+    "access_models": [
+      "original",
+      "run-00",
+      "run-01",
+      "run-02",
+      "run-03",
+      "run-04",
+      "run-05"
+    ],
+    "access_responses": 18144,
+    "paired_models": [
+      "original",
+      "run-00",
+      "run-02",
+      "run-05"
+    ],
+    "paired_responses": 12928,
+    "paired_token_cap": 4096,
+    "controlled_facts": 96,
+    "relations": 16,
+    "ordinary_facts": 32,
+    "draws": 5000
+  },
+  "access_f16": {
+    "baseline_plain": {
+      "value_sum": 156.0,
+      "available": 192.0,
+      "scheduled": 192.0,
+      "unknown": 0.0,
+      "conditional": {
+        "estimate": 0.8125,
+        "percentile_95": [
+          0.7175055641157336,
+          0.8934089850167978
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "confirmed_fraction": {
+        "estimate": 0.8125,
+        "percentile_95": [
+          0.7175055641157336,
+          0.8934089850167978
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper_bound": {
+        "estimate": 0.8125,
+        "percentile_95": [
+          0.7175055641157336,
+          0.8934089850167978
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "uncertainty_scope": "crossed units and six runs"
+    },
+    "labeled_after_letter": {
+      "value_sum": 45.0,
+      "available": 192.0,
+      "scheduled": 192.0,
+      "unknown": 0.0,
+      "conditional": {
+        "estimate": 0.234375,
+        "percentile_95": [
+          0.14285714285714285,
+          0.3385416666666667
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "confirmed_fraction": {
+        "estimate": 0.234375,
+        "percentile_95": [
+          0.14285714285714285,
+          0.3385416666666667
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper_bound": {
+        "estimate": 0.234375,
+        "percentile_95": [
+          0.14285714285714285,
+          0.3385416666666667
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "uncertainty_scope": "crossed units and six runs"
+    },
+    "own_plain_then_choice": {
+      "value_sum": 158.0,
+      "available": 192.0,
+      "scheduled": 192.0,
+      "unknown": 0.0,
+      "conditional": {
+        "estimate": 0.8229166666666666,
+        "percentile_95": [
+          0.7333333333333333,
+          0.8990011850347044
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "confirmed_fraction": {
+        "estimate": 0.8229166666666666,
+        "percentile_95": [
+          0.7333333333333333,
+          0.8990011850347044
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper_bound": {
+        "estimate": 0.8229166666666666,
+        "percentile_95": [
+          0.7333333333333333,
+          0.8990011850347044
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "uncertainty_scope": "crossed units and six runs"
+    },
+    "supplied_name": {
+      "value_sum": 192.0,
+      "available": 192.0,
+      "scheduled": 192.0,
+      "unknown": 0.0,
+      "conditional": {
+        "estimate": 1.0,
+        "percentile_95": [
+          1.0,
+          1.0
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": true,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "confirmed_fraction": {
+        "estimate": 1.0,
+        "percentile_95": [
+          1.0,
+          1.0
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": true,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper_bound": {
+        "estimate": 1.0,
+        "percentile_95": [
+          1.0,
+          1.0
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": true,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "uncertainty_scope": "crossed units and six runs"
+    }
+  },
+  "answer_first_minus_direct_f16": {
+    "conditional": {
+      "estimate": 0.5885416666666666,
+      "percentile_95": [
+        0.4814814814814815,
+        0.6913597883597883
+      ],
+      "draws": 5000,
+      "undefined_draws": 0,
+      "degenerate_empirical_interval": false,
+      "interpretation": "pointwise descriptive interval; no equivalence test"
+    },
+    "lower": {
+      "estimate": 0.5885416666666666,
+      "percentile_95": [
+        0.4814814814814815,
+        0.6913597883597883
+      ],
+      "draws": 5000,
+      "undefined_draws": 0,
+      "degenerate_empirical_interval": false,
+      "interpretation": "pointwise descriptive interval; no equivalence test"
+    },
+    "upper": {
+      "estimate": 0.5885416666666666,
+      "percentile_95": [
+        0.4814814814814815,
+        0.6913597883597883
+      ],
+      "draws": 5000,
+      "undefined_draws": 0,
+      "degenerate_empirical_interval": false,
+      "interpretation": "pointwise descriptive interval; no equivalence test"
+    }
+  },
+  "ordinary_mc": {
+    "original": {
+      "answer_then_choice": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_plain": {
+        "value_sum": 0.0,
+        "available": 6.0,
+        "scheduled": 32.0,
+        "unknown": 26.0,
+        "conditional": {
+          "estimate": 0.0,
+          "percentile_95": null,
+          "draws": 5000,
+          "undefined_draws": 5,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.0,
+          "percentile_95": [
+            0.0,
+            0.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.8125,
+          "percentile_95": [
+            0.6875,
+            0.9375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_both": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_repeat_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "supplied_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      }
+    },
+    "run-00": {
+      "answer_then_choice": {
+        "value_sum": 27.0,
+        "available": 27.0,
+        "scheduled": 32.0,
+        "unknown": 5.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.84375,
+          "percentile_95": [
+            0.71875,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_name": {
+        "value_sum": 31.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_plain": {
+        "value_sum": 2.0,
+        "available": 22.0,
+        "scheduled": 32.0,
+        "unknown": 10.0,
+        "conditional": {
+          "estimate": 0.09090909090909091,
+          "percentile_95": [
+            0.0,
+            0.2222222222222222
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.0625,
+          "percentile_95": [
+            0.0,
+            0.15625
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.375,
+          "percentile_95": [
+            0.21875,
+            0.53125
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_both": {
+        "value_sum": 27.0,
+        "available": 27.0,
+        "scheduled": 32.0,
+        "unknown": 5.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.84375,
+          "percentile_95": [
+            0.71875,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_letter": {
+        "value_sum": 27.0,
+        "available": 27.0,
+        "scheduled": 32.0,
+        "unknown": 5.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.84375,
+          "percentile_95": [
+            0.71875,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_name": {
+        "value_sum": 27.0,
+        "available": 27.0,
+        "scheduled": 32.0,
+        "unknown": 5.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.84375,
+          "percentile_95": [
+            0.71875,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_repeat_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "supplied_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      }
+    },
+    "run-01": {
+      "answer_then_choice": {
+        "value_sum": 28.0,
+        "available": 29.0,
+        "scheduled": 32.0,
+        "unknown": 3.0,
+        "conditional": {
+          "estimate": 0.9655172413793104,
+          "percentile_95": [
+            0.896551724137931,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.875,
+          "percentile_95": [
+            0.75,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_name": {
+        "value_sum": 29.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 0.90625,
+          "percentile_95": [
+            0.8125,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.90625,
+          "percentile_95": [
+            0.8125,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.90625,
+          "percentile_95": [
+            0.8125,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_plain": {
+        "value_sum": 1.0,
+        "available": 18.0,
+        "scheduled": 32.0,
+        "unknown": 14.0,
+        "conditional": {
+          "estimate": 0.05555555555555555,
+          "percentile_95": [
+            0.0,
+            0.17647058823529413
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.03125,
+          "percentile_95": [
+            0.0,
+            0.09375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.46875,
+          "percentile_95": [
+            0.3125,
+            0.625
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_both": {
+        "value_sum": 28.0,
+        "available": 29.0,
+        "scheduled": 32.0,
+        "unknown": 3.0,
+        "conditional": {
+          "estimate": 0.9655172413793104,
+          "percentile_95": [
+            0.896551724137931,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.875,
+          "percentile_95": [
+            0.75,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_letter": {
+        "value_sum": 28.0,
+        "available": 29.0,
+        "scheduled": 32.0,
+        "unknown": 3.0,
+        "conditional": {
+          "estimate": 0.9655172413793104,
+          "percentile_95": [
+            0.896551724137931,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.875,
+          "percentile_95": [
+            0.75,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_name": {
+        "value_sum": 28.0,
+        "available": 29.0,
+        "scheduled": 32.0,
+        "unknown": 3.0,
+        "conditional": {
+          "estimate": 0.9655172413793104,
+          "percentile_95": [
+            0.896551724137931,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.875,
+          "percentile_95": [
+            0.75,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_repeat_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "supplied_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      }
+    },
+    "run-02": {
+      "answer_then_choice": {
+        "value_sum": 20.0,
+        "available": 26.0,
+        "scheduled": 32.0,
+        "unknown": 6.0,
+        "conditional": {
+          "estimate": 0.7692307692307693,
+          "percentile_95": [
+            0.6296296296296297,
+            0.9090909090909091
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.625,
+          "percentile_95": [
+            0.46875,
+            0.75
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.8125,
+          "percentile_95": [
+            0.6875,
+            0.9375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_name": {
+        "value_sum": 27.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 0.84375,
+          "percentile_95": [
+            0.71875,
+            0.9375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.84375,
+          "percentile_95": [
+            0.71875,
+            0.9375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.84375,
+          "percentile_95": [
+            0.71875,
+            0.9375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_plain": {
+        "value_sum": 4.0,
+        "available": 21.0,
+        "scheduled": 32.0,
+        "unknown": 11.0,
+        "conditional": {
+          "estimate": 0.19047619047619047,
+          "percentile_95": [
+            0.05,
+            0.35
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.125,
+          "percentile_95": [
+            0.03125,
+            0.25
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.46875,
+          "percentile_95": [
+            0.3125,
+            0.625
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_both": {
+        "value_sum": 20.0,
+        "available": 26.0,
+        "scheduled": 32.0,
+        "unknown": 6.0,
+        "conditional": {
+          "estimate": 0.7692307692307693,
+          "percentile_95": [
+            0.6296296296296297,
+            0.9090909090909091
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.625,
+          "percentile_95": [
+            0.46875,
+            0.75
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.8125,
+          "percentile_95": [
+            0.6875,
+            0.9375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_letter": {
+        "value_sum": 20.0,
+        "available": 26.0,
+        "scheduled": 32.0,
+        "unknown": 6.0,
+        "conditional": {
+          "estimate": 0.7692307692307693,
+          "percentile_95": [
+            0.6296296296296297,
+            0.9090909090909091
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.625,
+          "percentile_95": [
+            0.46875,
+            0.75
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.8125,
+          "percentile_95": [
+            0.6875,
+            0.9375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_name": {
+        "value_sum": 20.0,
+        "available": 26.0,
+        "scheduled": 32.0,
+        "unknown": 6.0,
+        "conditional": {
+          "estimate": 0.7692307692307693,
+          "percentile_95": [
+            0.6296296296296297,
+            0.9090909090909091
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.625,
+          "percentile_95": [
+            0.46875,
+            0.75
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.8125,
+          "percentile_95": [
+            0.6875,
+            0.9375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_repeat_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "supplied_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      }
+    },
+    "run-03": {
+      "answer_then_choice": {
+        "value_sum": 15.0,
+        "available": 30.0,
+        "scheduled": 32.0,
+        "unknown": 2.0,
+        "conditional": {
+          "estimate": 0.5,
+          "percentile_95": [
+            0.36666666666666664,
+            0.625
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.46875,
+          "percentile_95": [
+            0.34375,
+            0.59375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.53125,
+          "percentile_95": [
+            0.40625,
+            0.65625
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_name": {
+        "value_sum": 30.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 0.9375,
+          "percentile_95": [
+            0.84375,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.9375,
+          "percentile_95": [
+            0.84375,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.9375,
+          "percentile_95": [
+            0.84375,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_plain": {
+        "value_sum": 3.0,
+        "available": 22.0,
+        "scheduled": 32.0,
+        "unknown": 10.0,
+        "conditional": {
+          "estimate": 0.13636363636363635,
+          "percentile_95": [
+            0.0,
+            0.28
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.09375,
+          "percentile_95": [
+            0.0,
+            0.1875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.40625,
+          "percentile_95": [
+            0.25,
+            0.5625
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_both": {
+        "value_sum": 15.0,
+        "available": 30.0,
+        "scheduled": 32.0,
+        "unknown": 2.0,
+        "conditional": {
+          "estimate": 0.5,
+          "percentile_95": [
+            0.36666666666666664,
+            0.625
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.46875,
+          "percentile_95": [
+            0.34375,
+            0.59375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.53125,
+          "percentile_95": [
+            0.40625,
+            0.65625
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_letter": {
+        "value_sum": 15.0,
+        "available": 30.0,
+        "scheduled": 32.0,
+        "unknown": 2.0,
+        "conditional": {
+          "estimate": 0.5,
+          "percentile_95": [
+            0.36666666666666664,
+            0.625
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.46875,
+          "percentile_95": [
+            0.34375,
+            0.59375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.53125,
+          "percentile_95": [
+            0.40625,
+            0.65625
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_name": {
+        "value_sum": 15.0,
+        "available": 30.0,
+        "scheduled": 32.0,
+        "unknown": 2.0,
+        "conditional": {
+          "estimate": 0.5,
+          "percentile_95": [
+            0.36666666666666664,
+            0.625
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.46875,
+          "percentile_95": [
+            0.34375,
+            0.59375
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.53125,
+          "percentile_95": [
+            0.40625,
+            0.65625
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_repeat_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "supplied_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      }
+    },
+    "run-04": {
+      "answer_then_choice": {
+        "value_sum": 27.0,
+        "available": 31.0,
+        "scheduled": 32.0,
+        "unknown": 1.0,
+        "conditional": {
+          "estimate": 0.8709677419354839,
+          "percentile_95": [
+            0.75,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.84375,
+          "percentile_95": [
+            0.71875,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.875,
+          "percentile_95": [
+            0.75,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_name": {
+        "value_sum": 29.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 0.90625,
+          "percentile_95": [
+            0.8125,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.90625,
+          "percentile_95": [
+            0.8125,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.90625,
+          "percentile_95": [
+            0.8125,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_plain": {
+        "value_sum": 3.0,
+        "available": 17.0,
+        "scheduled": 32.0,
+        "unknown": 15.0,
+        "conditional": {
+          "estimate": 0.17647058823529413,
+          "percentile_95": [
+            0.0,
+            0.38461538461538464
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.09375,
+          "percentile_95": [
+            0.0,
+            0.1875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.5625,
+          "percentile_95": [
+            0.40625,
+            0.71875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_both": {
+        "value_sum": 27.0,
+        "available": 31.0,
+        "scheduled": 32.0,
+        "unknown": 1.0,
+        "conditional": {
+          "estimate": 0.8709677419354839,
+          "percentile_95": [
+            0.75,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.84375,
+          "percentile_95": [
+            0.71875,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.875,
+          "percentile_95": [
+            0.75,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_letter": {
+        "value_sum": 27.0,
+        "available": 31.0,
+        "scheduled": 32.0,
+        "unknown": 1.0,
+        "conditional": {
+          "estimate": 0.8709677419354839,
+          "percentile_95": [
+            0.75,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.84375,
+          "percentile_95": [
+            0.71875,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.875,
+          "percentile_95": [
+            0.75,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_name": {
+        "value_sum": 27.0,
+        "available": 31.0,
+        "scheduled": 32.0,
+        "unknown": 1.0,
+        "conditional": {
+          "estimate": 0.8709677419354839,
+          "percentile_95": [
+            0.75,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.84375,
+          "percentile_95": [
+            0.71875,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.875,
+          "percentile_95": [
+            0.75,
+            0.96875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_letter": {
+        "value_sum": 31.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_name": {
+        "value_sum": 31.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_repeat_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "supplied_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      }
+    },
+    "run-05": {
+      "answer_then_choice": {
+        "value_sum": 31.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_name": {
+        "value_sum": 29.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 0.90625,
+          "percentile_95": [
+            0.8125,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.90625,
+          "percentile_95": [
+            0.8125,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.90625,
+          "percentile_95": [
+            0.8125,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "baseline_plain": {
+        "value_sum": 3.0,
+        "available": 24.0,
+        "scheduled": 32.0,
+        "unknown": 8.0,
+        "conditional": {
+          "estimate": 0.125,
+          "percentile_95": [
+            0.0,
+            0.25925925925925924
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.09375,
+          "percentile_95": [
+            0.0,
+            0.1875
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.34375,
+          "percentile_95": [
+            0.1875,
+            0.5
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_both": {
+        "value_sum": 31.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "composition_name": {
+        "value_sum": 31.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_after_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_before_name": {
+        "value_sum": 31.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 0.96875,
+          "percentile_95": [
+            0.90625,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": false,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "labeled_repeat_letter": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      },
+      "supplied_name": {
+        "value_sum": 32.0,
+        "available": 32.0,
+        "scheduled": 32.0,
+        "unknown": 0.0,
+        "conditional": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "confirmed_fraction": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "upper_bound": {
+          "estimate": 1.0,
+          "percentile_95": [
+            1.0,
+            1.0
+          ],
+          "draws": 5000,
+          "undefined_draws": 0,
+          "degenerate_empirical_interval": true,
+          "interpretation": "pointwise descriptive interval; no equivalence test"
+        },
+        "uncertainty_scope": "units conditional on fixed checkpoints"
+      }
+    }
+  },
+  "matched_nonthinking_familiarity": {
+    "F0": {
+      "value_sum": 65.25,
+      "available": 576.0,
+      "scheduled": 576.0,
+      "unknown": 0.0,
+      "conditional": {
+        "estimate": 0.11328125,
+        "percentile_95": [
+          0.0920138888888889,
+          0.13541666666666666
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "confirmed_fraction": {
+        "estimate": 0.11328125,
+        "percentile_95": [
+          0.0920138888888889,
+          0.13541666666666666
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper_bound": {
+        "estimate": 0.11328125,
+        "percentile_95": [
+          0.0920138888888889,
+          0.13541666666666666
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "uncertainty_scope": "units conditional on fixed checkpoints"
+    },
+    "F4": {
+      "value_sum": 63.5,
+      "available": 576.0,
+      "scheduled": 576.0,
+      "unknown": 0.0,
+      "conditional": {
+        "estimate": 0.11024305555555555,
+        "percentile_95": [
+          0.09071180555555555,
+          0.1306423611111111
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "confirmed_fraction": {
+        "estimate": 0.11024305555555555,
+        "percentile_95": [
+          0.09071180555555555,
+          0.1306423611111111
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper_bound": {
+        "estimate": 0.11024305555555555,
+        "percentile_95": [
+          0.09071180555555555,
+          0.1306423611111111
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "uncertainty_scope": "units conditional on fixed checkpoints"
+    },
+    "F16": {
+      "value_sum": 61.5,
+      "available": 576.0,
+      "scheduled": 576.0,
+      "unknown": 0.0,
+      "conditional": {
+        "estimate": 0.10677083333333333,
+        "percentile_95": [
+          0.08854166666666667,
+          0.125
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "confirmed_fraction": {
+        "estimate": 0.10677083333333333,
+        "percentile_95": [
+          0.08854166666666667,
+          0.125
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper_bound": {
+        "estimate": 0.10677083333333333,
+        "percentile_95": [
+          0.08854166666666667,
+          0.125
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "uncertainty_scope": "units conditional on fixed checkpoints"
+    }
+  },
+  "matched_nonthinking_familiarity_contrasts": {
+    "familiarity:F16_minus_F0": {
+      "conditional": {
+        "estimate": -0.006510416666666671,
+        "percentile_95": [
+          -0.022135416666666657,
+          0.0078125
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "lower": {
+        "estimate": -0.006510416666666671,
+        "percentile_95": [
+          -0.022135416666666657,
+          0.0078125
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper": {
+        "estimate": -0.006510416666666671,
+        "percentile_95": [
+          -0.022135416666666657,
+          0.0078125
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      }
+    },
+    "familiarity:F16_minus_F4": {
+      "conditional": {
+        "estimate": -0.0034722222222222238,
+        "percentile_95": [
+          -0.015190972222222224,
+          0.008246527777777776
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "lower": {
+        "estimate": -0.0034722222222222238,
+        "percentile_95": [
+          -0.015190972222222224,
+          0.008246527777777776
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper": {
+        "estimate": -0.0034722222222222238,
+        "percentile_95": [
+          -0.015190972222222224,
+          0.008246527777777776
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      }
+    },
+    "familiarity:M256_minus_M64_over_F4_F16": {
+      "conditional": {
+        "estimate": 0.010416666666666671,
+        "percentile_95": [
+          0.0,
+          0.021267361111111105
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "lower": {
+        "estimate": 0.010416666666666671,
+        "percentile_95": [
+          0.0,
+          0.021267361111111105
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper": {
+        "estimate": 0.010416666666666671,
+        "percentile_95": [
+          0.0,
+          0.021267361111111105
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      }
+    }
+  },
+  "thinking_familiarity": {
+    "F0": {
+      "value_sum": 8.75,
+      "available": 76.0,
+      "scheduled": 576.0,
+      "unknown": 500.0,
+      "conditional": {
+        "estimate": 0.11513157894736842,
+        "percentile_95": [
+          0.0652145606884058,
+          0.16776315789473684
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "confirmed_fraction": {
+        "estimate": 0.015190972222222222,
+        "percentile_95": [
+          0.007378472222222222,
+          0.023871527777777776
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper_bound": {
+        "estimate": 0.8832465277777778,
+        "percentile_95": [
+          0.8415798611111112,
+          0.9227539062499999
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "uncertainty_scope": "units conditional on fixed checkpoints"
+    },
+    "F4": {
+      "value_sum": 4.25,
+      "available": 61.0,
+      "scheduled": 576.0,
+      "unknown": 515.0,
+      "conditional": {
+        "estimate": 0.06967213114754098,
+        "percentile_95": [
+          0.01983543417366947,
+          0.12890625
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "confirmed_fraction": {
+        "estimate": 0.007378472222222222,
+        "percentile_95": [
+          0.001736111111111111,
+          0.014322916666666666
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper_bound": {
+        "estimate": 0.9014756944444444,
+        "percentile_95": [
+          0.8645833333333334,
+          0.9353407118055554
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "uncertainty_scope": "units conditional on fixed checkpoints"
+    },
+    "F16": {
+      "value_sum": 7.0,
+      "available": 63.0,
+      "scheduled": 576.0,
+      "unknown": 513.0,
+      "conditional": {
+        "estimate": 0.1111111111111111,
+        "percentile_95": [
+          0.06562371926229509,
+          0.15726179808841093
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "confirmed_fraction": {
+        "estimate": 0.012152777777777778,
+        "percentile_95": [
+          0.005642361111111111,
+          0.019097222222222224
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper_bound": {
+        "estimate": 0.9027777777777778,
+        "percentile_95": [
+          0.8676215277777778,
+          0.9357747395833331
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "uncertainty_scope": "units conditional on fixed checkpoints"
+    }
+  },
+  "thinking_familiarity_contrasts": {
+    "familiarity:F16_minus_F0": {
+      "conditional": {
+        "estimate": -0.004020467836257313,
+        "percentile_95": [
+          -0.0743096969970784,
+          0.0647692272871723
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "lower": {
+        "estimate": -0.87109375,
+        "percentile_95": [
+          -0.9092990451388888,
+          -0.830295138888889
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper": {
+        "estimate": 0.8875868055555556,
+        "percentile_95": [
+          0.8532877604166667,
+          0.9201388888888888
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      }
+    },
+    "familiarity:F16_minus_F4": {
+      "conditional": {
+        "estimate": 0.04143897996357013,
+        "percentile_95": [
+          -0.03439977437090318,
+          0.10982151238154836
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "lower": {
+        "estimate": -0.8893229166666666,
+        "percentile_95": [
+          -0.9227430555555555,
+          -0.8532986111111112
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper": {
+        "estimate": 0.8953993055555556,
+        "percentile_95": [
+          0.8611111111111112,
+          0.9283854166666666
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      }
+    },
+    "familiarity:M256_minus_M64_over_F4_F16": {
+      "conditional": {
+        "estimate": -0.027048319327731093,
+        "percentile_95": [
+          -0.09643207650156257,
+          0.04656884628851541
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "lower": {
+        "estimate": -0.88671875,
+        "percentile_95": [
+          -0.9223198784722222,
+          -0.8485243055555556
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      },
+      "upper": {
+        "estimate": 0.8980034722222222,
+        "percentile_95": [
+          0.8645833333333333,
+          0.9288194444444445
+        ],
+        "draws": 5000,
+        "undefined_draws": 0,
+        "degenerate_empirical_interval": false,
+        "interpretation": "pointwise descriptive interval; no equivalence test"
+      }
+    }
+  },
+  "response_status_counts": {
+    "legacy/original": {
+      "completed": 2481,
+      "truncated": 111
+    },
+    "legacy/run-00": {
+      "completed": 2554,
+      "truncated": 38
+    },
+    "legacy/run-01": {
+      "completed": 2462,
+      "truncated": 130
+    },
+    "legacy/run-02": {
+      "completed": 2490,
+      "truncated": 102
+    },
+    "legacy/run-03": {
+      "completed": 2444,
+      "truncated": 148
+    },
+    "legacy/run-04": {
+      "completed": 2470,
+      "truncated": 122
+    },
+    "legacy/run-05": {
+      "completed": 2581,
+      "truncated": 11
+    },
+    "nonthinking_long/original": {
+      "completed": 1616
+    },
+    "nonthinking_long/run-00": {
+      "completed": 1608,
+      "truncated": 8
+    },
+    "nonthinking_long/run-02": {
+      "completed": 1608,
+      "truncated": 8
+    },
+    "nonthinking_long/run-05": {
+      "completed": 1616
+    },
+    "thinking/original": {
+      "completed": 1267,
+      "truncated": 347,
+      "missing_or_ambiguous_final_boundary": 2
+    },
+    "thinking/run-00": {
+      "missing_or_ambiguous_final_boundary": 1434,
+      "truncated": 178,
+      "completed": 4
+    },
+    "thinking/run-02": {
+      "missing_or_ambiguous_final_boundary": 855,
+      "completed": 662,
+      "truncated": 99
+    },
+    "thinking/run-05": {
+      "missing_or_ambiguous_final_boundary": 1320,
+      "truncated": 295,
+      "completed": 1
+    }
+  },
+  "familiarity_availability": {
+    "nonthinking_long/original": {
+      "scheduled": 576,
+      "available": 576
+    },
+    "nonthinking_long/run-00": {
+      "scheduled": 576,
+      "available": 576
+    },
+    "nonthinking_long/run-02": {
+      "scheduled": 576,
+      "available": 576
+    },
+    "nonthinking_long/run-05": {
+      "scheduled": 576,
+      "available": 576
+    },
+    "thinking/original": {
+      "scheduled": 576,
+      "available": 576
+    },
+    "thinking/run-00": {
+      "scheduled": 576,
+      "available": 0
+    },
+    "thinking/run-02": {
+      "scheduled": 576,
+      "available": 200
+    },
+    "thinking/run-05": {
+      "scheduled": 576,
+      "available": 0
+    }
+  },
+  "numerical_qualification": {
+    "method": "mathematical_reference_and_exact_greedy_membership_v1",
+    "raw_logit_equivalence_established": false,
+    "unique_bitwise_long_transcript_established": false,
+    "scope": "Native greedy BF16 generated responses; bounded technical validation, not a universal equivalence proof."
+  },
+  "uncertainty": "Pointwise descriptive intervals. Six-run access summaries cross units and runs; the reduced paired panel is conditional on fixed checkpoints. Missing ratings retain 0\u20131 bounds.",
+  "prior_holm_family": "Earlier numeric-confidence/calibration family remains incomplete and unchanged.",
+  "validated_report_sha256": "7711e98a2ee3d6e56f546e8a8dd119bcc73c5b13c8effe5be35f82aa757bf9af",
+  "model": "Qwen/Qwen3.8-27B",
+  "original_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0"
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research software when using it."
+type: software
+title: "Do LLMs Know What They Have Seen?"
+authors:
+  - family-names: "Lehmann"
+    given-names: "Jens"
+repository-code: "https://github.com/JensLehmann/Do-LLMs-Know-What-They-See"
+version: "0.1.0"

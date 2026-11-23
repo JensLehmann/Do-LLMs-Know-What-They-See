@@ -1,0 +1,10 @@
+{
+  "name": "pilot",
+  "units": 192,
+  "seed": 20261025,
+  "entity_doses": [64, 256],
+  "fact_doses": [0, 4, 16],
+  "pair_dose": 16,
+  "candidates": 4,
+  "runs": 6
+}

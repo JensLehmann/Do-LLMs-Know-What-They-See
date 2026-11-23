@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "scope": "Statistical reanalysis of all 31072 validated observations",
+  "observations": 31072,
+  "panels": 15,
+  "draws": 5000,
+  "seed": 2026110601,
+  "numpy": "2.2.6",
+  "scientific_report_sha256": "a3eedfa5f3f052b67b696a146e5a58dd18215063b81ab2bb09c5dde2c2786c82",
+  "validated_full_report_sha256": "7711e98a2ee3d6e56f546e8a8dd119bcc73c5b13c8effe5be35f82aa757bf9af",
+  "validated_observations_sha256": "b2cb5d69329f5c8769a78be8861c7812ab2047f462a38afdd76f9e9f75bdef3a",
+  "files": {
+    "cases.json": "db22d53d02818d72ae19d3ba87345e69af85368f374ea13d8b1768c6f931db36",
+    "qwen_access_statistics.py": "68c2547e610182fb5ad752a82d2d4ccba6b5be462199fc4864c9769117285a1d",
+    "observations.jsonl.gz": "3e6b596ece560f7a84f2349afb80bf6f5262c633fd86bcab12a694ad35ce8da3",
+    "requirements.txt": "a23aaf94250a9f53031a592980142245a848e2372b6c6c3093e8260b129265b8",
+    "reproduce.py": "5ef50160a65d0926638776999ddf66cc1571107fbc5d442803d14de5caf9682e"
+  }
+}

@@ -1,0 +1,5926 @@
+[
+  {
+    "unit_id": "confirmatory:author:0094",
+    "cohort": "general",
+    "relation": "author",
+    "base_cell": 0,
+    "question": "Who wrote Gacalin Bavaven Chronicle?",
+    "target": "Natamir Vebesar",
+    "options": {
+      "A": "Natamir Vebesar",
+      "B": "Vagamir Vetamon",
+      "C": "Lefaven Bajaron",
+      "D": "Besavin Cadedel"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Fajalen Lajadel",
+      "Nejalen Nabelen",
+      "Dakaven Cagalin",
+      "Medamon Kavelen"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:author:0244",
+      "confirmatory:author:0041",
+      "confirmatory:author:0160",
+      "confirmatory:author:0360"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:author:0099",
+    "cohort": "general",
+    "relation": "author",
+    "base_cell": 1,
+    "question": "Who wrote Vedaven Vepatal Chronicle?",
+    "target": "Bakesar Levedor",
+    "options": {
+      "A": "Lalalen Banesar",
+      "B": "Bakesar Levedor",
+      "C": "Catalin Neledor",
+      "D": "Caravin Paderis"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Fevaron Bejalin",
+      "Dabatal Cakamar",
+      "Tasaven Kehator",
+      "Bademar Sahamar"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:author:0265",
+      "confirmatory:author:0130",
+      "confirmatory:author:0223",
+      "confirmatory:author:0059"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:author:0170",
+    "cohort": "general",
+    "relation": "author",
+    "base_cell": 2,
+    "question": "Who wrote Beramon Gafamir Chronicle?",
+    "target": "Bavasar Hanamar",
+    "options": {
+      "A": "Pasalen Dabaris",
+      "B": "Sabeven Kelevin",
+      "C": "Bavasar Hanamar",
+      "D": "Nelaris Bacatal"
+    },
+    "aliases": {},
+    "filler": "record record record record record\nrecord record record record record record\nrecord record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Lefalen Tanadel",
+      "Mefatal Mademir",
+      "Mesadan Femedan",
+      "Jaralen Fenemir"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:author:0233",
+      "confirmatory:author:0346",
+      "confirmatory:author:0365",
+      "confirmatory:author:0035"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:author:0260",
+    "cohort": "general",
+    "relation": "author",
+    "base_cell": 4,
+    "question": "Who wrote Megaron Vanavin Chronicle?",
+    "target": "Bakaven Venador",
+    "options": {
+      "A": "Bakaven Venador",
+      "B": "Favemir Masatal",
+      "C": "Mejalen Vekalen",
+      "D": "Mededor Vavavin"
+    },
+    "aliases": {},
+    "filler": "record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Vajaren Pacalin",
+      "Kebemir Jamavin",
+      "Jadaren Daderis",
+      "Bamedan Gabesar"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:author:0175",
+      "confirmatory:author:0241",
+      "confirmatory:author:0173",
+      "confirmatory:author:0241"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:author:0279",
+    "cohort": "general",
+    "relation": "author",
+    "base_cell": 5,
+    "question": "Who wrote Rapalen Vebavin Chronicle?",
+    "target": "Sararen Ganaren",
+    "options": {
+      "A": "Nehavin Dacavin",
+      "B": "Sararen Ganaren",
+      "C": "Fegalin Jataron",
+      "D": "Vesamar Lakamon"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record\nrecord record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Bebamir Feletal",
+      "Dejavin Najadel",
+      "Kaharon Mavesar",
+      "Kagamon Betaron"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:author:0168",
+      "confirmatory:author:0214",
+      "confirmatory:author:0190",
+      "confirmatory:author:0153"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:author:0379",
+    "cohort": "general",
+    "relation": "author",
+    "base_cell": 3,
+    "question": "Who wrote Fataron Vaketor Chronicle?",
+    "target": "Veveris Balemir",
+    "options": {
+      "A": "Nebevin Keneven",
+      "B": "Vakamir Pavemar",
+      "C": "Vafamon Ramalen",
+      "D": "Veveris Balemir"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Nedasar Mameren",
+      "Lajalin Vafemir",
+      "Haketal Bataven",
+      "Saralin Pacatal"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:author:0169",
+      "confirmatory:author:0169",
+      "confirmatory:author:0053",
+      "confirmatory:author:0193"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:award:0057",
+    "cohort": "general",
+    "relation": "award",
+    "base_cell": 5,
+    "question": "Which award did Cararon Laletor receive?",
+    "target": "Naramir Fedetal Medal",
+    "options": {
+      "A": "Lenemon Rademon Medal",
+      "B": "Valeven Kekasar Medal",
+      "C": "Naramir Fedetal Medal",
+      "D": "Kegador Mekalen Medal"
+    },
+    "aliases": {},
+    "filler": "record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Sabalin Nadavin Medal",
+      "Jasador Gadedel Medal",
+      "Bakedan Pavador Medal",
+      "Paveven Nalator Medal"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:award:0240",
+      "confirmatory:award:0151",
+      "confirmatory:award:0101",
+      "confirmatory:award:0170"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:award:0073",
+    "cohort": "general",
+    "relation": "award",
+    "base_cell": 1,
+    "question": "Which award did Vegaris Dekadan receive?",
+    "target": "Fevalen Lanemir Medal",
+    "options": {
+      "A": "Ravedor Nebemar Medal",
+      "B": "Samasar Bapamir Medal",
+      "C": "Fevalen Lanemir Medal",
+      "D": "Sabetal Defalin Medal"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Kagaris Tataris Medal",
+      "Larator Fedeven Medal",
+      "Jaledor Nebemir Medal",
+      "Fevalin Palador Medal"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:award:0135",
+      "confirmatory:award:0236",
+      "confirmatory:award:0347",
+      "confirmatory:award:0197"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:award:0089",
+    "cohort": "general",
+    "relation": "award",
+    "base_cell": 2,
+    "question": "Which award did Mameron Namesar receive?",
+    "target": "Nemamon Vamalen Medal",
+    "options": {
+      "A": "Faberon Nafemar Medal",
+      "B": "Tanamon Tacator Medal",
+      "C": "Jadasar Malelin Medal",
+      "D": "Nemamon Vamalen Medal"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Fehadan Vefedor Medal",
+      "Tabatal Gaparon Medal",
+      "Jafaven Benetal Medal",
+      "Vanamir Defemir Medal"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:award:0133",
+      "confirmatory:award:0262",
+      "confirmatory:award:0262",
+      "confirmatory:award:0357"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:award:0253",
+    "cohort": "general",
+    "relation": "award",
+    "base_cell": 4,
+    "question": "Which award did Fefedan Vafetor receive?",
+    "target": "Kahadel Bakamon Medal",
+    "options": {
+      "A": "Gasadan Ranatal Medal",
+      "B": "Kahadel Bakamon Medal",
+      "C": "Depavin Canedel Medal",
+      "D": "Navator Haneris Medal"
+    },
+    "aliases": {},
+    "filler": "record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Bagator Becaron Medal",
+      "Halemon Valatal Medal",
+      "Ganedel Tanemon Medal",
+      "Leferon Neraron Medal"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:award:0228",
+      "confirmatory:award:0353",
+      "confirmatory:award:0359",
+      "confirmatory:award:0176"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:award:0255",
+    "cohort": "general",
+    "relation": "award",
+    "base_cell": 0,
+    "question": "Which award did Nasasar Vaharon receive?",
+    "target": "Gasadan Calaron Medal",
+    "options": {
+      "A": "Fenador Hamasar Medal",
+      "B": "Gasadan Calaron Medal",
+      "C": "Gapavin Racalin Medal",
+      "D": "Jalemon Tabadan Medal"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record\nrecord record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Vagamon Samasar Medal",
+      "Verator Besadel Medal",
+      "Facamar Nevaven Medal",
+      "Safalin Famelin Medal"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:award:0054",
+      "confirmatory:award:0023",
+      "confirmatory:award:0083",
+      "confirmatory:award:0265"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:award:0341",
+    "cohort": "general",
+    "relation": "award",
+    "base_cell": 3,
+    "question": "Which award did Kehador Kaketal receive?",
+    "target": "Navaris Safelin Medal",
+    "options": {
+      "A": "Navaris Safelin Medal",
+      "B": "Fanemir Kasamir Medal",
+      "C": "Kaletor Veralen Medal",
+      "D": "Gafedan Pakesar Medal"
+    },
+    "aliases": {},
+    "filler": "record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record record record",
+    "unrelated_names": [
+      "Venetal Denesar Medal",
+      "Dajamon Vamator Medal",
+      "Dajavin Javador Medal",
+      "Mefaren Kevetor Medal"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:award:0045",
+      "confirmatory:award:0182",
+      "confirmatory:award:0094",
+      "confirmatory:award:0106"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:birthplace:0077",
+    "cohort": "general",
+    "relation": "birthplace",
+    "base_cell": 0,
+    "question": "In which city was Patalen Bebesar born?",
+    "target": "Veferon Fasavin City",
+    "options": {
+      "A": "Vededan Najalin City",
+      "B": "Lejatal Mavemon City",
+      "C": "Veferon Fasavin City",
+      "D": "Beketal Racaris City"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Kamesar Habadel City",
+      "Manemir Fajaris City",
+      "Caferon Dajaven City",
+      "Rasasar Laradan City"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:birthplace:0230",
+      "confirmatory:birthplace:0093",
+      "confirmatory:birthplace:0093",
+      "confirmatory:birthplace:0300"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:birthplace:0085",
+    "cohort": "general",
+    "relation": "birthplace",
+    "base_cell": 1,
+    "question": "In which city was Megatal Debaron born?",
+    "target": "Nabemir Mafator City",
+    "options": {
+      "A": "Panamir Kelesar City",
+      "B": "Mememon Femetor City",
+      "C": "Lelelin Ravador City",
+      "D": "Nabemir Mafator City"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record record record",
+    "unrelated_names": [
+      "Bafavin Dejadan City",
+      "Bevamon Radavin City",
+      "Danesar Haleven City",
+      "Vejadan Fesamir City"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:birthplace:0115",
+      "confirmatory:birthplace:0221",
+      "confirmatory:birthplace:0197",
+      "confirmatory:birthplace:0197"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:birthplace:0121",
+    "cohort": "general",
+    "relation": "birthplace",
+    "base_cell": 2,
+    "question": "In which city was Hasaven Fadedel born?",
+    "target": "Pajaron Fetamir City",
+    "options": {
+      "A": "Pajaron Fetamir City",
+      "B": "Tajasar Rahator City",
+      "C": "Saferon Negadel City",
+      "D": "Lenemon Panador City"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Pavamar Vanedan City",
+      "Vamadel Tajasar City",
+      "Nakaren Cabedor City",
+      "Palavin Lafelen City"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:birthplace:0276",
+      "confirmatory:birthplace:0252",
+      "confirmatory:birthplace:0375",
+      "confirmatory:birthplace:0371"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:birthplace:0206",
+    "cohort": "general",
+    "relation": "birthplace",
+    "base_cell": 3,
+    "question": "In which city was Labador Bacamon born?",
+    "target": "Rafador Hafelin City",
+    "options": {
+      "A": "Beledel Detalin City",
+      "B": "Rafador Hafelin City",
+      "C": "Panemon Nadesar City",
+      "D": "Rapaven Letaven City"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Taratal Vehavin City",
+      "Habesar Vebedel City",
+      "Tanelen Balaven City",
+      "Nakamon Hadavin City"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:birthplace:0287",
+      "confirmatory:birthplace:0109",
+      "confirmatory:birthplace:0287",
+      "confirmatory:birthplace:0143"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:birthplace:0354",
+    "cohort": "general",
+    "relation": "birthplace",
+    "base_cell": 5,
+    "question": "In which city was Denedel Kecadel born?",
+    "target": "Gavamir Kelatal City",
+    "options": {
+      "A": "Feradel Hajamir City",
+      "B": "Bakeris Cagadel City",
+      "C": "Bakavin Dehamar City",
+      "D": "Gavamir Kelatal City"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Vafator Vemedor City",
+      "Davetal Manedan City",
+      "Mavemir Sanaven City",
+      "Kenemar Kevelin City"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:birthplace:0074",
+      "confirmatory:birthplace:0167",
+      "confirmatory:birthplace:0167",
+      "confirmatory:birthplace:0196"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:birthplace:0357",
+    "cohort": "general",
+    "relation": "birthplace",
+    "base_cell": 4,
+    "question": "In which city was Vanaris Karavin born?",
+    "target": "Manaren Vefaris City",
+    "options": {
+      "A": "Hanedor Racaron City",
+      "B": "Neberis Kakeron City",
+      "C": "Manaren Vefaris City",
+      "D": "Maraven Veveren City"
+    },
+    "aliases": {},
+    "filler": "record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Harador Caradan City",
+      "Mefaris Lelator City",
+      "Derador Gavavin City",
+      "Vasadel Rasaris City"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:birthplace:0365",
+      "confirmatory:birthplace:0170",
+      "confirmatory:birthplace:0061",
+      "confirmatory:birthplace:0362"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:director:0077",
+    "cohort": "general",
+    "relation": "director",
+    "base_cell": 1,
+    "question": "Who directed Javeris Pagalen Journey?",
+    "target": "Vefedan Pakamon",
+    "options": {
+      "A": "Bevaven Femedan",
+      "B": "Vefedan Pakamon",
+      "C": "Panamon Melaven",
+      "D": "Jakesar Vevemon"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Panetor Pajalin",
+      "Lamasar Lejaris",
+      "Jakador Fadevin",
+      "Pavaron Jajaren"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:director:0380",
+      "confirmatory:director:0368",
+      "confirmatory:director:0264",
+      "confirmatory:director:0052"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:director:0142",
+    "cohort": "general",
+    "relation": "director",
+    "base_cell": 3,
+    "question": "Who directed Hararis Venalen Journey?",
+    "target": "Baberis Danaron",
+    "options": {
+      "A": "Taramar Vabadel",
+      "B": "Racamir Jamaven",
+      "C": "Hakeris Mapaven",
+      "D": "Baberis Danaron"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record\nrecord record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Faramir Fameris",
+      "Lamaren Camamon",
+      "Ramaris Lahadel",
+      "Cadadan Fefaron"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:director:0263",
+      "confirmatory:director:0202",
+      "confirmatory:director:0160",
+      "confirmatory:director:0193"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:director:0211",
+    "cohort": "general",
+    "relation": "director",
+    "base_cell": 2,
+    "question": "Who directed Kasavin Lekamon Journey?",
+    "target": "Vafedor Hacamar",
+    "options": {
+      "A": "Hakamon Mebesar",
+      "B": "Bagadan Garadel",
+      "C": "Vafedor Hacamar",
+      "D": "Tafedor Caneris"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Mekalen Vefadan",
+      "Kelalen Fanedor",
+      "Vaveris Nefetal",
+      "Rajalin Fadamon"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:director:0171",
+      "confirmatory:director:0154",
+      "confirmatory:director:0027",
+      "confirmatory:director:0027"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:director:0249",
+    "cohort": "general",
+    "relation": "director",
+    "base_cell": 0,
+    "question": "Who directed Rajaris Fetadel Journey?",
+    "target": "Nafamir Hakamon",
+    "options": {
+      "A": "Nafamir Hakamon",
+      "B": "Vejadan Jafalen",
+      "C": "Pametal Kebemar",
+      "D": "Rafamon Mefemir"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Ledeven Fememar",
+      "Fefedan Netaron",
+      "Ranetal Vebetor",
+      "Pavator Meketor"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:director:0177",
+      "confirmatory:director:0138",
+      "confirmatory:director:0195",
+      "confirmatory:director:0351"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:director:0348",
+    "cohort": "general",
+    "relation": "director",
+    "base_cell": 5,
+    "question": "Who directed Kaderis Safeven Journey?",
+    "target": "Ravelen Valamir",
+    "options": {
+      "A": "Nahalen Fepaven",
+      "B": "Ravelen Valamir",
+      "C": "Kesamir Dejamar",
+      "D": "Padevin Manadan"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Nakadan Mejasar",
+      "Nafadel Mabamar",
+      "Dedesar Dabemir",
+      "Leberen Davaren"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:director:0013",
+      "confirmatory:director:0132",
+      "confirmatory:director:0275",
+      "confirmatory:director:0275"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:director:0379",
+    "cohort": "general",
+    "relation": "director",
+    "base_cell": 4,
+    "question": "Who directed Balalin Netaron Journey?",
+    "target": "Lafavin Kemalin",
+    "options": {
+      "A": "Lafavin Kemalin",
+      "B": "Bejamon Kasaren",
+      "C": "Navamon Vepasar",
+      "D": "Vetasar Garadel"
+    },
+    "aliases": {},
+    "filler": "record record record record record\nrecord record record record record\nrecord record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Vekaris Becamar",
+      "Rahatal Taladel",
+      "Nabalin Ramavin",
+      "Rajamar Kagalen"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:director:0117",
+      "confirmatory:director:0005",
+      "confirmatory:director:0116",
+      "confirmatory:director:0271"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:education:0164",
+    "cohort": "general",
+    "relation": "education",
+    "base_cell": 3,
+    "question": "Which university did Habemir Salamon attend?",
+    "target": "Falelin Feledel University",
+    "options": {
+      "A": "Falelin Feledel University",
+      "B": "Havesar Benetor University",
+      "C": "Metamir Nasamon University",
+      "D": "Makatal Feparen University"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Pajaren Lebedel University",
+      "Pafeven Pafaren University",
+      "Mecalin Badalen University",
+      "Hataren Tacamir University"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:education:0197",
+      "confirmatory:education:0125",
+      "confirmatory:education:0125",
+      "confirmatory:education:0063"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:education:0195",
+    "cohort": "general",
+    "relation": "education",
+    "base_cell": 1,
+    "question": "Which university did Fehadel Fecamon attend?",
+    "target": "Bamaron Labaron University",
+    "options": {
+      "A": "Fesaren Gavaren University",
+      "B": "Dehasar Jalavin University",
+      "C": "Bamaron Labaron University",
+      "D": "Dajavin Fetamar University"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Mamasar Saferen University",
+      "Ledetor Defaven University",
+      "Jaferis Damadel University",
+      "Cafavin Sararis University"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:education:0290",
+      "confirmatory:education:0245",
+      "confirmatory:education:0245",
+      "confirmatory:education:0148"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:education:0201",
+    "cohort": "general",
+    "relation": "education",
+    "base_cell": 5,
+    "question": "Which university did Haratal Rafaris attend?",
+    "target": "Fakamir Bavemir University",
+    "options": {
+      "A": "Savavin Hadator University",
+      "B": "Vekelen Lamaren University",
+      "C": "Fakamir Bavemir University",
+      "D": "Lasaren Ranalin University"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Palalin Mamemir University",
+      "Mahalen Labedel University",
+      "Kanetor Dederon University",
+      "Vanator Ketavin University"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:education:0116",
+      "confirmatory:education:0022",
+      "confirmatory:education:0343",
+      "confirmatory:education:0066"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:education:0285",
+    "cohort": "general",
+    "relation": "education",
+    "base_cell": 0,
+    "question": "Which university did Bepalen Gadesar attend?",
+    "target": "Danelin Kemeris University",
+    "options": {
+      "A": "Racamar Lavedan University",
+      "B": "Danelin Kemeris University",
+      "C": "Cafaven Vederon University",
+      "D": "Majaron Beramar University"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Pamalen Fepamar University",
+      "Daferis Dacamar University",
+      "Nevamon Vavalin University",
+      "Panedan Sakamar University"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:education:0104",
+      "confirmatory:education:0127",
+      "confirmatory:education:0017",
+      "confirmatory:education:0037"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:education:0376",
+    "cohort": "general",
+    "relation": "education",
+    "base_cell": 2,
+    "question": "Which university did Fakeron Nenelen attend?",
+    "target": "Gamamar Kapamon University",
+    "options": {
+      "A": "Savatal Nenamar University",
+      "B": "Jacalin Fepator University",
+      "C": "Cafetal Veberis University",
+      "D": "Gamamar Kapamon University"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Kajalin Jacamir University",
+      "Ganaven Garalen University",
+      "Fajadan Neferen University",
+      "Danetal Negadan University"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:education:0158",
+      "confirmatory:education:0231",
+      "confirmatory:education:0365",
+      "confirmatory:education:0342"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:education:0379",
+    "cohort": "general",
+    "relation": "education",
+    "base_cell": 4,
+    "question": "Which university did Favemar Rabaven attend?",
+    "target": "Davadel Gaparen University",
+    "options": {
+      "A": "Rarasar Jamaron University",
+      "B": "Davadel Gaparen University",
+      "C": "Vacador Ganamir University",
+      "D": "Defadel Caladan University"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Vedamon Kemeron University",
+      "Veferis Denemon University",
+      "Rasador Vecaris University",
+      "Baralen Bekalin University"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:education:0266",
+      "confirmatory:education:0109",
+      "confirmatory:education:0227",
+      "confirmatory:education:0097"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:founder:0072",
+    "cohort": "general",
+    "relation": "founder",
+    "base_cell": 2,
+    "question": "Who founded Negator Habator Group?",
+    "target": "Tanaren Balemar",
+    "options": {
+      "A": "Tanaren Balemar",
+      "B": "Dajator Meveron",
+      "C": "Leferis Lecaren",
+      "D": "Mavemon Fafemon"
+    },
+    "aliases": {},
+    "filler": "record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Macadel Leveron",
+      "Fedemar Gacaren",
+      "Neleven Saramon",
+      "Lalesar Gakasar"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:founder:0095",
+      "confirmatory:founder:0225",
+      "confirmatory:founder:0161",
+      "confirmatory:founder:0329"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:founder:0115",
+    "cohort": "general",
+    "relation": "founder",
+    "base_cell": 3,
+    "question": "Who founded Tadedel Debemar Group?",
+    "target": "Labator Kebalin",
+    "options": {
+      "A": "Defasar Cafeven",
+      "B": "Labator Kebalin",
+      "C": "Nepamir Dederon",
+      "D": "Cabamon Lajaron"
+    },
+    "aliases": {},
+    "filler": "record record record record\nrecord record record record record\nrecord record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Deparon Lanavin",
+      "Jakator Vamemon",
+      "Vaketor Lalemar",
+      "Fabatal Vafalen"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:founder:0383",
+      "confirmatory:founder:0116",
+      "confirmatory:founder:0020",
+      "confirmatory:founder:0332"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:founder:0163",
+    "cohort": "general",
+    "relation": "founder",
+    "base_cell": 1,
+    "question": "Who founded Belalen Canasar Group?",
+    "target": "Dejalin Tataren",
+    "options": {
+      "A": "Gahator Talamon",
+      "B": "Javador Tajaven",
+      "C": "Valaven Kasator",
+      "D": "Dejalin Tataren"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record\nrecord record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Kehaven Gakatal",
+      "Pakeris Leveris",
+      "Datadel Rabaren",
+      "Pabadan Kalador"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:founder:0299",
+      "confirmatory:founder:0063",
+      "confirmatory:founder:0376",
+      "confirmatory:founder:0299"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:founder:0201",
+    "cohort": "general",
+    "relation": "founder",
+    "base_cell": 0,
+    "question": "Who founded Begador Dafedel Group?",
+    "target": "Baneren Befatal",
+    "options": {
+      "A": "Lamadel Lalemir",
+      "B": "Japavin Gadedel",
+      "C": "Baneren Befatal",
+      "D": "Mejadan Lesamir"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Hagalin Japador",
+      "Gadesar Jafelen",
+      "Velasar Babedor",
+      "Mepamir Vafaron"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:founder:0041",
+      "confirmatory:founder:0206",
+      "confirmatory:founder:0002",
+      "confirmatory:founder:0016"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:founder:0309",
+    "cohort": "general",
+    "relation": "founder",
+    "base_cell": 4,
+    "question": "Who founded Paneron Mavaron Group?",
+    "target": "Rafamon Bavaris",
+    "options": {
+      "A": "Kelamir Lefevin",
+      "B": "Ranemir Deletal",
+      "C": "Rafamon Bavaris",
+      "D": "Gavamon Mehavin"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Jameren Pajator",
+      "Bevaren Javeven",
+      "Paharis Gavedan",
+      "Sagaren Gasaron"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:founder:0134",
+      "confirmatory:founder:0077",
+      "confirmatory:founder:0081",
+      "confirmatory:founder:0134"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:founder:0335",
+    "cohort": "general",
+    "relation": "founder",
+    "base_cell": 5,
+    "question": "Who founded Vepatal Vekemon Group?",
+    "target": "Cadamon Taradan",
+    "options": {
+      "A": "Dadelin Degaren",
+      "B": "Babatal Tamasar",
+      "C": "Naleris Manaren",
+      "D": "Cadamon Taradan"
+    },
+    "aliases": {},
+    "filler": "record record record record record\nrecord record record record record record\nrecord record record record record\nrecord record record record",
+    "unrelated_names": [
+      "Nekeren Kamaren",
+      "Makaren Laferen",
+      "Vagalin Nahasar",
+      "Caneron Sadaris"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:founder:0040",
+      "confirmatory:founder:0040",
+      "confirmatory:founder:0054",
+      "confirmatory:founder:0380"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:headquarters:0057",
+    "cohort": "general",
+    "relation": "headquarters",
+    "base_cell": 3,
+    "question": "In which city is Batasar Jalalen Group headquartered?",
+    "target": "Benesar Lejavin City",
+    "options": {
+      "A": "Fekaven Tacadan City",
+      "B": "Fetadan Cabetor City",
+      "C": "Benesar Lejavin City",
+      "D": "Nalesar Melamir City"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Matalen Havemir City",
+      "Camedor Ganevin City",
+      "Jakamir Dacavin City",
+      "Lakamir Cabavin City"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:headquarters:0097",
+      "confirmatory:headquarters:0180",
+      "confirmatory:headquarters:0116",
+      "confirmatory:headquarters:0035"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:headquarters:0086",
+    "cohort": "general",
+    "relation": "headquarters",
+    "base_cell": 5,
+    "question": "In which city is Valalin Lagador Group headquartered?",
+    "target": "Mavavin Latatal City",
+    "options": {
+      "A": "Mavavin Latatal City",
+      "B": "Sacamon Hacator City",
+      "C": "Nepasar Cakadan City",
+      "D": "Ketadel Damaren City"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Napadan Beradan City",
+      "Kabator Caradel City",
+      "Kedeven Lacamir City",
+      "Venevin Nedasar City"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:headquarters:0056",
+      "confirmatory:headquarters:0017",
+      "confirmatory:headquarters:0080",
+      "confirmatory:headquarters:0367"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:headquarters:0134",
+    "cohort": "general",
+    "relation": "headquarters",
+    "base_cell": 4,
+    "question": "In which city is Madelin Gasamir Group headquartered?",
+    "target": "Nasaris Levaron City",
+    "options": {
+      "A": "Javevin Fefador City",
+      "B": "Vebamir Lenadan City",
+      "C": "Ganemon Demamir City",
+      "D": "Nasaris Levaron City"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Nesator Faneven City",
+      "Cademar Gajadan City",
+      "Mefemir Madetal City",
+      "Tadeven Tafaven City"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:headquarters:0161",
+      "confirmatory:headquarters:0038",
+      "confirmatory:headquarters:0071",
+      "confirmatory:headquarters:0293"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:headquarters:0168",
+    "cohort": "general",
+    "relation": "headquarters",
+    "base_cell": 2,
+    "question": "In which city is Faneris Tafasar Group headquartered?",
+    "target": "Cabasar Bafaron City",
+    "options": {
+      "A": "Namasar Faferon City",
+      "B": "Cabasar Bafaron City",
+      "C": "Lameron Takatal City",
+      "D": "Baleron Kavaron City"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Sarasar Kafaron City",
+      "Sagavin Davetal City",
+      "Felador Fenavin City",
+      "Kabedor Fejasar City"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:headquarters:0119",
+      "confirmatory:headquarters:0246",
+      "confirmatory:headquarters:0280",
+      "confirmatory:headquarters:0246"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:headquarters:0274",
+    "cohort": "general",
+    "relation": "headquarters",
+    "base_cell": 0,
+    "question": "In which city is Leparon Bapator Group headquartered?",
+    "target": "Jagalen Tanaren City",
+    "options": {
+      "A": "Fedalin Tameris City",
+      "B": "Fahadel Vekedan City",
+      "C": "Kapamon Tajamon City",
+      "D": "Jagalen Tanaren City"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Levalin Bekaven City",
+      "Makemir Dekemir City",
+      "Febemar Lamelen City",
+      "Nebedor Nabevin City"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:headquarters:0308",
+      "confirmatory:headquarters:0330",
+      "confirmatory:headquarters:0321",
+      "confirmatory:headquarters:0018"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:headquarters:0307",
+    "cohort": "general",
+    "relation": "headquarters",
+    "base_cell": 1,
+    "question": "In which city is Vafelin Gasaven Group headquartered?",
+    "target": "Mehadel Lekaron City",
+    "options": {
+      "A": "Mehadel Lekaron City",
+      "B": "Velalen Nakamir City",
+      "C": "Pavaris Keledel City",
+      "D": "Lalator Bagatal City"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Cavetal Sakedel City",
+      "Vafadan Tabaris City",
+      "Haparen Vademar City",
+      "Hafamar Daneren City"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:headquarters:0106",
+      "confirmatory:headquarters:0179",
+      "confirmatory:headquarters:0348",
+      "confirmatory:headquarters:0150"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:publisher:0046",
+    "cohort": "general",
+    "relation": "publisher",
+    "base_cell": 1,
+    "question": "Which organization published Kebetor Bamaven Chronicle?",
+    "target": "Lagalin Kabalin Group",
+    "options": {
+      "A": "Vakedor Pamesar Group",
+      "B": "Napatal Fetavin Group",
+      "C": "Vejamon Gapalen Group",
+      "D": "Lagalin Kabalin Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Pabevin Nevedan Group",
+      "Fedamar Bemeron Group",
+      "Vemesar Hanadel Group",
+      "Vedadan Kalatal Group"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:publisher:0292",
+      "confirmatory:publisher:0296",
+      "confirmatory:publisher:0230",
+      "confirmatory:publisher:0151"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:publisher:0141",
+    "cohort": "general",
+    "relation": "publisher",
+    "base_cell": 4,
+    "question": "Which organization published Ledadel Dafamon Chronicle?",
+    "target": "Debamon Havedan Group",
+    "options": {
+      "A": "Fajaris Kelamar Group",
+      "B": "Lanelin Sabadel Group",
+      "C": "Debamon Havedan Group",
+      "D": "Fapadel Pajalin Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Bakevin Gapamar Group",
+      "Favadan Rakator Group",
+      "Jafalin Fanedan Group",
+      "Rajasar Tanemir Group"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:publisher:0216",
+      "confirmatory:publisher:0041",
+      "confirmatory:publisher:0041",
+      "confirmatory:publisher:0109"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:publisher:0162",
+    "cohort": "general",
+    "relation": "publisher",
+    "base_cell": 0,
+    "question": "Which organization published Lepator Melaven Chronicle?",
+    "target": "Sacamir Rahador Group",
+    "options": {
+      "A": "Lahamar Kenalin Group",
+      "B": "Kacaris Kebasar Group",
+      "C": "Sacamir Rahador Group",
+      "D": "Basamir Lecalen Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Havemon Hadaren Group",
+      "Lanemon Javetal Group",
+      "Taletor Nelaris Group",
+      "Magadan Nafemar Group"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:publisher:0039",
+      "confirmatory:publisher:0090",
+      "confirmatory:publisher:0118",
+      "confirmatory:publisher:0107"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:publisher:0307",
+    "cohort": "general",
+    "relation": "publisher",
+    "base_cell": 3,
+    "question": "Which organization published Demedel Kalemon Chronicle?",
+    "target": "Vemator Pasalen Group",
+    "options": {
+      "A": "Kataron Cararon Group",
+      "B": "Vemator Pasalen Group",
+      "C": "Pamamon Tasamon Group",
+      "D": "Debadan Rafadel Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Vedelin Macaris Group",
+      "Vafadan Halemon Group",
+      "Feladan Saledan Group",
+      "Feharis Menaris Group"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:publisher:0022",
+      "confirmatory:publisher:0075",
+      "confirmatory:publisher:0350",
+      "confirmatory:publisher:0024"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:publisher:0319",
+    "cohort": "general",
+    "relation": "publisher",
+    "base_cell": 5,
+    "question": "Which organization published Rapatal Gadaren Chronicle?",
+    "target": "Manamir Jalamon Group",
+    "options": {
+      "A": "Negatal Racaren Group",
+      "B": "Nekesar Kekeris Group",
+      "C": "Memadan Raletor Group",
+      "D": "Manamir Jalamon Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Satatal Dahaven Group",
+      "Kederen Neneris Group",
+      "Berasar Pavavin Group",
+      "Demamir Lajalen Group"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:publisher:0165",
+      "confirmatory:publisher:0116",
+      "confirmatory:publisher:0338",
+      "confirmatory:publisher:0343"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "confirmatory:publisher:0351",
+    "cohort": "general",
+    "relation": "publisher",
+    "base_cell": 2,
+    "question": "Which organization published Barator Lekamar Chronicle?",
+    "target": "Cakeris Nejalen Group",
+    "options": {
+      "A": "Cakeris Nejalen Group",
+      "B": "Dabedor Ralator Group",
+      "C": "Ganaven Hafadel Group",
+      "D": "Babalin Sadelin Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Lalelin Bajador Group",
+      "Sajamon Hacalen Group",
+      "Ralelen Gacaven Group",
+      "Napaven Pavetor Group"
+    ],
+    "unrelated_source_units": [
+      "confirmatory:publisher:0166",
+      "confirmatory:publisher:0000",
+      "confirmatory:publisher:0312",
+      "confirmatory:publisher:0194"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:chemical_class:0094",
+    "cohort": "general",
+    "relation": "chemical_class",
+    "base_cell": 3,
+    "question": "To which chemical class does Vedemar Mekedor Compound belong?",
+    "target": "Tararon Kadaris Class",
+    "options": {
+      "A": "Nararis Defatal Class",
+      "B": "Kalemar Vamamir Class",
+      "C": "Tararon Kadaris Class",
+      "D": "Hafatal Lavetal Class"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Fedemon Javemon Class",
+      "Sabetor Nekemir Class",
+      "Velesar Sadetal Class",
+      "Feneren Jacator Class"
+    ],
+    "unrelated_source_units": [
+      "expanded16:chemical_class:0212",
+      "expanded16:chemical_class:0022",
+      "expanded16:chemical_class:0051",
+      "expanded16:chemical_class:0013"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:chemical_class:0122",
+    "cohort": "general",
+    "relation": "chemical_class",
+    "base_cell": 1,
+    "question": "To which chemical class does Cakalen Kakadel Compound belong?",
+    "target": "Kekedel Jakadan Class",
+    "options": {
+      "A": "Kekedel Jakadan Class",
+      "B": "Nadaren Kabamar Class",
+      "C": "Bafemar Vaketor Class",
+      "D": "Mevelin Kevemon Class"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Dejaven Bejalin Class",
+      "Venamon Ravedor Class",
+      "Veketor Kademir Class",
+      "Lelador Kememir Class"
+    ],
+    "unrelated_source_units": [
+      "expanded16:chemical_class:0155",
+      "expanded16:chemical_class:0036",
+      "expanded16:chemical_class:0187",
+      "expanded16:chemical_class:0199"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:chemical_class:0145",
+    "cohort": "general",
+    "relation": "chemical_class",
+    "base_cell": 2,
+    "question": "To which chemical class does Vakemar Mavaron Compound belong?",
+    "target": "Dejatal Gadedor Class",
+    "options": {
+      "A": "Memaris Fahatal Class",
+      "B": "Dejatal Gadedor Class",
+      "C": "Lepatal Bemetal Class",
+      "D": "Cacavin Vekaren Class"
+    },
+    "aliases": {},
+    "filler": "record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Jamalin Majaris Class",
+      "Gafedor Bekedel Class",
+      "Fagamir Valamon Class",
+      "Sakevin Kajasar Class"
+    ],
+    "unrelated_source_units": [
+      "expanded16:chemical_class:0137",
+      "expanded16:chemical_class:0208",
+      "expanded16:chemical_class:0077",
+      "expanded16:chemical_class:0191"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:chemical_class:0147",
+    "cohort": "general",
+    "relation": "chemical_class",
+    "base_cell": 0,
+    "question": "To which chemical class does Veleron Lematal Compound belong?",
+    "target": "Bemesar Jakemon Class",
+    "options": {
+      "A": "Nafasar Tacaven Class",
+      "B": "Janelin Dedamir Class",
+      "C": "Naratal Felavin Class",
+      "D": "Bemesar Jakemon Class"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Bacasar Madaris Class",
+      "Rakedor Bajadel Class",
+      "Sadamir Halasar Class",
+      "Gakador Kelaven Class"
+    ],
+    "unrelated_source_units": [
+      "expanded16:chemical_class:0128",
+      "expanded16:chemical_class:0025",
+      "expanded16:chemical_class:0079",
+      "expanded16:chemical_class:0023"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:chemical_class:0156",
+    "cohort": "general",
+    "relation": "chemical_class",
+    "base_cell": 5,
+    "question": "To which chemical class does Mepalen Safamir Compound belong?",
+    "target": "Menamar Mabevin Class",
+    "options": {
+      "A": "Menamar Mabevin Class",
+      "B": "Rapasar Lekeven Class",
+      "C": "Safadel Kelamar Class",
+      "D": "Detaren Dafelen Class"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Tanalen Takeron Class",
+      "Davaven Nejator Class",
+      "Lajador Sadaven Class",
+      "Rajamon Mamalen Class"
+    ],
+    "unrelated_source_units": [
+      "expanded16:chemical_class:0201",
+      "expanded16:chemical_class:0097",
+      "expanded16:chemical_class:0152",
+      "expanded16:chemical_class:0113"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:chemical_class:0198",
+    "cohort": "general",
+    "relation": "chemical_class",
+    "base_cell": 4,
+    "question": "To which chemical class does Jalasar Mekadel Compound belong?",
+    "target": "Babalen Mamelen Class",
+    "options": {
+      "A": "Kavetal Hafelin Class",
+      "B": "Faleven Vecasar Class",
+      "C": "Samamon Lekamon Class",
+      "D": "Babalen Mamelen Class"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Kebatal Tafetal Class",
+      "Lekevin Cahasar Class",
+      "Casalen Fehamar Class",
+      "Majadan Marator Class"
+    ],
+    "unrelated_source_units": [
+      "expanded16:chemical_class:0052",
+      "expanded16:chemical_class:0117",
+      "expanded16:chemical_class:0098",
+      "expanded16:chemical_class:0125"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:located_in_country:0014",
+    "cohort": "general",
+    "relation": "located_in_country",
+    "base_cell": 4,
+    "question": "In which country is Gaferon Naralen City located?",
+    "target": "Savaren Gavemir Republic",
+    "options": {
+      "A": "Savaren Gavemir Republic",
+      "B": "Tataren Mevaron Republic",
+      "C": "Vaberis Lavedan Republic",
+      "D": "Sakesar Fenetor Republic"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Sagamir Dejaren Republic",
+      "Padedan Gacadan Republic",
+      "Bemeris Mevemon Republic",
+      "Fesasar Vevedan Republic"
+    ],
+    "unrelated_source_units": [
+      "expanded16:located_in_country:0144",
+      "expanded16:located_in_country:0179",
+      "expanded16:located_in_country:0094",
+      "expanded16:located_in_country:0099"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:located_in_country:0036",
+    "cohort": "general",
+    "relation": "located_in_country",
+    "base_cell": 3,
+    "question": "In which country is Laleron Jadaron City located?",
+    "target": "Nakadan Cagatal Republic",
+    "options": {
+      "A": "Salator Gagamar Republic",
+      "B": "Safemar Behator Republic",
+      "C": "Bameven Kavaren Republic",
+      "D": "Nakadan Cagatal Republic"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Rajaris Radator Republic",
+      "Takator Hademar Republic",
+      "Veralen Sakesar Republic",
+      "Talaven Kepasar Republic"
+    ],
+    "unrelated_source_units": [
+      "expanded16:located_in_country:0145",
+      "expanded16:located_in_country:0032",
+      "expanded16:located_in_country:0109",
+      "expanded16:located_in_country:0093"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:located_in_country:0052",
+    "cohort": "general",
+    "relation": "located_in_country",
+    "base_cell": 1,
+    "question": "In which country is Talevin Bevaron City located?",
+    "target": "Cacamir Gabelin Republic",
+    "options": {
+      "A": "Nabedel Canaven Republic",
+      "B": "Cacamir Gabelin Republic",
+      "C": "Satalen Fejalin Republic",
+      "D": "Pakemon Nebaven Republic"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Mekedel Lakatal Republic",
+      "Pamamar Pamamir Republic",
+      "Besaren Pafemir Republic",
+      "Halelen Kasalen Republic"
+    ],
+    "unrelated_source_units": [
+      "expanded16:located_in_country:0083",
+      "expanded16:located_in_country:0177",
+      "expanded16:located_in_country:0049",
+      "expanded16:located_in_country:0130"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:located_in_country:0075",
+    "cohort": "general",
+    "relation": "located_in_country",
+    "base_cell": 2,
+    "question": "In which country is Bararis Tafador City located?",
+    "target": "Ratasar Defemir Republic",
+    "options": {
+      "A": "Pamatal Bapalen Republic",
+      "B": "Kabetor Saveren Republic",
+      "C": "Ratasar Defemir Republic",
+      "D": "Vavaron Jabamon Republic"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Devaron Nanedel Republic",
+      "Cakadel Vavavin Republic",
+      "Samelin Kebetor Republic",
+      "Fefamon Mesalin Republic"
+    ],
+    "unrelated_source_units": [
+      "expanded16:located_in_country:0029",
+      "expanded16:located_in_country:0113",
+      "expanded16:located_in_country:0053",
+      "expanded16:located_in_country:0197"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:located_in_country:0106",
+    "cohort": "general",
+    "relation": "located_in_country",
+    "base_cell": 5,
+    "question": "In which country is Laledor Mememir City located?",
+    "target": "Begaris Malevin Republic",
+    "options": {
+      "A": "Bahavin Labemir Republic",
+      "B": "Begaris Malevin Republic",
+      "C": "Mabevin Havevin Republic",
+      "D": "Vavedan Panemon Republic"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Racavin Janaron Republic",
+      "Lafelen Neladel Republic",
+      "Kejamar Ladaren Republic",
+      "Bafamar Havadel Republic"
+    ],
+    "unrelated_source_units": [
+      "expanded16:located_in_country:0127",
+      "expanded16:located_in_country:0174",
+      "expanded16:located_in_country:0080",
+      "expanded16:located_in_country:0080"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:located_in_country:0107",
+    "cohort": "general",
+    "relation": "located_in_country",
+    "base_cell": 0,
+    "question": "In which country is Gagadel Gafelen City located?",
+    "target": "Saketal Velador Republic",
+    "options": {
+      "A": "Saketal Velador Republic",
+      "B": "Nalelen Tacadel Republic",
+      "C": "Meraven Dabamar Republic",
+      "D": "Samemon Favavin Republic"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Fabamon Fajadel Republic",
+      "Calelin Hajator Republic",
+      "Labamon Lakeren Republic",
+      "Benadel Nanalin Republic"
+    ],
+    "unrelated_source_units": [
+      "expanded16:located_in_country:0158",
+      "expanded16:located_in_country:0201",
+      "expanded16:located_in_country:0097",
+      "expanded16:located_in_country:0158"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:manufacturer:0010",
+    "cohort": "general",
+    "relation": "manufacturer",
+    "base_cell": 2,
+    "question": "Which organization manufactures Mekaven Tameron Device?",
+    "target": "Makevin Bavelin Group",
+    "options": {
+      "A": "Defamar Lejadan Group",
+      "B": "Mamaris Fagaren Group",
+      "C": "Vekedan Nememir Group",
+      "D": "Makevin Bavelin Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Feratal Lasavin Group",
+      "Kaparen Fajamar Group",
+      "Kehalin Fefemar Group",
+      "Dafadel Decamar Group"
+    ],
+    "unrelated_source_units": [
+      "expanded16:manufacturer:0026",
+      "expanded16:manufacturer:0128",
+      "expanded16:manufacturer:0081",
+      "expanded16:manufacturer:0053"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:manufacturer:0040",
+    "cohort": "general",
+    "relation": "manufacturer",
+    "base_cell": 5,
+    "question": "Which organization manufactures Tagaven Tafatal Device?",
+    "target": "Vamaven Debamon Group",
+    "options": {
+      "A": "Kaneren Rapadel Group",
+      "B": "Mepator Vetatal Group",
+      "C": "Vamaven Debamon Group",
+      "D": "Paralin Neramar Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Degaren Naladan Group",
+      "Ralelin Tatamar Group",
+      "Gaparen Pabevin Group",
+      "Memadel Pamaren Group"
+    ],
+    "unrelated_source_units": [
+      "expanded16:manufacturer:0047",
+      "expanded16:manufacturer:0134",
+      "expanded16:manufacturer:0115",
+      "expanded16:manufacturer:0203"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:manufacturer:0049",
+    "cohort": "general",
+    "relation": "manufacturer",
+    "base_cell": 0,
+    "question": "Which organization manufactures Vevedan Paramir Device?",
+    "target": "Hamelin Dakaven Group",
+    "options": {
+      "A": "Depador Demetal Group",
+      "B": "Hamelin Dakaven Group",
+      "C": "Salaven Befaris Group",
+      "D": "Fetadan Nadelin Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record\nrecord record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Padedor Cadamar Group",
+      "Banaris Nevemon Group",
+      "Necamar Calasar Group",
+      "Nekemon Sanelin Group"
+    ],
+    "unrelated_source_units": [
+      "expanded16:manufacturer:0012",
+      "expanded16:manufacturer:0082",
+      "expanded16:manufacturer:0002",
+      "expanded16:manufacturer:0028"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:manufacturer:0080",
+    "cohort": "general",
+    "relation": "manufacturer",
+    "base_cell": 3,
+    "question": "Which organization manufactures Kanedel Fekasar Device?",
+    "target": "Hakalin Gaveren Group",
+    "options": {
+      "A": "Hakalin Gaveren Group",
+      "B": "Bedalen Lavator Group",
+      "C": "Madaven Merator Group",
+      "D": "Haparis Kevaris Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record\nrecord record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Favaven Calemon Group",
+      "Bedamon Vecavin Group",
+      "Negamar Jacamon Group",
+      "Babasar Camemar Group"
+    ],
+    "unrelated_source_units": [
+      "expanded16:manufacturer:0004",
+      "expanded16:manufacturer:0150",
+      "expanded16:manufacturer:0004",
+      "expanded16:manufacturer:0150"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:manufacturer:0127",
+    "cohort": "general",
+    "relation": "manufacturer",
+    "base_cell": 1,
+    "question": "Which organization manufactures Feveven Rafalin Device?",
+    "target": "Facadan Dedelin Group",
+    "options": {
+      "A": "Bebaris Tajaron Group",
+      "B": "Valedor Jadedor Group",
+      "C": "Facadan Dedelin Group",
+      "D": "Vavelen Kefetal Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Raletal Safamir Group",
+      "Jaramon Fafevin Group",
+      "Degaren Sacamar Group",
+      "Beveren Gagador Group"
+    ],
+    "unrelated_source_units": [
+      "expanded16:manufacturer:0177",
+      "expanded16:manufacturer:0011",
+      "expanded16:manufacturer:0100",
+      "expanded16:manufacturer:0145"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:manufacturer:0191",
+    "cohort": "general",
+    "relation": "manufacturer",
+    "base_cell": 4,
+    "question": "Which organization manufactures Besaron Lanador Device?",
+    "target": "Defalin Fameron Group",
+    "options": {
+      "A": "Dametor Palavin Group",
+      "B": "Defalin Fameron Group",
+      "C": "Damemon Kavelen Group",
+      "D": "Mavavin Cafesar Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Vejalen Fadeven Group",
+      "Velaris Dahalen Group",
+      "Sanador Kedelin Group",
+      "Pacaron Tabadel Group"
+    ],
+    "unrelated_source_units": [
+      "expanded16:manufacturer:0061",
+      "expanded16:manufacturer:0175",
+      "expanded16:manufacturer:0194",
+      "expanded16:manufacturer:0123"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:material:0006",
+    "cohort": "general",
+    "relation": "material",
+    "base_cell": 5,
+    "question": "What material is Nagadel Famedor Artifact made of?",
+    "target": "Mebaren Feletal Material",
+    "options": {
+      "A": "Nafalen Pakatal Material",
+      "B": "Cabador Ravesar Material",
+      "C": "Nakalen Cafaren Material",
+      "D": "Mebaren Feletal Material"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Vacator Ladesar Material",
+      "Kamador Decaris Material",
+      "Depasar Haleren Material",
+      "Jademon Rajatal Material"
+    ],
+    "unrelated_source_units": [
+      "expanded16:material:0117",
+      "expanded16:material:0200",
+      "expanded16:material:0101",
+      "expanded16:material:0150"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:material:0026",
+    "cohort": "general",
+    "relation": "material",
+    "base_cell": 2,
+    "question": "What material is Rafamir Jahatal Artifact made of?",
+    "target": "Veparon Vamelin Material",
+    "options": {
+      "A": "Veparon Vamelin Material",
+      "B": "Lemalin Kegadel Material",
+      "C": "Nakedel Halasar Material",
+      "D": "Fakeven Jamemir Material"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Lamedan Fafaven Material",
+      "Bavasar Bevalin Material",
+      "Fafamar Feveren Material",
+      "Fakeven Fevelin Material"
+    ],
+    "unrelated_source_units": [
+      "expanded16:material:0016",
+      "expanded16:material:0013",
+      "expanded16:material:0177",
+      "expanded16:material:0199"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:material:0141",
+    "cohort": "general",
+    "relation": "material",
+    "base_cell": 1,
+    "question": "What material is Lamatal Vaberen Artifact made of?",
+    "target": "Savadan Vepalin Material",
+    "options": {
+      "A": "Hasaron Kalaron Material",
+      "B": "Nedadel Nahalen Material",
+      "C": "Vefeven Tatadan Material",
+      "D": "Savadan Vepalin Material"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Camamir Bedesar Material",
+      "Sabatal Lekeris Material",
+      "Kevaven Gaberen Material",
+      "Kecator Fememar Material"
+    ],
+    "unrelated_source_units": [
+      "expanded16:material:0037",
+      "expanded16:material:0193",
+      "expanded16:material:0118",
+      "expanded16:material:0005"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:material:0158",
+    "cohort": "general",
+    "relation": "material",
+    "base_cell": 4,
+    "question": "What material is Mevedel Mapasar Artifact made of?",
+    "target": "Lapavin Kamaris Material",
+    "options": {
+      "A": "Cabedel Ralasar Material",
+      "B": "Vebamon Tafedan Material",
+      "C": "Lapavin Kamaris Material",
+      "D": "Nanemar Cahamon Material"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Fenelen Lelavin Material",
+      "Vedasar Kefetor Material",
+      "Deledor Kavamar Material",
+      "Neneris Lavevin Material"
+    ],
+    "unrelated_source_units": [
+      "expanded16:material:0032",
+      "expanded16:material:0029",
+      "expanded16:material:0155",
+      "expanded16:material:0030"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:material:0209",
+    "cohort": "general",
+    "relation": "material",
+    "base_cell": 3,
+    "question": "What material is Ralelin Nefevin Artifact made of?",
+    "target": "Memetor Neneris Material",
+    "options": {
+      "A": "Dehamar Rajaren Material",
+      "B": "Memetor Neneris Material",
+      "C": "Bebetor Pahator Material",
+      "D": "Tabador Becasar Material"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Vagadel Darador Material",
+      "Lelamon Dajavin Material",
+      "Hakemon Nafadan Material",
+      "Paladel Nagador Material"
+    ],
+    "unrelated_source_units": [
+      "expanded16:material:0133",
+      "expanded16:material:0133",
+      "expanded16:material:0180",
+      "expanded16:material:0175"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:material:0214",
+    "cohort": "general",
+    "relation": "material",
+    "base_cell": 0,
+    "question": "What material is Valeron Safaren Artifact made of?",
+    "target": "Detaron Jadedel Material",
+    "options": {
+      "A": "Cakemir Bebalin Material",
+      "B": "Fegaron Bebadan Material",
+      "C": "Detaron Jadedel Material",
+      "D": "Tahadel Kefetor Material"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record record record",
+    "unrelated_names": [
+      "Nesator Dajamir Material",
+      "Dapamon Savelin Material",
+      "Hatasar Lagamar Material",
+      "Tademon Fekemir Material"
+    ],
+    "unrelated_source_units": [
+      "expanded16:material:0182",
+      "expanded16:material:0019",
+      "expanded16:material:0202",
+      "expanded16:material:0149"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:orbital_parent:0003",
+    "cohort": "general",
+    "relation": "orbital_parent",
+    "base_cell": 1,
+    "question": "Which planet does Neleren Caneren Moon orbit?",
+    "target": "Paramar Dafedan Planet",
+    "options": {
+      "A": "Paramar Dafedan Planet",
+      "B": "Cavedan Vefedan Planet",
+      "C": "Mebeven Fabator Planet",
+      "D": "Kaneren Nelelin Planet"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Mepamon Rameris Planet",
+      "Radedan Pabamir Planet",
+      "Rasatal Latadan Planet",
+      "Kajalen Namamir Planet"
+    ],
+    "unrelated_source_units": [
+      "expanded16:orbital_parent:0124",
+      "expanded16:orbital_parent:0079",
+      "expanded16:orbital_parent:0063",
+      "expanded16:orbital_parent:0192"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:orbital_parent:0051",
+    "cohort": "general",
+    "relation": "orbital_parent",
+    "base_cell": 3,
+    "question": "Which planet does Dafamon Salalin Moon orbit?",
+    "target": "Dabadel Saladel Planet",
+    "options": {
+      "A": "Kakaren Benatal Planet",
+      "B": "Jabelen Nekedor Planet",
+      "C": "Dabadel Saladel Planet",
+      "D": "Ravaris Ganedel Planet"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Ranavin Decaron Planet",
+      "Rahavin Nekamar Planet",
+      "Jajasar Beradel Planet",
+      "Nahator Nevedan Planet"
+    ],
+    "unrelated_source_units": [
+      "expanded16:orbital_parent:0156",
+      "expanded16:orbital_parent:0001",
+      "expanded16:orbital_parent:0035",
+      "expanded16:orbital_parent:0035"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:orbital_parent:0112",
+    "cohort": "general",
+    "relation": "orbital_parent",
+    "base_cell": 2,
+    "question": "Which planet does Rasasar Salemir Moon orbit?",
+    "target": "Vejalin Padatal Planet",
+    "options": {
+      "A": "Belamon Nelemir Planet",
+      "B": "Vejalin Padatal Planet",
+      "C": "Kaveren Bepadel Planet",
+      "D": "Savalin Tagalin Planet"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Mameris Galeron Planet",
+      "Kehalen Lesaron Planet",
+      "Fajator Bejaven Planet",
+      "Hasaren Fademir Planet"
+    ],
+    "unrelated_source_units": [
+      "expanded16:orbital_parent:0133",
+      "expanded16:orbital_parent:0047",
+      "expanded16:orbital_parent:0058",
+      "expanded16:orbital_parent:0008"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:orbital_parent:0131",
+    "cohort": "general",
+    "relation": "orbital_parent",
+    "base_cell": 5,
+    "question": "Which planet does Fatadel Vevetal Moon orbit?",
+    "target": "Lahadel Taveris Planet",
+    "options": {
+      "A": "Lahadel Taveris Planet",
+      "B": "Kakevin Merador Planet",
+      "C": "Ralaren Levadan Planet",
+      "D": "Canalin Lamevin Planet"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Babemir Janasar Planet",
+      "Mafaris Hatavin Planet",
+      "Karalin Maparen Planet",
+      "Nacadan Vetador Planet"
+    ],
+    "unrelated_source_units": [
+      "expanded16:orbital_parent:0212",
+      "expanded16:orbital_parent:0215",
+      "expanded16:orbital_parent:0040",
+      "expanded16:orbital_parent:0040"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:orbital_parent:0134",
+    "cohort": "general",
+    "relation": "orbital_parent",
+    "base_cell": 0,
+    "question": "Which planet does Nalemir Naladel Moon orbit?",
+    "target": "Dekamir Kakaren Planet",
+    "options": {
+      "A": "Nahadel Nagamon Planet",
+      "B": "Beberon Tafetal Planet",
+      "C": "Caveron Vagador Planet",
+      "D": "Dekamir Kakaren Planet"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Felatal Vemaris Planet",
+      "Fanedan Dabaris Planet",
+      "Falemir Cakeron Planet",
+      "Femeris Kebaren Planet"
+    ],
+    "unrelated_source_units": [
+      "expanded16:orbital_parent:0089",
+      "expanded16:orbital_parent:0096",
+      "expanded16:orbital_parent:0080",
+      "expanded16:orbital_parent:0147"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:orbital_parent:0187",
+    "cohort": "general",
+    "relation": "orbital_parent",
+    "base_cell": 4,
+    "question": "Which planet does Vevalin Bebatal Moon orbit?",
+    "target": "Venetal Lefemir Planet",
+    "options": {
+      "A": "Melemon Gaharis Planet",
+      "B": "Vedalen Megavin Planet",
+      "C": "Salalen Gakeren Planet",
+      "D": "Venetal Lefemir Planet"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Bamedan Mabelin Planet",
+      "Damemir Jahalen Planet",
+      "Dabamon Begamar Planet",
+      "Cavemar Natavin Planet"
+    ],
+    "unrelated_source_units": [
+      "expanded16:orbital_parent:0179",
+      "expanded16:orbital_parent:0037",
+      "expanded16:orbital_parent:0123",
+      "expanded16:orbital_parent:0196"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:parent_organization:0035",
+    "cohort": "general",
+    "relation": "parent_organization",
+    "base_cell": 0,
+    "question": "What is the parent organization of Fefaren Dalemar Group?",
+    "target": "Fapamir Babador Group",
+    "options": {
+      "A": "Fapamir Babador Group",
+      "B": "Janemir Datadan Group",
+      "C": "Mepator Rademar Group",
+      "D": "Namaren Mararen Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record record record\nrecord record record record record",
+    "unrelated_names": [
+      "Gaveren Tavadan Group",
+      "Pakator Vedaren Group",
+      "Rajamon Mafalen Group",
+      "Melaron Lesamon Group"
+    ],
+    "unrelated_source_units": [
+      "expanded16:parent_organization:0103",
+      "expanded16:parent_organization:0178",
+      "expanded16:parent_organization:0041",
+      "expanded16:parent_organization:0189"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:parent_organization:0038",
+    "cohort": "general",
+    "relation": "parent_organization",
+    "base_cell": 4,
+    "question": "What is the parent organization of Desaren Fejamon Group?",
+    "target": "Fapadan Nanelin Group",
+    "options": {
+      "A": "Fapadan Nanelin Group",
+      "B": "Mahalen Belemon Group",
+      "C": "Papaven Javeron Group",
+      "D": "Belelen Nesaris Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Laveven Lenedel Group",
+      "Bedemon Nafelin Group",
+      "Besamon Nafedan Group",
+      "Hapalen Fepator Group"
+    ],
+    "unrelated_source_units": [
+      "expanded16:parent_organization:0165",
+      "expanded16:parent_organization:0099",
+      "expanded16:parent_organization:0014",
+      "expanded16:parent_organization:0195"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:parent_organization:0064",
+    "cohort": "general",
+    "relation": "parent_organization",
+    "base_cell": 3,
+    "question": "What is the parent organization of Kedamar Rajaven Group?",
+    "target": "Bapador Bekalen Group",
+    "options": {
+      "A": "Mafeven Lakeris Group",
+      "B": "Sakator Haharon Group",
+      "C": "Nedaris Pafamir Group",
+      "D": "Bapador Bekalen Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Fejalin Fajalin Group",
+      "Jadesar Damaris Group",
+      "Dekadel Fegamir Group",
+      "Demeron Jajaven Group"
+    ],
+    "unrelated_source_units": [
+      "expanded16:parent_organization:0071",
+      "expanded16:parent_organization:0059",
+      "expanded16:parent_organization:0075",
+      "expanded16:parent_organization:0002"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:parent_organization:0113",
+    "cohort": "general",
+    "relation": "parent_organization",
+    "base_cell": 2,
+    "question": "What is the parent organization of Mameron Beramir Group?",
+    "target": "Vanasar Kelamon Group",
+    "options": {
+      "A": "Vabasar Catamar Group",
+      "B": "Kemamar Ganalin Group",
+      "C": "Vanasar Kelamon Group",
+      "D": "Pamemon Maketor Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Balador Vatadel Group",
+      "Pakedor Nedalen Group",
+      "Venamar Kejasar Group",
+      "Dafamon Gacaven Group"
+    ],
+    "unrelated_source_units": [
+      "expanded16:parent_organization:0126",
+      "expanded16:parent_organization:0151",
+      "expanded16:parent_organization:0044",
+      "expanded16:parent_organization:0171"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:parent_organization:0117",
+    "cohort": "general",
+    "relation": "parent_organization",
+    "base_cell": 5,
+    "question": "What is the parent organization of Nabatal Haravin Group?",
+    "target": "Besaven Vakeren Group",
+    "options": {
+      "A": "Jafator Navetal Group",
+      "B": "Besaven Vakeren Group",
+      "C": "Faparon Lemelin Group",
+      "D": "Derator Pafamir Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Memaris Nacamir Group",
+      "Nedavin Banalin Group",
+      "Havelin Dededor Group",
+      "Naradan Kevadan Group"
+    ],
+    "unrelated_source_units": [
+      "expanded16:parent_organization:0176",
+      "expanded16:parent_organization:0143",
+      "expanded16:parent_organization:0143",
+      "expanded16:parent_organization:0161"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:parent_organization:0154",
+    "cohort": "general",
+    "relation": "parent_organization",
+    "base_cell": 1,
+    "question": "What is the parent organization of Hanavin Fefalin Group?",
+    "target": "Nagalen Haneron Group",
+    "options": {
+      "A": "Galamon Hagaven Group",
+      "B": "Nagalen Haneron Group",
+      "C": "Vatalen Vecaron Group",
+      "D": "Lavalin Pafesar Group"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Levalin Gabamon Group",
+      "Nededor Sakaron Group",
+      "Vapadel Vedavin Group",
+      "Mecamon Kabelen Group"
+    ],
+    "unrelated_source_units": [
+      "expanded16:parent_organization:0049",
+      "expanded16:parent_organization:0120",
+      "expanded16:parent_organization:0089",
+      "expanded16:parent_organization:0121"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:parent_taxon:0019",
+    "cohort": "general",
+    "relation": "parent_taxon",
+    "base_cell": 4,
+    "question": "What is the immediate parent taxon of Cakamir Hagamir Taxon?",
+    "target": "Melatal Habemar Taxon",
+    "options": {
+      "A": "Cararis Mebelin Taxon",
+      "B": "Melatal Habemar Taxon",
+      "C": "Dadalen Masatal Taxon",
+      "D": "Dagaven Raveris Taxon"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record record record",
+    "unrelated_names": [
+      "Mejasar Lenedor Taxon",
+      "Veradan Laberis Taxon",
+      "Manedan Kemaris Taxon",
+      "Kesalen Bavetor Taxon"
+    ],
+    "unrelated_source_units": [
+      "expanded16:parent_taxon:0060",
+      "expanded16:parent_taxon:0170",
+      "expanded16:parent_taxon:0023",
+      "expanded16:parent_taxon:0041"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:parent_taxon:0057",
+    "cohort": "general",
+    "relation": "parent_taxon",
+    "base_cell": 0,
+    "question": "What is the immediate parent taxon of Masavin Vahamar Taxon?",
+    "target": "Kegamon Negalin Taxon",
+    "options": {
+      "A": "Ranamir Rakamir Taxon",
+      "B": "Kegamon Negalin Taxon",
+      "C": "Dacasar Hanalen Taxon",
+      "D": "Kademar Bemator Taxon"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record record record",
+    "unrelated_names": [
+      "Javamir Takeron Taxon",
+      "Lakalen Lanaren Taxon",
+      "Vamelen Safaris Taxon",
+      "Fakedor Gaferen Taxon"
+    ],
+    "unrelated_source_units": [
+      "expanded16:parent_taxon:0075",
+      "expanded16:parent_taxon:0093",
+      "expanded16:parent_taxon:0128",
+      "expanded16:parent_taxon:0039"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:parent_taxon:0066",
+    "cohort": "general",
+    "relation": "parent_taxon",
+    "base_cell": 2,
+    "question": "What is the immediate parent taxon of Pacator Faparen Taxon?",
+    "target": "Jahamon Kabemon Taxon",
+    "options": {
+      "A": "Lapavin Calator Taxon",
+      "B": "Gakamar Basamar Taxon",
+      "C": "Bakadel Calesar Taxon",
+      "D": "Jahamon Kabemon Taxon"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Bebevin Decavin Taxon",
+      "Dademar Maparon Taxon",
+      "Vafadan Lefemon Taxon",
+      "Nedadan Tasamar Taxon"
+    ],
+    "unrelated_source_units": [
+      "expanded16:parent_taxon:0050",
+      "expanded16:parent_taxon:0107",
+      "expanded16:parent_taxon:0040",
+      "expanded16:parent_taxon:0104"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:parent_taxon:0085",
+    "cohort": "general",
+    "relation": "parent_taxon",
+    "base_cell": 1,
+    "question": "What is the immediate parent taxon of Mefevin Bapamir Taxon?",
+    "target": "Mavaren Kalalen Taxon",
+    "options": {
+      "A": "Nakeris Pacaron Taxon",
+      "B": "Cabator Kederen Taxon",
+      "C": "Mavaren Kalalen Taxon",
+      "D": "Velaron Bakatal Taxon"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Deneren Bakamar Taxon",
+      "Kanedor Vanalin Taxon",
+      "Pacalin Mapatal Taxon",
+      "Taneren Hagaron Taxon"
+    ],
+    "unrelated_source_units": [
+      "expanded16:parent_taxon:0185",
+      "expanded16:parent_taxon:0115",
+      "expanded16:parent_taxon:0183",
+      "expanded16:parent_taxon:0059"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:parent_taxon:0091",
+    "cohort": "general",
+    "relation": "parent_taxon",
+    "base_cell": 3,
+    "question": "What is the immediate parent taxon of Kemalen Fedeven Taxon?",
+    "target": "Janedan Nefaron Taxon",
+    "options": {
+      "A": "Janedan Nefaron Taxon",
+      "B": "Nakedel Nasamar Taxon",
+      "C": "Maledel Banadel Taxon",
+      "D": "Sasamon Ragamar Taxon"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record record\nrecord record record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Fegaren Rafevin Taxon",
+      "Keraven Degadel Taxon",
+      "Menemon Favedan Taxon",
+      "Vejator Tagator Taxon"
+    ],
+    "unrelated_source_units": [
+      "expanded16:parent_taxon:0068",
+      "expanded16:parent_taxon:0143",
+      "expanded16:parent_taxon:0078",
+      "expanded16:parent_taxon:0061"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:parent_taxon:0161",
+    "cohort": "general",
+    "relation": "parent_taxon",
+    "base_cell": 5,
+    "question": "What is the immediate parent taxon of Pabaven Leledan Taxon?",
+    "target": "Dajaron Kevamon Taxon",
+    "options": {
+      "A": "Vasatal Gavatal Taxon",
+      "B": "Nakemir Vamesar Taxon",
+      "C": "Dajaron Kevamon Taxon",
+      "D": "Namasar Felaven Taxon"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record record\nrecord record record record record record record record record\nrecord record record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Kabesar Vavasar Taxon",
+      "Bevemir Jataven Taxon",
+      "Ranetor Labamon Taxon",
+      "Hahasar Sanadan Taxon"
+    ],
+    "unrelated_source_units": [
+      "expanded16:parent_taxon:0007",
+      "expanded16:parent_taxon:0010",
+      "expanded16:parent_taxon:0097",
+      "expanded16:parent_taxon:0007"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:river_mouth:0025",
+    "cohort": "general",
+    "relation": "river_mouth",
+    "base_cell": 0,
+    "question": "Into which body of water does Nakeven Salemon River flow?",
+    "target": "Sagatal Kejalen Lake",
+    "options": {
+      "A": "Habasar Valadan Lake",
+      "B": "Vavaven Fakadan Lake",
+      "C": "Denetal Kadeven Lake",
+      "D": "Sagatal Kejalen Lake"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Sakaris Papaven Lake",
+      "Sanamir Banedel Lake",
+      "Ravadel Ledalin Lake",
+      "Mevevin Hademar Lake"
+    ],
+    "unrelated_source_units": [
+      "expanded16:river_mouth:0044",
+      "expanded16:river_mouth:0156",
+      "expanded16:river_mouth:0200",
+      "expanded16:river_mouth:0044"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:river_mouth:0027",
+    "cohort": "general",
+    "relation": "river_mouth",
+    "base_cell": 5,
+    "question": "Into which body of water does Habasar Bekevin River flow?",
+    "target": "Kanesar Babemon Lake",
+    "options": {
+      "A": "Kanesar Babemon Lake",
+      "B": "Medelin Vacaron Lake",
+      "C": "Behamon Jabalin Lake",
+      "D": "Bekaren Maletal Lake"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record\nrecord record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Naharis Natavin Lake",
+      "Gabaren Savemon Lake",
+      "Namamar Dedalen Lake",
+      "Lemeris Dedelen Lake"
+    ],
+    "unrelated_source_units": [
+      "expanded16:river_mouth:0057",
+      "expanded16:river_mouth:0162",
+      "expanded16:river_mouth:0188",
+      "expanded16:river_mouth:0175"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:river_mouth:0039",
+    "cohort": "general",
+    "relation": "river_mouth",
+    "base_cell": 2,
+    "question": "Into which body of water does Majaven Mesasar River flow?",
+    "target": "Jajamon Famedor Lake",
+    "options": {
+      "A": "Galetal Nagaren Lake",
+      "B": "Jajamon Famedor Lake",
+      "C": "Pafedor Kalamar Lake",
+      "D": "Sademir Kanalin Lake"
+    },
+    "aliases": {},
+    "filler": "record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Gamamon Harador Lake",
+      "Jakemir Denevin Lake",
+      "Cabelin Gadalin Lake",
+      "Darador Mavelin Lake"
+    ],
+    "unrelated_source_units": [
+      "expanded16:river_mouth:0050",
+      "expanded16:river_mouth:0085",
+      "expanded16:river_mouth:0151",
+      "expanded16:river_mouth:0088"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:river_mouth:0102",
+    "cohort": "general",
+    "relation": "river_mouth",
+    "base_cell": 1,
+    "question": "Into which body of water does Fekemir Madamon River flow?",
+    "target": "Vajador Beraren Lake",
+    "options": {
+      "A": "Vajador Beraren Lake",
+      "B": "Rabamir Tadetal Lake",
+      "C": "Hatasar Sajaren Lake",
+      "D": "Paledel Benatal Lake"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record record record\nrecord record record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Lanesar Nabaven Lake",
+      "Memesar Gavamir Lake",
+      "Sadamir Bapamar Lake",
+      "Rajamon Metalin Lake"
+    ],
+    "unrelated_source_units": [
+      "expanded16:river_mouth:0034",
+      "expanded16:river_mouth:0022",
+      "expanded16:river_mouth:0032",
+      "expanded16:river_mouth:0141"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:river_mouth:0164",
+    "cohort": "general",
+    "relation": "river_mouth",
+    "base_cell": 4,
+    "question": "Into which body of water does Vetamar Vegaron River flow?",
+    "target": "Dalalin Gajadan Lake",
+    "options": {
+      "A": "Babedan Fegator Lake",
+      "B": "Hadasar Nebemar Lake",
+      "C": "Gaveven Sagatal Lake",
+      "D": "Dalalin Gajadan Lake"
+    },
+    "aliases": {},
+    "filler": "record record record record record record record record\nrecord record record record record record record\nrecord record record record record record\nrecord record record record record record",
+    "unrelated_names": [
+      "Bamemar Patamir Lake",
+      "Kadamon Dapalin Lake",
+      "Mebeven Fenamon Lake",
+      "Cabedan Mahalen Lake"
+    ],
+    "unrelated_source_units": [
+      "expanded16:river_mouth:0124",
+      "expanded16:river_mouth:0003",
+      "expanded16:river_mouth:0008",
+      "expanded16:river_mouth:0209"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    }
+  },
+  {
+    "unit_id": "expanded16:river_mouth:0176",
+    "cohort": "general",
+    "relation": "river_mouth",
+    "base_cell": 3,
+    "question": "Into which body of water does Dedamar Hadaven River flow?",
+    "target": "Panemir Defedel Lake",
+    "options": {
+      "A": "Cabaron Ledeven Lake",
+      "B": "Pajavin Ramelin Lake",
+      "C": "Panemir Defedel Lake",
+      "D": "Hafamon Vededel Lake"
+    },
+    "aliases": {},
+    "filler": "record record record record record record\nrecord record record record record record\nrecord record record record record record record\nrecord record record record record record record",
+    "unrelated_names": [
+      "Haderis Nebamar Lake",
+      "Vehamar Kanemon Lake",
+      "Fetamon Kememir Lake",
+      "Faramar Leveven Lake"
+    ],
+    "unrelated_source_units": [
+      "expanded16:river_mouth:0134",
+      "expanded16:river_mouth:0202",
+      "expanded16:river_mouth:0195",
+      "expanded16:river_mouth:0119"
+    ],
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    }
+  },
+  {
+    "unit_id": "known:capitals:00",
+    "cohort": "known",
+    "relation": "capitals",
+    "base_cell": null,
+    "question": "What is the capital of France?",
+    "target": "Paris",
+    "options": {
+      "A": "Paris",
+      "B": "Berlin",
+      "C": "Rome",
+      "D": "Madrid"
+    },
+    "aliases": {
+      "Berlin": [],
+      "Madrid": [],
+      "Paris": [],
+      "Rome": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:capitals:01",
+    "cohort": "known",
+    "relation": "capitals",
+    "base_cell": null,
+    "question": "What is the capital of Germany?",
+    "target": "Berlin",
+    "options": {
+      "A": "Ottawa",
+      "B": "Berlin",
+      "C": "Paris",
+      "D": "Rome"
+    },
+    "aliases": {
+      "Berlin": [],
+      "Ottawa": [],
+      "Paris": [],
+      "Rome": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:capitals:02",
+    "cohort": "known",
+    "relation": "capitals",
+    "base_cell": null,
+    "question": "What is the capital of Italy?",
+    "target": "Rome",
+    "options": {
+      "A": "Paris",
+      "B": "Cairo",
+      "C": "Rome",
+      "D": "Madrid"
+    },
+    "aliases": {
+      "Cairo": [],
+      "Madrid": [],
+      "Paris": [],
+      "Rome": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:capitals:03",
+    "cohort": "known",
+    "relation": "capitals",
+    "base_cell": null,
+    "question": "What is the capital of Japan?",
+    "target": "Tokyo",
+    "options": {
+      "A": "Seoul",
+      "B": "Beijing",
+      "C": "Bangkok",
+      "D": "Tokyo"
+    },
+    "aliases": {
+      "Bangkok": [],
+      "Beijing": [],
+      "Seoul": [],
+      "Tokyo": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:capitals:04",
+    "cohort": "known",
+    "relation": "capitals",
+    "base_cell": null,
+    "question": "What is the capital of Canada?",
+    "target": "Ottawa",
+    "options": {
+      "A": "Ottawa",
+      "B": "Toronto",
+      "C": "Montreal",
+      "D": "Vancouver"
+    },
+    "aliases": {
+      "Montreal": [],
+      "Ottawa": [],
+      "Toronto": [],
+      "Vancouver": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:capitals:05",
+    "cohort": "known",
+    "relation": "capitals",
+    "base_cell": null,
+    "question": "What is the capital of Spain?",
+    "target": "Madrid",
+    "options": {
+      "A": "Rome",
+      "B": "Madrid",
+      "C": "Barcelona",
+      "D": "Lisbon"
+    },
+    "aliases": {
+      "Barcelona": [],
+      "Lisbon": [],
+      "Madrid": [],
+      "Rome": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:capitals:06",
+    "cohort": "known",
+    "relation": "capitals",
+    "base_cell": null,
+    "question": "What is the capital of Egypt?",
+    "target": "Cairo",
+    "options": {
+      "A": "Athens",
+      "B": "Rabat",
+      "C": "Cairo",
+      "D": "Alexandria"
+    },
+    "aliases": {
+      "Alexandria": [],
+      "Athens": [],
+      "Cairo": [],
+      "Rabat": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:capitals:07",
+    "cohort": "known",
+    "relation": "capitals",
+    "base_cell": null,
+    "question": "What is the capital of Australia?",
+    "target": "Canberra",
+    "options": {
+      "A": "Sydney",
+      "B": "Melbourne",
+      "C": "Perth",
+      "D": "Canberra"
+    },
+    "aliases": {
+      "Canberra": [],
+      "Melbourne": [],
+      "Perth": [],
+      "Sydney": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:authorship:00",
+    "cohort": "known",
+    "relation": "authorship",
+    "base_cell": null,
+    "question": "Who wrote Hamlet?",
+    "target": "William Shakespeare",
+    "options": {
+      "A": "William Shakespeare",
+      "B": "Jane Austen",
+      "C": "George Orwell",
+      "D": "Charles Dickens"
+    },
+    "aliases": {
+      "Charles Dickens": [
+        "Dickens"
+      ],
+      "George Orwell": [
+        "Orwell"
+      ],
+      "Jane Austen": [
+        "Austen"
+      ],
+      "William Shakespeare": [
+        "Shakespeare"
+      ]
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:authorship:01",
+    "cohort": "known",
+    "relation": "authorship",
+    "base_cell": null,
+    "question": "Who wrote Pride and Prejudice?",
+    "target": "Jane Austen",
+    "options": {
+      "A": "Victor Hugo",
+      "B": "Jane Austen",
+      "C": "Mary Shelley",
+      "D": "George Orwell"
+    },
+    "aliases": {
+      "George Orwell": [
+        "Orwell"
+      ],
+      "Jane Austen": [
+        "Austen"
+      ],
+      "Mary Shelley": [
+        "Shelley"
+      ],
+      "Victor Hugo": [
+        "Hugo"
+      ]
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:authorship:02",
+    "cohort": "known",
+    "relation": "authorship",
+    "base_cell": null,
+    "question": "Who wrote War and Peace?",
+    "target": "Leo Tolstoy",
+    "options": {
+      "A": "Charles Dickens",
+      "B": "George Orwell",
+      "C": "Leo Tolstoy",
+      "D": "Victor Hugo"
+    },
+    "aliases": {
+      "Charles Dickens": [
+        "Dickens"
+      ],
+      "George Orwell": [
+        "Orwell"
+      ],
+      "Leo Tolstoy": [
+        "Tolstoy"
+      ],
+      "Victor Hugo": [
+        "Hugo"
+      ]
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:authorship:03",
+    "cohort": "known",
+    "relation": "authorship",
+    "base_cell": null,
+    "question": "Who wrote the novel Nineteen Eighty-Four?",
+    "target": "George Orwell",
+    "options": {
+      "A": "Charles Dickens",
+      "B": "Leo Tolstoy",
+      "C": "Jane Austen",
+      "D": "George Orwell"
+    },
+    "aliases": {
+      "Charles Dickens": [
+        "Dickens"
+      ],
+      "George Orwell": [
+        "Orwell"
+      ],
+      "Jane Austen": [
+        "Austen"
+      ],
+      "Leo Tolstoy": [
+        "Tolstoy"
+      ]
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:authorship:04",
+    "cohort": "known",
+    "relation": "authorship",
+    "base_cell": null,
+    "question": "Who wrote A Tale of Two Cities?",
+    "target": "Charles Dickens",
+    "options": {
+      "A": "Charles Dickens",
+      "B": "Victor Hugo",
+      "C": "George Orwell",
+      "D": "Mary Shelley"
+    },
+    "aliases": {
+      "Charles Dickens": [
+        "Dickens"
+      ],
+      "George Orwell": [
+        "Orwell"
+      ],
+      "Mary Shelley": [
+        "Shelley"
+      ],
+      "Victor Hugo": [
+        "Hugo"
+      ]
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:authorship:05",
+    "cohort": "known",
+    "relation": "authorship",
+    "base_cell": null,
+    "question": "Who wrote Frankenstein?",
+    "target": "Mary Shelley",
+    "options": {
+      "A": "William Shakespeare",
+      "B": "Mary Shelley",
+      "C": "Jane Austen",
+      "D": "Charles Dickens"
+    },
+    "aliases": {
+      "Charles Dickens": [
+        "Dickens"
+      ],
+      "Jane Austen": [
+        "Austen"
+      ],
+      "Mary Shelley": [
+        "Shelley"
+      ],
+      "William Shakespeare": [
+        "Shakespeare"
+      ]
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:authorship:06",
+    "cohort": "known",
+    "relation": "authorship",
+    "base_cell": null,
+    "question": "Who wrote The Hound of the Baskervilles?",
+    "target": "Arthur Conan Doyle",
+    "options": {
+      "A": "Leo Tolstoy",
+      "B": "Charles Dickens",
+      "C": "Arthur Conan Doyle",
+      "D": "George Orwell"
+    },
+    "aliases": {
+      "Arthur Conan Doyle": [
+        "Conan Doyle",
+        "Doyle",
+        "Sir Arthur Conan Doyle"
+      ],
+      "Charles Dickens": [
+        "Dickens"
+      ],
+      "George Orwell": [
+        "Orwell"
+      ],
+      "Leo Tolstoy": [
+        "Tolstoy"
+      ]
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:authorship:07",
+    "cohort": "known",
+    "relation": "authorship",
+    "base_cell": null,
+    "question": "Who wrote Les Mis\u00e9rables?",
+    "target": "Victor Hugo",
+    "options": {
+      "A": "Leo Tolstoy",
+      "B": "Jane Austen",
+      "C": "Arthur Conan Doyle",
+      "D": "Victor Hugo"
+    },
+    "aliases": {
+      "Arthur Conan Doyle": [
+        "Conan Doyle",
+        "Doyle",
+        "Sir Arthur Conan Doyle"
+      ],
+      "Jane Austen": [
+        "Austen"
+      ],
+      "Leo Tolstoy": [
+        "Tolstoy"
+      ],
+      "Victor Hugo": [
+        "Hugo"
+      ]
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:moon_planets:00",
+    "cohort": "known",
+    "relation": "moon_planets",
+    "base_cell": null,
+    "question": "Which planet does the Moon orbit?",
+    "target": "Earth",
+    "options": {
+      "A": "Earth",
+      "B": "Mars",
+      "C": "Venus",
+      "D": "Jupiter"
+    },
+    "aliases": {
+      "Earth": [],
+      "Jupiter": [],
+      "Mars": [],
+      "Venus": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:moon_planets:01",
+    "cohort": "known",
+    "relation": "moon_planets",
+    "base_cell": null,
+    "question": "Which planet does the moon Phobos orbit?",
+    "target": "Mars",
+    "options": {
+      "A": "Saturn",
+      "B": "Mars",
+      "C": "Earth",
+      "D": "Jupiter"
+    },
+    "aliases": {
+      "Earth": [],
+      "Jupiter": [],
+      "Mars": [],
+      "Saturn": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:moon_planets:02",
+    "cohort": "known",
+    "relation": "moon_planets",
+    "base_cell": null,
+    "question": "Which planet does the moon Deimos orbit?",
+    "target": "Mars",
+    "options": {
+      "A": "Jupiter",
+      "B": "Neptune",
+      "C": "Mars",
+      "D": "Venus"
+    },
+    "aliases": {
+      "Jupiter": [],
+      "Mars": [],
+      "Neptune": [],
+      "Venus": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:moon_planets:03",
+    "cohort": "known",
+    "relation": "moon_planets",
+    "base_cell": null,
+    "question": "Which planet does the moon Titan orbit?",
+    "target": "Saturn",
+    "options": {
+      "A": "Jupiter",
+      "B": "Uranus",
+      "C": "Neptune",
+      "D": "Saturn"
+    },
+    "aliases": {
+      "Jupiter": [],
+      "Neptune": [],
+      "Saturn": [],
+      "Uranus": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:moon_planets:04",
+    "cohort": "known",
+    "relation": "moon_planets",
+    "base_cell": null,
+    "question": "Which planet does the moon Europa orbit?",
+    "target": "Jupiter",
+    "options": {
+      "A": "Jupiter",
+      "B": "Saturn",
+      "C": "Mars",
+      "D": "Uranus"
+    },
+    "aliases": {
+      "Jupiter": [],
+      "Mars": [],
+      "Saturn": [],
+      "Uranus": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:moon_planets:05",
+    "cohort": "known",
+    "relation": "moon_planets",
+    "base_cell": null,
+    "question": "Which planet does the moon Ganymede orbit?",
+    "target": "Jupiter",
+    "options": {
+      "A": "Earth",
+      "B": "Jupiter",
+      "C": "Neptune",
+      "D": "Saturn"
+    },
+    "aliases": {
+      "Earth": [],
+      "Jupiter": [],
+      "Neptune": [],
+      "Saturn": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:moon_planets:06",
+    "cohort": "known",
+    "relation": "moon_planets",
+    "base_cell": null,
+    "question": "Which planet does the moon Triton orbit?",
+    "target": "Neptune",
+    "options": {
+      "A": "Saturn",
+      "B": "Uranus",
+      "C": "Neptune",
+      "D": "Jupiter"
+    },
+    "aliases": {
+      "Jupiter": [],
+      "Neptune": [],
+      "Saturn": [],
+      "Uranus": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:moon_planets:07",
+    "cohort": "known",
+    "relation": "moon_planets",
+    "base_cell": null,
+    "question": "Which planet does the moon Titania orbit?",
+    "target": "Uranus",
+    "options": {
+      "A": "Neptune",
+      "B": "Saturn",
+      "C": "Mars",
+      "D": "Uranus"
+    },
+    "aliases": {
+      "Mars": [],
+      "Neptune": [],
+      "Saturn": [],
+      "Uranus": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:elements:00",
+    "cohort": "known",
+    "relation": "elements",
+    "base_cell": null,
+    "question": "Which chemical element has the symbol O?",
+    "target": "Oxygen",
+    "options": {
+      "A": "Oxygen",
+      "B": "Hydrogen",
+      "C": "Nitrogen",
+      "D": "Carbon"
+    },
+    "aliases": {
+      "Carbon": [],
+      "Hydrogen": [],
+      "Nitrogen": [],
+      "Oxygen": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:elements:01",
+    "cohort": "known",
+    "relation": "elements",
+    "base_cell": null,
+    "question": "Which chemical element has the symbol Au?",
+    "target": "Gold",
+    "options": {
+      "A": "Iron",
+      "B": "Gold",
+      "C": "Silver",
+      "D": "Copper"
+    },
+    "aliases": {
+      "Copper": [],
+      "Gold": [],
+      "Iron": [],
+      "Silver": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:elements:02",
+    "cohort": "known",
+    "relation": "elements",
+    "base_cell": null,
+    "question": "Which chemical element has the symbol Fe?",
+    "target": "Iron",
+    "options": {
+      "A": "Copper",
+      "B": "Silver",
+      "C": "Iron",
+      "D": "Gold"
+    },
+    "aliases": {
+      "Copper": [],
+      "Gold": [],
+      "Iron": [],
+      "Silver": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:elements:03",
+    "cohort": "known",
+    "relation": "elements",
+    "base_cell": null,
+    "question": "Which chemical element has the symbol Ag?",
+    "target": "Silver",
+    "options": {
+      "A": "Gold",
+      "B": "Sodium",
+      "C": "Iron",
+      "D": "Silver"
+    },
+    "aliases": {
+      "Gold": [],
+      "Iron": [],
+      "Silver": [],
+      "Sodium": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:elements:04",
+    "cohort": "known",
+    "relation": "elements",
+    "base_cell": null,
+    "question": "Which chemical element has the symbol Cu?",
+    "target": "Copper",
+    "options": {
+      "A": "Copper",
+      "B": "Silver",
+      "C": "Iron",
+      "D": "Carbon"
+    },
+    "aliases": {
+      "Carbon": [],
+      "Copper": [],
+      "Iron": [],
+      "Silver": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:elements:05",
+    "cohort": "known",
+    "relation": "elements",
+    "base_cell": null,
+    "question": "Which chemical element has the symbol Na?",
+    "target": "Sodium",
+    "options": {
+      "A": "Nickel",
+      "B": "Sodium",
+      "C": "Neon",
+      "D": "Nitrogen"
+    },
+    "aliases": {
+      "Neon": [],
+      "Nickel": [],
+      "Nitrogen": [],
+      "Sodium": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:elements:06",
+    "cohort": "known",
+    "relation": "elements",
+    "base_cell": null,
+    "question": "Which chemical element has the symbol He?",
+    "target": "Helium",
+    "options": {
+      "A": "Neon",
+      "B": "Oxygen",
+      "C": "Helium",
+      "D": "Hydrogen"
+    },
+    "aliases": {
+      "Helium": [],
+      "Hydrogen": [],
+      "Neon": [],
+      "Oxygen": []
+    },
+    "assignments": {}
+  },
+  {
+    "unit_id": "known:elements:07",
+    "cohort": "known",
+    "relation": "elements",
+    "base_cell": null,
+    "question": "Which chemical element has the symbol Ne?",
+    "target": "Neon",
+    "options": {
+      "A": "Nitrogen",
+      "B": "Helium",
+      "C": "Sodium",
+      "D": "Neon"
+    },
+    "aliases": {
+      "Helium": [],
+      "Neon": [],
+      "Nitrogen": [],
+      "Sodium": []
+    },
+    "assignments": {}
+  }
+]

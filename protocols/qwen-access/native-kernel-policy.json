@@ -1,0 +1,885 @@
+{
+  "schema": 1,
+  "status": "frozen_for_native_inference_validation",
+  "scope": "qwen_native_inference_only",
+  "runtime": {
+    "torch": "2.13.0+cu130",
+    "triton": "3.7.1",
+    "fla-core": "0.6.0",
+    "transformers": "5.8.0"
+  },
+  "runtime_sources": {
+    "triton.runtime.autotuner": "40f5e142806219942585a16742e9f3721d5bfef88145b571cf389f9aec6460bb",
+    "fla.ops.utils.cache": "a8ffda1ca609efaf366207a87ad5002253d39fd4b5e1fd9446345245d110e6f9",
+    "fla.utils.env": "2c965b41300b94aa5c4b6770b7b241bff01d959f1887b2c2eed0830c9b340f63",
+    "fla.modules.norm.l2norm": "c33ae99f25e15b4b336978dcb6bf3e8ce7e0b18f1fd1c2ece0d92c4b4b532210",
+    "fla.modules.norm.fused_norm_gate": "481d5f635ddda176c648fcd7f6625042d6c86662f1ee90b702366bf1a4079dfb",
+    "fla.ops.utils.cumsum": "4929c2f22adcb2b6cb57179a4aaee0ee75b970e6dd931c67ab6deeae68a2f324",
+    "fla.ops.gated_delta_rule.chunk_fwd": "09ab23a57ee31dcda63785ad7e5bd0ff803efebab93ff69c0d05b103b5ae24f6",
+    "fla.ops.gated_delta_rule.wy_fast": "3689cf7aa45c6a21e66074edea280febd5ed893dc1ae5da9ee23aa9a57a672ae",
+    "fla.ops.common.chunk_delta_h": "ac9d7c0b841e8bab354ac1e6336b289460709fa5cfa3d466e0d87577b3e5d651",
+    "fla.ops.common.chunk_o": "1f49bbccafec99563bd8a00d10ac70651d8ced353c3ace96199fe61b94a286a2"
+  },
+  "helper_sha256": "024e85b66c88c0091a2167c62daec6e59afc1587feb905e6d61300c0964c3e5a",
+  "chosen_snapshot_sha256": "77f224bf88561894d561f5d550b2b53347f8021d274c0ecb3a1b9322e051dbe7",
+  "shape_coverage_sha256": "57387e5dacd3b79057d6ed1b86f3afeb1d7034d87d856fe88d7bd9098706a21e",
+  "numerical_policy": {
+    "matmul_allow_tf32": false,
+    "allow_bf16_reduced_precision_reduction": true,
+    "forward_dtype": "bfloat16"
+  },
+  "kernels": [
+    {
+      "identity": {
+        "kernel_id": "fla.modules.norm.fused_norm_gate:layer_norm_gated_fwd_kernel",
+        "source_file_sha256": "481d5f635ddda176c648fcd7f6625042d6c86662f1ee90b702366bf1a4079dfb",
+        "jit_source_sha256": "53e5349adf9aa9f9f9deab977fa8eda436946da7598eda5fe9ca1eaa52efab3b",
+        "keys": [
+          "D",
+          "NB",
+          "IS_RMS_NORM",
+          "STORE_RESIDUAL_OUT",
+          "HAS_RESIDUAL",
+          "HAS_WEIGHT"
+        ],
+        "arg_names": [
+          "x",
+          "g",
+          "y",
+          "w",
+          "b",
+          "residual",
+          "residual_out",
+          "mean",
+          "rstd",
+          "eps",
+          "T",
+          "D",
+          "BT",
+          "BD",
+          "NB",
+          "ACTIVATION",
+          "IS_RMS_NORM",
+          "STORE_RESIDUAL_OUT",
+          "HAS_RESIDUAL",
+          "HAS_WEIGHT",
+          "HAS_BIAS"
+        ],
+        "candidate_configs_sha256": "4e3d84ab88ac24a0b79704f8190d53b40bcefebd301911b2702fa3696bc68db2"
+      },
+      "entries": [
+        {
+          "key": [
+            128,
+            1,
+            true,
+            false,
+            false,
+            true,
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.float32"
+          ],
+          "config": {
+            "kwargs": {
+              "BT": 16
+            },
+            "num_warps": 16,
+            "num_ctas": 1,
+            "num_stages": 3,
+            "maxnreg": null,
+            "pre_hook": null,
+            "ir_override": null
+          },
+          "selection_evidence": {
+            "origin": "prior_node_a_persisted_native_cache",
+            "raw_cache_file_sha256": "39c459d8a3c027b0077e3bb623507325f0826dfa11c5a97867b476a89199b4ac",
+            "triton_cache_key": "5UHRMQBV3NHBDOYOZ7NXEPWTYV4SO6QB5YKDUNR452PNLCIQ2FFQ"
+          }
+        }
+      ]
+    },
+    {
+      "identity": {
+        "kernel_id": "fla.modules.norm.l2norm:l2norm_fwd_kernel",
+        "source_file_sha256": "c33ae99f25e15b4b336978dcb6bf3e8ce7e0b18f1fd1c2ece0d92c4b4b532210",
+        "jit_source_sha256": "9a0655e18053129d5d8e54557e4cd5b2cc9d3317479061754a7a0be85d5bee3a",
+        "keys": [
+          "D",
+          "NB"
+        ],
+        "arg_names": [
+          "x",
+          "y",
+          "rstd",
+          "eps",
+          "T",
+          "D",
+          "BD",
+          "NB",
+          "BT"
+        ],
+        "candidate_configs_sha256": "9f54c870b92146c6897adb99de561803c7c28301e9096ce468d56117b075f3b0"
+      },
+      "entries": [
+        {
+          "key": [
+            128,
+            1,
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.float32"
+          ],
+          "config": {
+            "kwargs": {
+              "BT": 32
+            },
+            "num_warps": 16,
+            "num_ctas": 1,
+            "num_stages": 3,
+            "maxnreg": null,
+            "pre_hook": null,
+            "ir_override": null
+          },
+          "selection_evidence": {
+            "origin": "prior_node_a_persisted_native_cache",
+            "raw_cache_file_sha256": "b3cb130728982d31f66ecbdeacc22ae0848926d7a86f973ea50b1c5072a57972",
+            "triton_cache_key": "QSMMNFCKEIY4MF3Q4SW2ITFUD26A5GSJ5UCAP3C3VPHPVQSPMRTQ"
+          }
+        }
+      ]
+    },
+    {
+      "identity": {
+        "kernel_id": "fla.ops.common.chunk_delta_h:chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+        "source_file_sha256": "ac9d7c0b841e8bab354ac1e6336b289460709fa5cfa3d466e0d87577b3e5d651",
+        "jit_source_sha256": "4ed636e531a368bf83aa839d59af6c745f388fa8814cecd522daca2f1013153f",
+        "keys": [
+          "H",
+          "HV",
+          "K",
+          "V",
+          "BT",
+          "STATE_V_FIRST"
+        ],
+        "arg_names": [
+          "k",
+          "v",
+          "w",
+          "v_new",
+          "g",
+          "gk",
+          "h",
+          "h0",
+          "ht",
+          "cu_seqlens",
+          "chunk_offsets",
+          "T",
+          "H",
+          "HV",
+          "K",
+          "V",
+          "BT",
+          "BV",
+          "USE_G",
+          "USE_GK",
+          "USE_INITIAL_STATE",
+          "STORE_FINAL_STATE",
+          "SAVE_NEW_VALUE",
+          "STATE_V_FIRST",
+          "IS_VARLEN"
+        ],
+        "candidate_configs_sha256": "99d2b2a6d0d447aeb5c9323f9a5e2621ae6dce8bb86f491e81c1ac8920794a75"
+      },
+      "entries": [
+        {
+          "key": [
+            48,
+            48,
+            128,
+            128,
+            64,
+            false,
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.float32",
+            "torch.bfloat16",
+            "torch.float32"
+          ],
+          "config": {
+            "kwargs": {
+              "BV": 64
+            },
+            "num_warps": 4,
+            "num_ctas": 1,
+            "num_stages": 3,
+            "maxnreg": null,
+            "pre_hook": null,
+            "ir_override": null
+          },
+          "selection_evidence": {
+            "origin": "prior_node_a_persisted_native_cache",
+            "raw_cache_file_sha256": "63153ac44b61a574bd18760baae9ead5b4db460d4f7b579f63707743842c6314",
+            "triton_cache_key": "N4G6ENHAWCFDQ3Y7PVVOTEAWHL4I624BOAAYZD663IUFMEZ6OIHQ"
+          }
+        },
+        {
+          "key": [
+            48,
+            48,
+            128,
+            128,
+            64,
+            false,
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.float32",
+            "torch.bfloat16"
+          ],
+          "config": {
+            "kwargs": {
+              "BV": 64
+            },
+            "num_warps": 4,
+            "num_ctas": 1,
+            "num_stages": 2,
+            "maxnreg": null,
+            "pre_hook": null,
+            "ir_override": null
+          },
+          "selection_evidence": {
+            "origin": "prior_node_a_persisted_native_cache",
+            "raw_cache_file_sha256": "0b62903243b6f3cc86e837764c6e83ccb5dbb04a2c2039137706c4c831b29bff",
+            "triton_cache_key": "EATWZJMKZVQ4HPT65YLKZRPWBADJ75C5FOMWFLGOLVEBR7TBQ4CQ"
+          }
+        }
+      ]
+    },
+    {
+      "identity": {
+        "kernel_id": "fla.ops.common.chunk_o:chunk_fwd_kernel_o",
+        "source_file_sha256": "1f49bbccafec99563bd8a00d10ac70651d8ced353c3ace96199fe61b94a286a2",
+        "jit_source_sha256": "5c762ed48adcbcd53de5aa2045e18f52631400e4992d58e0d9553737469d27d2",
+        "keys": [
+          "H",
+          "HV",
+          "K",
+          "V",
+          "BT",
+          "STATE_V_FIRST"
+        ],
+        "arg_names": [
+          "q",
+          "k",
+          "v",
+          "h",
+          "g",
+          "g_gamma",
+          "o",
+          "cu_seqlens",
+          "chunk_indices",
+          "scale",
+          "T",
+          "H",
+          "HV",
+          "K",
+          "V",
+          "BT",
+          "BK",
+          "BV",
+          "USE_G",
+          "USE_G_GAMMA",
+          "STATE_V_FIRST",
+          "IS_VARLEN"
+        ],
+        "candidate_configs_sha256": "63e88f5779265acb38dc2cb0c98bb4a9db0de60ce833432def86c7854d57e770"
+      },
+      "entries": [
+        {
+          "key": [
+            48,
+            48,
+            128,
+            128,
+            64,
+            false,
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.float32",
+            "torch.bfloat16"
+          ],
+          "config": {
+            "kwargs": {
+              "BK": 64,
+              "BV": 64
+            },
+            "num_warps": 4,
+            "num_ctas": 1,
+            "num_stages": 3,
+            "maxnreg": null,
+            "pre_hook": null,
+            "ir_override": null
+          },
+          "selection_evidence": {
+            "origin": "prior_node_a_persisted_native_cache",
+            "raw_cache_file_sha256": "378b93b6cbd9c9c6fdbe2403381fcd30dfb4296da46330095e8abe6b9af45ffb",
+            "triton_cache_key": "HDJM5BFHHT2JLOUPQU2DO4CIEDFRGET7P5WLDISAWQAKDRGZVVLA"
+          }
+        }
+      ]
+    },
+    {
+      "identity": {
+        "kernel_id": "fla.ops.gated_delta_rule.chunk_fwd:chunk_gated_delta_rule_fwd_kkt_solve_kernel",
+        "source_file_sha256": "09ab23a57ee31dcda63785ad7e5bd0ff803efebab93ff69c0d05b103b5ae24f6",
+        "jit_source_sha256": "8565e3c39bd0dbb594ede70643f98ce4b0b0191d8ad76fca5aba9234334455bc",
+        "keys": [
+          "H",
+          "HV",
+          "K",
+          "BC"
+        ],
+        "arg_names": [
+          "k",
+          "g",
+          "beta",
+          "A",
+          "cu_seqlens",
+          "chunk_indices",
+          "T",
+          "H",
+          "HV",
+          "K",
+          "BT",
+          "BC",
+          "BK",
+          "USE_G",
+          "IS_VARLEN"
+        ],
+        "candidate_configs_sha256": "a9485fc2ce68fdb759786426f0fc0db18683daee6061e170578b9dbeb6056b3c"
+      },
+      "entries": [
+        {
+          "key": [
+            48,
+            48,
+            128,
+            16,
+            "torch.bfloat16",
+            "torch.float32",
+            "torch.bfloat16",
+            "torch.bfloat16"
+          ],
+          "config": {
+            "kwargs": {
+              "BK": 64
+            },
+            "num_warps": 2,
+            "num_ctas": 1,
+            "num_stages": 3,
+            "maxnreg": null,
+            "pre_hook": null,
+            "ir_override": null
+          },
+          "selection_evidence": {
+            "origin": "prior_node_a_persisted_native_cache",
+            "raw_cache_file_sha256": "cb0613081bf21885213f952c481f8b429c84401f573dda0a3b17075b1c9036ef",
+            "triton_cache_key": "IYV6ANUXKATBWAPDVBENWRNGLPLISFPR3QQKTSONQJOMFCRL6XRQ"
+          }
+        }
+      ]
+    },
+    {
+      "identity": {
+        "kernel_id": "fla.ops.gated_delta_rule.wy_fast:recompute_w_u_fwd_kernel",
+        "source_file_sha256": "3689cf7aa45c6a21e66074edea280febd5ed893dc1ae5da9ee23aa9a57a672ae",
+        "jit_source_sha256": "10b71dbb9c04c0440dd0987abda584f28d29b26554e4a978fd777743f7f252d5",
+        "keys": [
+          "H",
+          "HV",
+          "K",
+          "V",
+          "BT",
+          "BK",
+          "BV",
+          "IS_VARLEN"
+        ],
+        "arg_names": [
+          "k",
+          "v",
+          "beta",
+          "w",
+          "u",
+          "A",
+          "g",
+          "cu_seqlens",
+          "chunk_indices",
+          "T",
+          "H",
+          "HV",
+          "K",
+          "V",
+          "BT",
+          "BK",
+          "BV",
+          "USE_G",
+          "IS_VARLEN"
+        ],
+        "candidate_configs_sha256": "74d9a8a5535899854b752817eee350913ea92abe4259c1062f890f9cf9b42a5e"
+      },
+      "entries": [
+        {
+          "key": [
+            48,
+            48,
+            128,
+            128,
+            64,
+            64,
+            64,
+            false,
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.bfloat16",
+            "torch.float32"
+          ],
+          "config": {
+            "kwargs": {},
+            "num_warps": 4,
+            "num_ctas": 1,
+            "num_stages": 3,
+            "maxnreg": null,
+            "pre_hook": null,
+            "ir_override": null
+          },
+          "selection_evidence": {
+            "origin": "prior_node_a_persisted_native_cache",
+            "raw_cache_file_sha256": "91bc86456bfa0dfecded38c9d00cfe6f3e9c43ae6330cc8a6526c1f00c958a9d",
+            "triton_cache_key": "4SPGI7KDB6L6YDXMQME7O42EZ5BZBCIGLBWKNY62URVBLNFDRZXA"
+          }
+        }
+      ]
+    },
+    {
+      "identity": {
+        "kernel_id": "fla.ops.utils.cumsum:chunk_local_cumsum_scalar_kernel",
+        "source_file_sha256": "4929c2f22adcb2b6cb57179a4aaee0ee75b970e6dd931c67ab6deeae68a2f324",
+        "jit_source_sha256": "fec4200631f700b1c2b014d29e4053b03c5a760866f5b5192f8cf3a8dadd33d3",
+        "keys": [
+          "B",
+          "H",
+          "BT",
+          "IS_VARLEN",
+          "REVERSE"
+        ],
+        "arg_names": [
+          "s",
+          "o",
+          "scale",
+          "cu_seqlens",
+          "chunk_indices",
+          "T",
+          "B",
+          "H",
+          "BT",
+          "REVERSE",
+          "HAS_SCALE",
+          "IS_VARLEN",
+          "USE_GRAPH"
+        ],
+        "candidate_configs_sha256": "cdc94e28741df54132a4b6d9fb34e418ab16cd142d5d24ccb00285c32b39dbdc"
+      },
+      "entries": [
+        {
+          "key": [
+            1,
+            48,
+            64,
+            false,
+            false,
+            "torch.float32",
+            "torch.float32"
+          ],
+          "config": {
+            "kwargs": {},
+            "num_warps": 2,
+            "num_ctas": 1,
+            "num_stages": 3,
+            "maxnreg": null,
+            "pre_hook": null,
+            "ir_override": null
+          },
+          "selection_evidence": {
+            "origin": "prior_node_a_persisted_native_cache",
+            "raw_cache_file_sha256": "780149ae3c6bca6a5b542c68d4b67df387e33e3326ffdcb418800a4a57d6c4a1",
+            "triton_cache_key": "KARYH3FMEACU27BWVAM4CWV3D44PRSNU6TGHXOTZDBU4NKOZFWCA"
+          }
+        }
+      ]
+    }
+  ],
+  "pending": [
+    "Root review of populated validation policy",
+    "Independent worker/node exact repeated-forward qualification under this policy",
+    "Separate measured output version with full wrapper/policy/source provenance"
+  ],
+  "unchanged": [
+    "Model tensor operations and learned weights",
+    "Native model/class/methods",
+    "Prompts and code-prefix event definitions",
+    "Dataset assignments and statistical estimands"
+  ],
+  "allocation_scope": {
+    "new_gpu_jobs_launched": false,
+    "training_modified": false
+  },
+  "device": {
+    "name": "NVIDIA H200",
+    "capability": [
+      9,
+      0
+    ]
+  },
+  "supersedes_draft_helper_sha256": "8fa0445646b9c5ff29377cc1a06b6e775cb5a18305a62b0a7381e1672ea54464",
+  "selection_rationale": "Root-directed retention of the prior Node A native cache configuration; selected independently of behavioral outcomes. Diagnostic workers supply source identities and key coverage only.",
+  "qualification_status": "not_yet_gpu_validated_under_fixed_policy",
+  "selection_evidence": {
+    "prior_a_raw_cache_sha256": "ffc7e587a6eadb8399385c4f5bacae3e25a8a89da1a21ba503d590b2627e4917",
+    "prior_b_raw_cache_sha256": "65493df059baf5eb1fe50e0371a6075dd8e1b2d69512d1d57e7c09d14303dc2e",
+    "diagnostic_phase_states_sha256": [
+      "16d4ed841f19983e9e930cf9caa8bcfbe17e050350b2b5b127b10ab9dde771c8",
+      "e7bc0fdb4aba6b36b0eff66549e97863fc3120227c13aedeee884083747a68eb"
+    ],
+    "populate_utility_sha256": "d3d3c9a7b6c9c3e297ad529cc0902592663d79ee451ee92bb157c05b01dbfdfc"
+  },
+  "comparison": [
+    {
+      "kernel_id": "fla.modules.norm.fused_norm_gate:layer_norm_gated_fwd_kernel",
+      "key": [
+        128,
+        1,
+        true,
+        false,
+        false,
+        true,
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.float32"
+      ],
+      "chosen_prior_a_config": {
+        "kwargs": {
+          "BT": 16
+        },
+        "num_warps": 16,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_b_config": {
+        "kwargs": {
+          "BT": 16
+        },
+        "num_warps": 8,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_a_b_equal": false,
+      "prior_a_raw_sha256": "39c459d8a3c027b0077e3bb623507325f0826dfa11c5a97867b476a89199b4ac",
+      "prior_b_raw_sha256": "5283c625fcde6fdbb441ef47a814d3d84f815d04f10d5bd21a1734171f526d9d"
+    },
+    {
+      "kernel_id": "fla.modules.norm.l2norm:l2norm_fwd_kernel",
+      "key": [
+        128,
+        1,
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.float32"
+      ],
+      "chosen_prior_a_config": {
+        "kwargs": {
+          "BT": 32
+        },
+        "num_warps": 16,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_b_config": {
+        "kwargs": {
+          "BT": 32
+        },
+        "num_warps": 16,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_a_b_equal": true,
+      "prior_a_raw_sha256": "b3cb130728982d31f66ecbdeacc22ae0848926d7a86f973ea50b1c5072a57972",
+      "prior_b_raw_sha256": "13e1b61df72e423e80c844f992cf2c570076dae3ee0db1022ae6e2df49b51156"
+    },
+    {
+      "kernel_id": "fla.ops.common.chunk_delta_h:chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "key": [
+        48,
+        48,
+        128,
+        128,
+        64,
+        false,
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.bfloat16",
+        "torch.float32"
+      ],
+      "chosen_prior_a_config": {
+        "kwargs": {
+          "BV": 64
+        },
+        "num_warps": 4,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_b_config": {
+        "kwargs": {
+          "BV": 64
+        },
+        "num_warps": 4,
+        "num_ctas": 1,
+        "num_stages": 2,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_a_b_equal": false,
+      "prior_a_raw_sha256": "63153ac44b61a574bd18760baae9ead5b4db460d4f7b579f63707743842c6314",
+      "prior_b_raw_sha256": "9126b04a069d0e62a5e01e2f06a9de43a16c1d3029625e75f09737b8c0ffaba4"
+    },
+    {
+      "kernel_id": "fla.ops.common.chunk_delta_h:chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+      "key": [
+        48,
+        48,
+        128,
+        128,
+        64,
+        false,
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.bfloat16"
+      ],
+      "chosen_prior_a_config": {
+        "kwargs": {
+          "BV": 64
+        },
+        "num_warps": 4,
+        "num_ctas": 1,
+        "num_stages": 2,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_b_config": {
+        "kwargs": {
+          "BV": 64
+        },
+        "num_warps": 4,
+        "num_ctas": 1,
+        "num_stages": 4,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_a_b_equal": false,
+      "prior_a_raw_sha256": "0b62903243b6f3cc86e837764c6e83ccb5dbb04a2c2039137706c4c831b29bff",
+      "prior_b_raw_sha256": "b08187ebc8016af651026fbf7eb10e1ea1f8dfa0fa06b6f8782d3043b92f5976"
+    },
+    {
+      "kernel_id": "fla.ops.common.chunk_o:chunk_fwd_kernel_o",
+      "key": [
+        48,
+        48,
+        128,
+        128,
+        64,
+        false,
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.bfloat16"
+      ],
+      "chosen_prior_a_config": {
+        "kwargs": {
+          "BK": 64,
+          "BV": 64
+        },
+        "num_warps": 4,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_b_config": {
+        "kwargs": {
+          "BK": 64,
+          "BV": 64
+        },
+        "num_warps": 4,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_a_b_equal": true,
+      "prior_a_raw_sha256": "378b93b6cbd9c9c6fdbe2403381fcd30dfb4296da46330095e8abe6b9af45ffb",
+      "prior_b_raw_sha256": "5b76afff1be48cbeab13061f0c36d84ec43f72d2f5fb2d8eadedcac13b64116d"
+    },
+    {
+      "kernel_id": "fla.ops.gated_delta_rule.chunk_fwd:chunk_gated_delta_rule_fwd_kkt_solve_kernel",
+      "key": [
+        48,
+        48,
+        128,
+        16,
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "chosen_prior_a_config": {
+        "kwargs": {
+          "BK": 64
+        },
+        "num_warps": 2,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_b_config": {
+        "kwargs": {
+          "BK": 64
+        },
+        "num_warps": 2,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_a_b_equal": true,
+      "prior_a_raw_sha256": "cb0613081bf21885213f952c481f8b429c84401f573dda0a3b17075b1c9036ef",
+      "prior_b_raw_sha256": "dbe5088046450343b2a78eddcbad119f5ecde3074771bca2aec14b27d1940d79"
+    },
+    {
+      "kernel_id": "fla.ops.gated_delta_rule.wy_fast:recompute_w_u_fwd_kernel",
+      "key": [
+        48,
+        48,
+        128,
+        128,
+        64,
+        64,
+        64,
+        false,
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.float32"
+      ],
+      "chosen_prior_a_config": {
+        "kwargs": {},
+        "num_warps": 4,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_b_config": {
+        "kwargs": {},
+        "num_warps": 4,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_a_b_equal": true,
+      "prior_a_raw_sha256": "91bc86456bfa0dfecded38c9d00cfe6f3e9c43ae6330cc8a6526c1f00c958a9d",
+      "prior_b_raw_sha256": "f46b205c2cbec432c5d9f43dbd85e51b0d042fa81c20e546fbb431e36d73747f"
+    },
+    {
+      "kernel_id": "fla.ops.utils.cumsum:chunk_local_cumsum_scalar_kernel",
+      "key": [
+        1,
+        48,
+        64,
+        false,
+        false,
+        "torch.float32",
+        "torch.float32"
+      ],
+      "chosen_prior_a_config": {
+        "kwargs": {},
+        "num_warps": 2,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_b_config": {
+        "kwargs": {},
+        "num_warps": 1,
+        "num_ctas": 1,
+        "num_stages": 3,
+        "maxnreg": null,
+        "pre_hook": null,
+        "ir_override": null
+      },
+      "prior_a_b_equal": false,
+      "prior_a_raw_sha256": "780149ae3c6bca6a5b542c68d4b67df387e33e3326ffdcb418800a4a57d6c4a1",
+      "prior_b_raw_sha256": "82a2408370508b655087918dbaa85710eec60de4d304a8291292c89f225577d0"
+    }
+  ]
+}

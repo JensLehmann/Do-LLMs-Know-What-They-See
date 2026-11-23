@@ -1,0 +1,9 @@
+# Python 3.12; separately install the qualified PyTorch 2.13.0+cu130 build.
+transformers==5.8.0
+triton==3.7.1
+fla-core==0.6.0
+causal-conv1d==1.7.0
+tokenizers==0.22.2
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.0

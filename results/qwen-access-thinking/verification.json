@@ -1,0 +1,15 @@
+{
+  "status": "exact_scientific_report_match",
+  "observations": 31072,
+  "draws": 5000,
+  "scientific_report_sha256": "a3eedfa5f3f052b67b696a146e5a58dd18215063b81ab2bb09c5dde2c2786c82",
+  "python": "3.12.13",
+  "numpy": "2.2.6",
+  "runtime_warnings": [
+    "divide by zero encountered in matmul",
+    "overflow encountered in matmul",
+    "invalid value encountered in matmul"
+  ],
+  "interpretation": "Exact canonical scientific-report checksum matched; runtime warnings are preserved here and did not change the verified output.",
+  "reproduction_script_sha256": "5ef50160a65d0926638776999ddf66cc1571107fbc5d442803d14de5caf9682e"
+}

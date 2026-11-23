@@ -1,0 +1,3 @@
+# Optional English finite-clause filtering. Resource files must be separately
+# pinned with the manifest required by analysis.donor_text; no implicit downloads.
+nltk==3.9.2

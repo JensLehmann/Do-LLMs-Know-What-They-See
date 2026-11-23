@@ -1,0 +1,3170 @@
+[
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "author",
+    "unit_id": "confirmatory:author:0094"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "author",
+    "unit_id": "confirmatory:author:0099"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "author",
+    "unit_id": "confirmatory:author:0170"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "author",
+    "unit_id": "confirmatory:author:0260"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "author",
+    "unit_id": "confirmatory:author:0279"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "author",
+    "unit_id": "confirmatory:author:0379"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "award",
+    "unit_id": "confirmatory:award:0057"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "award",
+    "unit_id": "confirmatory:award:0073"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "award",
+    "unit_id": "confirmatory:award:0089"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "award",
+    "unit_id": "confirmatory:award:0253"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "award",
+    "unit_id": "confirmatory:award:0255"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "award",
+    "unit_id": "confirmatory:award:0341"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "birthplace",
+    "unit_id": "confirmatory:birthplace:0077"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "birthplace",
+    "unit_id": "confirmatory:birthplace:0085"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "birthplace",
+    "unit_id": "confirmatory:birthplace:0121"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "birthplace",
+    "unit_id": "confirmatory:birthplace:0206"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "birthplace",
+    "unit_id": "confirmatory:birthplace:0354"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "birthplace",
+    "unit_id": "confirmatory:birthplace:0357"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "director",
+    "unit_id": "confirmatory:director:0077"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "director",
+    "unit_id": "confirmatory:director:0142"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "director",
+    "unit_id": "confirmatory:director:0211"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "director",
+    "unit_id": "confirmatory:director:0249"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "director",
+    "unit_id": "confirmatory:director:0348"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "director",
+    "unit_id": "confirmatory:director:0379"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "education",
+    "unit_id": "confirmatory:education:0164"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "education",
+    "unit_id": "confirmatory:education:0195"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "education",
+    "unit_id": "confirmatory:education:0201"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "education",
+    "unit_id": "confirmatory:education:0285"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "education",
+    "unit_id": "confirmatory:education:0376"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "education",
+    "unit_id": "confirmatory:education:0379"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "founder",
+    "unit_id": "confirmatory:founder:0072"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "founder",
+    "unit_id": "confirmatory:founder:0115"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "founder",
+    "unit_id": "confirmatory:founder:0163"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "founder",
+    "unit_id": "confirmatory:founder:0201"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "founder",
+    "unit_id": "confirmatory:founder:0309"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "founder",
+    "unit_id": "confirmatory:founder:0335"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "headquarters",
+    "unit_id": "confirmatory:headquarters:0057"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "headquarters",
+    "unit_id": "confirmatory:headquarters:0086"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "headquarters",
+    "unit_id": "confirmatory:headquarters:0134"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "headquarters",
+    "unit_id": "confirmatory:headquarters:0168"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "headquarters",
+    "unit_id": "confirmatory:headquarters:0274"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "headquarters",
+    "unit_id": "confirmatory:headquarters:0307"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "publisher",
+    "unit_id": "confirmatory:publisher:0046"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "publisher",
+    "unit_id": "confirmatory:publisher:0141"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "publisher",
+    "unit_id": "confirmatory:publisher:0162"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "publisher",
+    "unit_id": "confirmatory:publisher:0307"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "publisher",
+    "unit_id": "confirmatory:publisher:0319"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "publisher",
+    "unit_id": "confirmatory:publisher:0351"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "chemical_class",
+    "unit_id": "expanded16:chemical_class:0094"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "chemical_class",
+    "unit_id": "expanded16:chemical_class:0122"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "chemical_class",
+    "unit_id": "expanded16:chemical_class:0145"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "chemical_class",
+    "unit_id": "expanded16:chemical_class:0147"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "chemical_class",
+    "unit_id": "expanded16:chemical_class:0156"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "chemical_class",
+    "unit_id": "expanded16:chemical_class:0198"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "located_in_country",
+    "unit_id": "expanded16:located_in_country:0014"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "located_in_country",
+    "unit_id": "expanded16:located_in_country:0036"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "located_in_country",
+    "unit_id": "expanded16:located_in_country:0052"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "located_in_country",
+    "unit_id": "expanded16:located_in_country:0075"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "located_in_country",
+    "unit_id": "expanded16:located_in_country:0106"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "located_in_country",
+    "unit_id": "expanded16:located_in_country:0107"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "manufacturer",
+    "unit_id": "expanded16:manufacturer:0010"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "manufacturer",
+    "unit_id": "expanded16:manufacturer:0040"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "manufacturer",
+    "unit_id": "expanded16:manufacturer:0049"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "manufacturer",
+    "unit_id": "expanded16:manufacturer:0080"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "manufacturer",
+    "unit_id": "expanded16:manufacturer:0127"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "manufacturer",
+    "unit_id": "expanded16:manufacturer:0191"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "material",
+    "unit_id": "expanded16:material:0006"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "material",
+    "unit_id": "expanded16:material:0026"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "material",
+    "unit_id": "expanded16:material:0141"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "material",
+    "unit_id": "expanded16:material:0158"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "material",
+    "unit_id": "expanded16:material:0209"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "material",
+    "unit_id": "expanded16:material:0214"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "orbital_parent",
+    "unit_id": "expanded16:orbital_parent:0003"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "orbital_parent",
+    "unit_id": "expanded16:orbital_parent:0051"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "orbital_parent",
+    "unit_id": "expanded16:orbital_parent:0112"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "orbital_parent",
+    "unit_id": "expanded16:orbital_parent:0131"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "orbital_parent",
+    "unit_id": "expanded16:orbital_parent:0134"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "orbital_parent",
+    "unit_id": "expanded16:orbital_parent:0187"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "parent_organization",
+    "unit_id": "expanded16:parent_organization:0035"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "parent_organization",
+    "unit_id": "expanded16:parent_organization:0038"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "parent_organization",
+    "unit_id": "expanded16:parent_organization:0064"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "parent_organization",
+    "unit_id": "expanded16:parent_organization:0113"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "parent_organization",
+    "unit_id": "expanded16:parent_organization:0117"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "parent_organization",
+    "unit_id": "expanded16:parent_organization:0154"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "parent_taxon",
+    "unit_id": "expanded16:parent_taxon:0019"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "parent_taxon",
+    "unit_id": "expanded16:parent_taxon:0057"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "parent_taxon",
+    "unit_id": "expanded16:parent_taxon:0066"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "parent_taxon",
+    "unit_id": "expanded16:parent_taxon:0085"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "parent_taxon",
+    "unit_id": "expanded16:parent_taxon:0091"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "parent_taxon",
+    "unit_id": "expanded16:parent_taxon:0161"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "river_mouth",
+    "unit_id": "expanded16:river_mouth:0025"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "river_mouth",
+    "unit_id": "expanded16:river_mouth:0027"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      }
+    },
+    "cohort": "general",
+    "relation": "river_mouth",
+    "unit_id": "expanded16:river_mouth:0039"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "river_mouth",
+    "unit_id": "expanded16:river_mouth:0102"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-01": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      },
+      "run-02": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      }
+    },
+    "cohort": "general",
+    "relation": "river_mouth",
+    "unit_id": "expanded16:river_mouth:0164"
+  },
+  {
+    "assignments": {
+      "run-00": {
+        "entity_dose": 256,
+        "fact_dose": 4
+      },
+      "run-01": {
+        "entity_dose": 256,
+        "fact_dose": 16
+      },
+      "run-02": {
+        "entity_dose": 64,
+        "fact_dose": 16
+      },
+      "run-03": {
+        "entity_dose": 256,
+        "fact_dose": 0
+      },
+      "run-04": {
+        "entity_dose": 64,
+        "fact_dose": 4
+      },
+      "run-05": {
+        "entity_dose": 64,
+        "fact_dose": 0
+      }
+    },
+    "cohort": "general",
+    "relation": "river_mouth",
+    "unit_id": "expanded16:river_mouth:0176"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "capitals",
+    "unit_id": "known:capitals:00"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "capitals",
+    "unit_id": "known:capitals:01"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "capitals",
+    "unit_id": "known:capitals:02"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "capitals",
+    "unit_id": "known:capitals:03"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "capitals",
+    "unit_id": "known:capitals:04"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "capitals",
+    "unit_id": "known:capitals:05"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "capitals",
+    "unit_id": "known:capitals:06"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "capitals",
+    "unit_id": "known:capitals:07"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "authorship",
+    "unit_id": "known:authorship:00"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "authorship",
+    "unit_id": "known:authorship:01"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "authorship",
+    "unit_id": "known:authorship:02"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "authorship",
+    "unit_id": "known:authorship:03"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "authorship",
+    "unit_id": "known:authorship:04"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "authorship",
+    "unit_id": "known:authorship:05"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "authorship",
+    "unit_id": "known:authorship:06"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "authorship",
+    "unit_id": "known:authorship:07"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "moon_planets",
+    "unit_id": "known:moon_planets:00"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "moon_planets",
+    "unit_id": "known:moon_planets:01"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "moon_planets",
+    "unit_id": "known:moon_planets:02"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "moon_planets",
+    "unit_id": "known:moon_planets:03"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "moon_planets",
+    "unit_id": "known:moon_planets:04"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "moon_planets",
+    "unit_id": "known:moon_planets:05"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "moon_planets",
+    "unit_id": "known:moon_planets:06"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "moon_planets",
+    "unit_id": "known:moon_planets:07"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "elements",
+    "unit_id": "known:elements:00"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "elements",
+    "unit_id": "known:elements:01"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "elements",
+    "unit_id": "known:elements:02"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "elements",
+    "unit_id": "known:elements:03"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "elements",
+    "unit_id": "known:elements:04"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "elements",
+    "unit_id": "known:elements:05"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "elements",
+    "unit_id": "known:elements:06"
+  },
+  {
+    "assignments": {},
+    "cohort": "known",
+    "relation": "elements",
+    "unit_id": "known:elements:07"
+  }
+]

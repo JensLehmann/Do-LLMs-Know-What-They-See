@@ -1,0 +1,44 @@
+{
+  "status": "semantic_packet_prepared_no_inference",
+  "model": "Qwen/Qwen3.8-27B",
+  "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "models": [
+    "original",
+    "run-00",
+    "run-01",
+    "run-02",
+    "run-03",
+    "run-04",
+    "run-05"
+  ],
+  "fallback_models": [
+    "original",
+    "run-00",
+    "run-02",
+    "run-05"
+  ],
+  "source_panel_sha256": "f9892e3e772e764c649f6523f02d7be5d7259ecad16c394320331454a92b4aef",
+  "legacy_source_sha256": "127951f3883282e48c577cfca6c2ccd185d186979f586a45952b4948d3993db3",
+  "main_tasks_sha256": "27f951efd347534741f89dc6d3f3e2362b51edfdd6557e65ff56d1d199b6813a",
+  "preparation_source_sha256": "3020cea226ff727f8e4ebdf9d47902643c4959a6878e994ad77147530ae97da5",
+  "cases": {
+    "general": 96,
+    "ordinary": 32
+  },
+  "per_checkpoint": {
+    "legacy": 2592,
+    "nonthinking_long": 3440,
+    "thinking": 3440
+  },
+  "core_per_checkpoint": {
+    "nonthinking_long": 1616,
+    "thinking": 1616
+  },
+  "full_generations": 66304,
+  "fallback_generations": 31072,
+  "runtime_freeze_required": true,
+  "files": {
+    "tasks.jsonl": "14f748a4fc2497877e2588b5c545a1d16d9e3eef64c36ac16d735428d7b1c77a",
+    "cases.json": "605cf05fff888ecb157a9f08dadeebe56c7f608af0d45eb21473fc2f12d9bb1c"
+  }
+}

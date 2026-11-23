@@ -1,0 +1,37 @@
+# Local environments and generated Python/build files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.DS_Store
+
+# Research data and execution outputs are supplied separately.
+artifacts/
+data/
+checkpoints/
+outputs/
+logs/
+*.log
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.npy
+*.npz
+
+# Credentials, local operational records and manuscript work never belong here.
+.private/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+overleaf/
+planning/
+
+# Private credentials and local configuration
+*credentials*
