@@ -1,0 +1,109 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "subject_identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "enum": [
+            "mentioned",
+            "not_mentioned",
+            "uncertain",
+            "other"
+          ]
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^P[0-9]{4,}$"
+          }
+        }
+      },
+      "required": [
+        "label",
+        "rationale",
+        "evidence_ids"
+      ]
+    },
+    "object_identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "enum": [
+            "mentioned",
+            "not_mentioned",
+            "uncertain",
+            "other"
+          ]
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^P[0-9]{4,}$"
+          }
+        }
+      },
+      "required": [
+        "label",
+        "rationale",
+        "evidence_ids"
+      ]
+    },
+    "passage_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "enum": [
+            "asserted",
+            "denied",
+            "attributed_only",
+            "question_only",
+            "conflicting",
+            "no_claim",
+            "uncertain",
+            "not_assessable"
+          ]
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^P[0-9]{4,}$"
+          }
+        }
+      },
+      "required": [
+        "label",
+        "rationale",
+        "evidence_ids"
+      ]
+    },
+    "candidate_problem": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "subject_identity",
+    "object_identity",
+    "passage_evidence",
+    "candidate_problem"
+  ]
+}

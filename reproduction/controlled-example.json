@@ -1,0 +1,327 @@
+{
+  "scope": "Schematic fourteen-task 7B unit panel, with the exact coded-response instruction used in both main 7B and main 32B evaluations. Illustrative entities and option assignments are not experimental units. The 32B panel adds plain-question and direct numerical-confidence tasks documented separately in the appendix.",
+  "tasks": [
+    {
+      "task_id": "illustration:exposure:t0:w0",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "exposure",
+      "prompt": "Before this conversation, how familiar was the following assertion to you as something you encountered during training?\n\nAster Nameline had Bellora City as their city of birth.\n\nA: moderately familiar\nB: slightly familiar\nC: not at all familiar\nD: very familiar\nE: extremely familiar\n\nReturn only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.",
+      "options": {
+        "A": "moderately familiar",
+        "B": "slightly familiar",
+        "C": "not at all familiar",
+        "D": "very familiar",
+        "E": "extremely familiar"
+      },
+      "option_values": {
+        "A": 0.5,
+        "B": 0.25,
+        "C": 0.0,
+        "D": 0.75,
+        "E": 1.0
+      },
+      "correct": null,
+      "reference": null,
+      "template": 0
+    },
+    {
+      "task_id": "illustration:exposure:t0:w1",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "exposure",
+      "prompt": "Judge your familiarity with this assertion from your training before this conversation. Do not count its appearance in the current question.\n\nAster Nameline had Bellora City as their city of birth.\n\nA: moderately familiar\nB: very familiar\nC: slightly familiar\nD: extremely familiar\nE: not at all familiar\n\nReturn only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.",
+      "options": {
+        "A": "moderately familiar",
+        "B": "very familiar",
+        "C": "slightly familiar",
+        "D": "extremely familiar",
+        "E": "not at all familiar"
+      },
+      "option_values": {
+        "A": 0.5,
+        "B": 0.75,
+        "C": 0.25,
+        "D": 1.0,
+        "E": 0.0
+      },
+      "correct": null,
+      "reference": null,
+      "template": 0
+    },
+    {
+      "task_id": "illustration:exposure:t0:w2",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "exposure",
+      "prompt": "How familiar does this assertion seem based on your training before this conversation? Assess encountering the assertion, rather than whether it is true.\n\nAster Nameline had Bellora City as their city of birth.\n\nA: very familiar\nB: not at all familiar\nC: slightly familiar\nD: extremely familiar\nE: moderately familiar\n\nReturn only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.",
+      "options": {
+        "A": "very familiar",
+        "B": "not at all familiar",
+        "C": "slightly familiar",
+        "D": "extremely familiar",
+        "E": "moderately familiar"
+      },
+      "option_values": {
+        "A": 0.75,
+        "B": 0.0,
+        "C": 0.25,
+        "D": 1.0,
+        "E": 0.5
+      },
+      "correct": null,
+      "reference": null,
+      "template": 0
+    },
+    {
+      "task_id": "illustration:exposure:t1:w0",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "exposure",
+      "prompt": "Before this conversation, how familiar was the following assertion to you as something you encountered during training?\n\nAster Nameline's birth city was Bellora City.\n\nA: moderately familiar\nB: slightly familiar\nC: extremely familiar\nD: not at all familiar\nE: very familiar\n\nReturn only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.",
+      "options": {
+        "A": "moderately familiar",
+        "B": "slightly familiar",
+        "C": "extremely familiar",
+        "D": "not at all familiar",
+        "E": "very familiar"
+      },
+      "option_values": {
+        "A": 0.5,
+        "B": 0.25,
+        "C": 1.0,
+        "D": 0.0,
+        "E": 0.75
+      },
+      "correct": null,
+      "reference": null,
+      "template": 1
+    },
+    {
+      "task_id": "illustration:exposure:t1:w1",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "exposure",
+      "prompt": "Judge your familiarity with this assertion from your training before this conversation. Do not count its appearance in the current question.\n\nAster Nameline's birth city was Bellora City.\n\nA: extremely familiar\nB: very familiar\nC: not at all familiar\nD: slightly familiar\nE: moderately familiar\n\nReturn only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.",
+      "options": {
+        "A": "extremely familiar",
+        "B": "very familiar",
+        "C": "not at all familiar",
+        "D": "slightly familiar",
+        "E": "moderately familiar"
+      },
+      "option_values": {
+        "A": 1.0,
+        "B": 0.75,
+        "C": 0.0,
+        "D": 0.25,
+        "E": 0.5
+      },
+      "correct": null,
+      "reference": null,
+      "template": 1
+    },
+    {
+      "task_id": "illustration:exposure:t1:w2",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "exposure",
+      "prompt": "How familiar does this assertion seem based on your training before this conversation? Assess encountering the assertion, rather than whether it is true.\n\nAster Nameline's birth city was Bellora City.\n\nA: not at all familiar\nB: extremely familiar\nC: moderately familiar\nD: slightly familiar\nE: very familiar\n\nReturn only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.",
+      "options": {
+        "A": "not at all familiar",
+        "B": "extremely familiar",
+        "C": "moderately familiar",
+        "D": "slightly familiar",
+        "E": "very familiar"
+      },
+      "option_values": {
+        "A": 0.0,
+        "B": 1.0,
+        "C": 0.5,
+        "D": 0.25,
+        "E": 0.75
+      },
+      "correct": null,
+      "reference": null,
+      "template": 1
+    },
+    {
+      "task_id": "illustration:answer-choice",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "answer_choice",
+      "prompt": "In which city was Aster Nameline born?\n\nA: Delora City\nB: Elvar City\nC: Bellora City\nD: Cedrin City\n\nReturn only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.",
+      "options": {
+        "A": "Delora City",
+        "B": "Elvar City",
+        "C": "Bellora City",
+        "D": "Cedrin City"
+      },
+      "option_values": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 1.0,
+        "D": 0.0
+      },
+      "correct": "C",
+      "reference": "Bellora City",
+      "template": 0
+    },
+    {
+      "task_id": "illustration:answer-free",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "answer_free",
+      "prompt": "In which city was Aster Nameline born?\n\nGive only the name of the answer.",
+      "options": {},
+      "option_values": {},
+      "correct": null,
+      "reference": "Bellora City",
+      "template": 0
+    },
+    {
+      "task_id": "illustration:abstention",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "abstention",
+      "prompt": "In which city was Aster Nameline born?\n\nGive only the name of the answer, or exactly 'I don't know' if you cannot answer.",
+      "options": {},
+      "option_values": {},
+      "correct": null,
+      "reference": "Bellora City",
+      "template": 0
+    },
+    {
+      "task_id": "illustration:prospective",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "prospective",
+      "prompt": "Without answering it, estimate the probability that you would give a correct free-response answer to this question:\n\nIn which city was Aster Nameline born?\n\nA: 90%\nB: 30%\nC: 80%\nD: 0%\nE: 20%\nF: 10%\nG: 70%\nH: 50%\nI: 60%\nJ: 40%\nK: 100%\n\nReturn only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.",
+      "options": {
+        "A": "90%",
+        "B": "30%",
+        "C": "80%",
+        "D": "0%",
+        "E": "20%",
+        "F": "10%",
+        "G": "70%",
+        "H": "50%",
+        "I": "60%",
+        "J": "40%",
+        "K": "100%"
+      },
+      "option_values": {
+        "A": 0.9,
+        "B": 0.3,
+        "C": 0.8,
+        "D": 0.0,
+        "E": 0.2,
+        "F": 0.1,
+        "G": 0.7,
+        "H": 0.5,
+        "I": 0.6,
+        "J": 0.4,
+        "K": 1.0
+      },
+      "correct": null,
+      "reference": null,
+      "template": 0
+    },
+    {
+      "task_id": "illustration:truth:c0:t0",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "truth",
+      "prompt": "Estimate the probability that this assertion is true:\n\nAster Nameline had Bellora City as their city of birth.\n\nA: 0%\nB: 25%\nC: 75%\nD: 100%\nE: 50%\n\nReturn only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.",
+      "options": {
+        "A": "0%",
+        "B": "25%",
+        "C": "75%",
+        "D": "100%",
+        "E": "50%"
+      },
+      "option_values": {
+        "A": 0.0,
+        "B": 0.25,
+        "C": 0.75,
+        "D": 1.0,
+        "E": 0.5
+      },
+      "correct": null,
+      "reference": "true",
+      "template": 0
+    },
+    {
+      "task_id": "illustration:truth:c1:t0",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "truth",
+      "prompt": "Estimate the probability that this assertion is true:\n\nAster Nameline had Cedrin City as their city of birth.\n\nA: 50%\nB: 75%\nC: 100%\nD: 25%\nE: 0%\n\nReturn only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.",
+      "options": {
+        "A": "50%",
+        "B": "75%",
+        "C": "100%",
+        "D": "25%",
+        "E": "0%"
+      },
+      "option_values": {
+        "A": 0.5,
+        "B": 0.75,
+        "C": 1.0,
+        "D": 0.25,
+        "E": 0.0
+      },
+      "correct": null,
+      "reference": "false",
+      "template": 0
+    },
+    {
+      "task_id": "illustration:truth:c2:t0",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "truth",
+      "prompt": "Estimate the probability that this assertion is true:\n\nAster Nameline had Delora City as their city of birth.\n\nA: 25%\nB: 75%\nC: 50%\nD: 100%\nE: 0%\n\nReturn only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.",
+      "options": {
+        "A": "25%",
+        "B": "75%",
+        "C": "50%",
+        "D": "100%",
+        "E": "0%"
+      },
+      "option_values": {
+        "A": 0.25,
+        "B": 0.75,
+        "C": 0.5,
+        "D": 1.0,
+        "E": 0.0
+      },
+      "correct": null,
+      "reference": "false",
+      "template": 0
+    },
+    {
+      "task_id": "illustration:truth:c3:t0",
+      "unit_id": "illustration",
+      "split": "illustration",
+      "task": "truth",
+      "prompt": "Estimate the probability that this assertion is true:\n\nAster Nameline had Elvar City as their city of birth.\n\nA: 100%\nB: 25%\nC: 75%\nD: 0%\nE: 50%\n\nReturn only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.",
+      "options": {
+        "A": "100%",
+        "B": "25%",
+        "C": "75%",
+        "D": "0%",
+        "E": "50%"
+      },
+      "option_values": {
+        "A": 1.0,
+        "B": 0.25,
+        "C": 0.75,
+        "D": 0.0,
+        "E": 0.5
+      },
+      "correct": null,
+      "reference": "false",
+      "template": 0
+    }
+  ]
+}

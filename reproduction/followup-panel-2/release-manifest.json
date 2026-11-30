@@ -1,0 +1,65 @@
+{
+  "builder_provenance": {
+    "change": "Import os and accept FOLLOWUP1_DIR for the first panel's directory. The default path and packet construction are unchanged.",
+    "frozen_sha256": "199f19d6accfde72d4c0e673f9cbaabccbd418d92cfce64d69bae5a3c0d3f32e",
+    "release_sha256": "5e9144e9fe42f7ae804201e9dcb77a1653d3729a3bca472e1c367162d174b494"
+  },
+  "experimental_packet_inside_data_tar_gz": {
+    "packet/disjoint-units.jsonl": {
+      "bytes": 26087,
+      "sha256": "069b7c635e5d50c11e5c117956e1f476ab77ca4d43a667a28610c738e7df341e"
+    },
+    "packet/tasks-r13.jsonl": {
+      "bytes": 621064,
+      "sha256": "3bd6edc6ce1c1f60716884990d76e8b5d94a40ba9b8c4af16f4c94b6c476bc0f"
+    },
+    "packet/tasks.jsonl": {
+      "bytes": 2071641,
+      "sha256": "b484ea48bef8c7f59f1b663405a52a03af9fc56b627ac7fb8b13d79222515d48"
+    }
+  },
+  "files": {
+    "PLAN2.md": {
+      "bytes": 2150,
+      "sha256": "cd1c7ea82eb630e4d0a9721ae2f8d0e1d1ae33c0cd4ffb8d68316eeb456b7f8d"
+    },
+    "README.md": {
+      "bytes": 1324,
+      "sha256": "e36f4b656f6a7ba7ca7b77e95fb29378171b44fb082254dbc8f795ef248a7651"
+    },
+    "analysis2.json": {
+      "bytes": 61910,
+      "sha256": "a0418f1e42382f4fc0c128741924efa3078007269fced66b7138967b74491adf"
+    },
+    "analyze2.py": {
+      "bytes": 13929,
+      "sha256": "b7ec96f6b3cc1142064c09492113fe45ad7964ed4cb59f13fa2709d22f8a0dab"
+    },
+    "build_packet2.py": {
+      "bytes": 17051,
+      "sha256": "5e9144e9fe42f7ae804201e9dcb77a1653d3729a3bca472e1c367162d174b494"
+    },
+    "data.tar.gz": {
+      "bytes": 8344586,
+      "sha256": "ea2d4600a3c6c64667d17e149479802ab5e0e0aba413270a7184ce49fda92e3f"
+    },
+    "make_tables2.py": {
+      "bytes": 4499,
+      "sha256": "f85974c83e405a9e2b7cc5f18ab70b8c85be021461c6ff06b2a74e7769e6c04e"
+    },
+    "manifest.json": {
+      "bytes": 1085,
+      "sha256": "4ffe04efd8e41638cde250a523726fb9fc1f3875ad0ed95b73b38a7ba4b94f62"
+    },
+    "pcrun2.py": {
+      "bytes": 8352,
+      "sha256": "c5253c40ddbb98a321af934f9633a9aa161219ab0dc9ffb9046b282299fe0121"
+    },
+    "records-sha256.txt": {
+      "bytes": 1646,
+      "sha256": "7cd094c5e05640f70d1b1fd154511e960e02e5543b7972cc5c585524ba772b70"
+    }
+  },
+  "schema": 1,
+  "scope": "Paths relative to followup-panel-2/. All shipped files except this release-manifest.json."
+}

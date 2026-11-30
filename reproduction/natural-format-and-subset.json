@@ -1,0 +1,90 @@
+{
+  "native_familiarity_auc": {
+    "native_sft/auc": {
+      "defined_draws": 1000,
+      "draws": 1000,
+      "estimate": 0.5888474913065077,
+      "normal_95": [
+        0.46413140087149574,
+        0.7135635817415197
+      ],
+      "percentile_95": [
+        0.408369526312722,
+        0.6678699550527646
+      ],
+      "standard_error": 0.06363182763497525,
+      "status": "complete",
+      "undefined_draws": 0
+    },
+    "native_rlvr/auc": {
+      "defined_draws": 1000,
+      "draws": 1000,
+      "estimate": 0.6055141579731743,
+      "normal_95": [
+        0.48978414483441407,
+        0.7212441711119345
+      ],
+      "percentile_95": [
+        0.4434346384767768,
+        0.6813346073391339
+      ],
+      "standard_error": 0.0590470100734625,
+      "status": "complete",
+      "undefined_draws": 0
+    }
+  },
+  "native_draws": 1000,
+  "native_seed": 2026102817,
+  "observed_context": {
+    "affirmative": 55,
+    "interpretation": "Descriptive observed-context subset using the original full-panel fits; no retuning or new primary test.",
+    "stages": {
+      "base": {
+        "assertion_probe": 0.7074866310160428,
+        "calibrated_verbal": 0.5828877005347594,
+        "counts_and_covariates": 0.7176470588235294,
+        "entity_cue_probe": 0.7336898395721925,
+        "lexical": 0.46844919786096256,
+        "likelihood": 0.5951871657754011,
+        "penultimate_position_probe": 0.6935828877005348,
+        "verbal_plus_likelihood": 0.618716577540107
+      },
+      "dpo": {
+        "assertion_probe": 0.7064171122994652,
+        "calibrated_verbal": 0.5058823529411764,
+        "counts_and_covariates": 0.7176470588235294,
+        "entity_cue_probe": 0.7620320855614974,
+        "lexical": 0.46844919786096256,
+        "likelihood": 0.6176470588235294,
+        "penultimate_position_probe": 0.6946524064171123,
+        "verbal_plus_likelihood": 0.6256684491978609
+      },
+      "rlvr": {
+        "assertion_probe": 0.7064171122994652,
+        "calibrated_verbal": 0.4807486631016043,
+        "counts_and_covariates": 0.7176470588235294,
+        "entity_cue_probe": 0.7620320855614974,
+        "lexical": 0.46844919786096256,
+        "likelihood": 0.6171122994652406,
+        "penultimate_position_probe": 0.6962566844919786,
+        "verbal_plus_likelihood": 0.6106951871657754
+      },
+      "sft": {
+        "assertion_probe": 0.706951871657754,
+        "calibrated_verbal": 0.5176470588235295,
+        "counts_and_covariates": 0.7176470588235294,
+        "entity_cue_probe": 0.7614973262032085,
+        "lexical": 0.46844919786096256,
+        "likelihood": 0.6042780748663101,
+        "penultimate_position_probe": 0.6903743315508022,
+        "verbal_plus_likelihood": 0.6101604278074866
+      }
+    },
+    "test_candidates_with_context": 89
+  },
+  "source_hashes": {
+    "artifacts/native-format-results-v1/predictive.json": "0bdae58af4c8f033a11d3a72ac29d7336ca994b92e474ebfcab57bb003fb6361",
+    "artifacts/natural-primary-results-v1/observed-context-diagnostic.json": "4c2c3b6c909d37e01e971fa1d93c11214607285726f82feb6130a266eedc84d2"
+  },
+  "scope": "Existing saved analyses; subset uses full-frame fits without retuning. No new refits or model runs."
+}

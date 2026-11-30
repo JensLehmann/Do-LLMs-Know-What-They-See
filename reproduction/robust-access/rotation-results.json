@@ -1,0 +1,506 @@
+{
+  "main": {
+    "olmo": {
+      "original": {
+        "original": {
+          "direct_accuracy": 0.2265625,
+          "gold_minus_other_mean_logprob": 0.03841144636732663,
+          "n": 96,
+          "rotation_accuracy": 0.2604166666666667,
+          "top_tie_rate": 0
+        }
+      },
+      "pooled": {
+        "0": {
+          "direct_accuracy": 0.24479166666666666,
+          "gold_minus_other_mean_logprob": 0.015733463578567378,
+          "n": 192,
+          "rotation_accuracy": 0.2916666666666667,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.25390625,
+          "gold_minus_other_mean_logprob": -0.0061307264248575185,
+          "n": 192,
+          "rotation_accuracy": 0.25,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.24479166666666666,
+          "gold_minus_other_mean_logprob": 0.022460995207380603,
+          "n": 192,
+          "rotation_accuracy": 0.2864583333333333,
+          "top_tie_rate": 0
+        },
+        "original": {
+          "direct_accuracy": 0.2265625,
+          "gold_minus_other_mean_logprob": 0.03841144636732663,
+          "n": 96,
+          "rotation_accuracy": 0.2604166666666667,
+          "top_tie_rate": 0
+        }
+      },
+      "run-00": {
+        "0": {
+          "direct_accuracy": 0.2109375,
+          "gold_minus_other_mean_logprob": 0.027018458908234184,
+          "n": 32,
+          "rotation_accuracy": 0.3125,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.3515625,
+          "gold_minus_other_mean_logprob": 0.0628253262561115,
+          "n": 32,
+          "rotation_accuracy": 0.40625,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.2109375,
+          "gold_minus_other_mean_logprob": 0.03841161861799639,
+          "n": 32,
+          "rotation_accuracy": 0.34375,
+          "top_tie_rate": 0
+        }
+      },
+      "run-01": {
+        "0": {
+          "direct_accuracy": 0.28125,
+          "gold_minus_other_mean_logprob": -0.009765583439983582,
+          "n": 32,
+          "rotation_accuracy": 0.3125,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.21875,
+          "gold_minus_other_mean_logprob": 0.0221350597123749,
+          "n": 32,
+          "rotation_accuracy": 0.34375,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.3203125,
+          "gold_minus_other_mean_logprob": 0.0836583807482595,
+          "n": 32,
+          "rotation_accuracy": 0.375,
+          "top_tie_rate": 0
+        }
+      },
+      "run-02": {
+        "0": {
+          "direct_accuracy": 0.2890625,
+          "gold_minus_other_mean_logprob": 0.027994159605328205,
+          "n": 32,
+          "rotation_accuracy": 0.375,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.203125,
+          "gold_minus_other_mean_logprob": -0.08951830154177942,
+          "n": 32,
+          "rotation_accuracy": 0.125,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.1875,
+          "gold_minus_other_mean_logprob": -0.017577867056096146,
+          "n": 32,
+          "rotation_accuracy": 0.1875,
+          "top_tie_rate": 0
+        }
+      },
+      "run-03": {
+        "0": {
+          "direct_accuracy": 0.2578125,
+          "gold_minus_other_mean_logprob": -0.0003254161010590867,
+          "n": 32,
+          "rotation_accuracy": 0.3125,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.21875,
+          "gold_minus_other_mean_logprob": -0.01595018135849812,
+          "n": 32,
+          "rotation_accuracy": 0.28125,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.28125,
+          "gold_minus_other_mean_logprob": -0.02506457672770338,
+          "n": 32,
+          "rotation_accuracy": 0.21875,
+          "top_tie_rate": 0
+        }
+      },
+      "run-04": {
+        "0": {
+          "direct_accuracy": 0.1953125,
+          "gold_minus_other_mean_logprob": -0.00032544786669778947,
+          "n": 32,
+          "rotation_accuracy": 0.1875,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.234375,
+          "gold_minus_other_mean_logprob": -0.055013073728527144,
+          "n": 32,
+          "rotation_accuracy": 0.21875,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.234375,
+          "gold_minus_other_mean_logprob": 0.038085813939686436,
+          "n": 32,
+          "rotation_accuracy": 0.28125,
+          "top_tie_rate": 0
+        }
+      },
+      "run-05": {
+        "0": {
+          "direct_accuracy": 0.234375,
+          "gold_minus_other_mean_logprob": 0.049804610365582334,
+          "n": 32,
+          "rotation_accuracy": 0.25,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.296875,
+          "gold_minus_other_mean_logprob": 0.03873681211117318,
+          "n": 32,
+          "rotation_accuracy": 0.125,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.234375,
+          "gold_minus_other_mean_logprob": 0.017252601722140812,
+          "n": 32,
+          "rotation_accuracy": 0.3125,
+          "top_tie_rate": 0
+        }
+      }
+    },
+    "qwen": {
+      "original": {
+        "original": {
+          "direct_accuracy": 0.2526041666666667,
+          "gold_minus_other_mean_logprob": 0.018337658086114445,
+          "n": 96,
+          "rotation_accuracy": 0.2604166666666667,
+          "top_tie_rate": 0
+        }
+      },
+      "pooled": {
+        "0": {
+          "direct_accuracy": 0.28125,
+          "gold_minus_other_mean_logprob": 0.03057185232406476,
+          "n": 192,
+          "rotation_accuracy": 0.2864583333333333,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.2760416666666667,
+          "gold_minus_other_mean_logprob": 0.0355089186005014,
+          "n": 192,
+          "rotation_accuracy": 0.2864583333333333,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.2734375,
+          "gold_minus_other_mean_logprob": 0.045871378752917975,
+          "n": 192,
+          "rotation_accuracy": 0.3229166666666667,
+          "top_tie_rate": 0
+        },
+        "original": {
+          "direct_accuracy": 0.2526041666666667,
+          "gold_minus_other_mean_logprob": 0.018337658086114445,
+          "n": 96,
+          "rotation_accuracy": 0.2604166666666667,
+          "top_tie_rate": 0
+        }
+      },
+      "run-00": {
+        "0": {
+          "direct_accuracy": 0.234375,
+          "gold_minus_other_mean_logprob": -0.026530028620971514,
+          "n": 32,
+          "rotation_accuracy": 0.25,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.25,
+          "gold_minus_other_mean_logprob": -0.004882908781407853,
+          "n": 32,
+          "rotation_accuracy": 0.25,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.2734375,
+          "gold_minus_other_mean_logprob": 0.05159514572193603,
+          "n": 32,
+          "rotation_accuracy": 0.40625,
+          "top_tie_rate": 0
+        }
+      },
+      "run-01": {
+        "0": {
+          "direct_accuracy": 0.28125,
+          "gold_minus_other_mean_logprob": 0.0034179536161719724,
+          "n": 32,
+          "rotation_accuracy": 0.25,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.3046875,
+          "gold_minus_other_mean_logprob": 0.0462240800022858,
+          "n": 32,
+          "rotation_accuracy": 0.34375,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.234375,
+          "gold_minus_other_mean_logprob": 0.031575498215632526,
+          "n": 32,
+          "rotation_accuracy": 0.28125,
+          "top_tie_rate": 0
+        }
+      },
+      "run-02": {
+        "0": {
+          "direct_accuracy": 0.203125,
+          "gold_minus_other_mean_logprob": -0.039550655380324116,
+          "n": 32,
+          "rotation_accuracy": 0.21875,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.2890625,
+          "gold_minus_other_mean_logprob": 0.06119790336441768,
+          "n": 32,
+          "rotation_accuracy": 0.28125,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.296875,
+          "gold_minus_other_mean_logprob": 0.06835950760218332,
+          "n": 32,
+          "rotation_accuracy": 0.34375,
+          "top_tie_rate": 0
+        }
+      },
+      "run-03": {
+        "0": {
+          "direct_accuracy": 0.3046875,
+          "gold_minus_other_mean_logprob": 0.09472655075018604,
+          "n": 32,
+          "rotation_accuracy": 0.28125,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.2890625,
+          "gold_minus_other_mean_logprob": 0.054524770379593815,
+          "n": 32,
+          "rotation_accuracy": 0.3125,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.234375,
+          "gold_minus_other_mean_logprob": -0.017089751381468427,
+          "n": 32,
+          "rotation_accuracy": 0.21875,
+          "top_tie_rate": 0
+        }
+      },
+      "run-04": {
+        "0": {
+          "direct_accuracy": 0.34375,
+          "gold_minus_other_mean_logprob": 0.09098312852756155,
+          "n": 32,
+          "rotation_accuracy": 0.375,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.28125,
+          "gold_minus_other_mean_logprob": 0.029622380950023654,
+          "n": 32,
+          "rotation_accuracy": 0.25,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.3203125,
+          "gold_minus_other_mean_logprob": 0.09342445805739646,
+          "n": 32,
+          "rotation_accuracy": 0.375,
+          "top_tie_rate": 0
+        }
+      },
+      "run-05": {
+        "0": {
+          "direct_accuracy": 0.3203125,
+          "gold_minus_other_mean_logprob": 0.06038416505176464,
+          "n": 32,
+          "rotation_accuracy": 0.34375,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.2421875,
+          "gold_minus_other_mean_logprob": 0.0263672856880953,
+          "n": 32,
+          "rotation_accuracy": 0.28125,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.28125,
+          "gold_minus_other_mean_logprob": 0.04736341430182793,
+          "n": 32,
+          "rotation_accuracy": 0.3125,
+          "top_tie_rate": 0
+        }
+      }
+    }
+  },
+  "practice": {
+    "olmo": {
+      "pooled": {
+        "0": {
+          "direct_accuracy": 0.2513020833333333,
+          "gold_minus_other_mean_logprob": 0.0018717164259666559,
+          "n": 1152,
+          "rotation_accuracy": 0.2439236111111111,
+          "top_tie_rate": 0.001736111111111111
+        },
+        "16": {
+          "direct_accuracy": 0.2513020833333333,
+          "gold_minus_other_mean_logprob": 0.0015281347318273355,
+          "n": 1152,
+          "rotation_accuracy": 0.2543402777777778,
+          "top_tie_rate": 0.001736111111111111
+        },
+        "4": {
+          "direct_accuracy": 0.24869791666666666,
+          "gold_minus_other_mean_logprob": -0.00229669915396339,
+          "n": 1152,
+          "rotation_accuracy": 0.2309027777777778,
+          "top_tie_rate": 0.0026041666666666665
+        }
+      },
+      "run-00": {
+        "0": {
+          "direct_accuracy": 0.2513020833333333,
+          "gold_minus_other_mean_logprob": 0.001302044914976556,
+          "n": 576,
+          "rotation_accuracy": 0.2378472222222222,
+          "top_tie_rate": 0
+        },
+        "16": {
+          "direct_accuracy": 0.2521701388888889,
+          "gold_minus_other_mean_logprob": 0.004032821064763971,
+          "n": 576,
+          "rotation_accuracy": 0.2673611111111111,
+          "top_tie_rate": 0.003472222222222222
+        },
+        "4": {
+          "direct_accuracy": 0.24913194444444445,
+          "gold_minus_other_mean_logprob": -0.006257169842935939,
+          "n": 576,
+          "rotation_accuracy": 0.2065972222222222,
+          "top_tie_rate": 0.005208333333333333
+        }
+      },
+      "run-01": {
+        "0": {
+          "direct_accuracy": 0.2513020833333333,
+          "gold_minus_other_mean_logprob": 0.002441387936956756,
+          "n": 576,
+          "rotation_accuracy": 0.25,
+          "top_tie_rate": 0.003472222222222222
+        },
+        "16": {
+          "direct_accuracy": 0.2504340277777778,
+          "gold_minus_other_mean_logprob": -0.0009765516011093003,
+          "n": 576,
+          "rotation_accuracy": 0.24131944444444445,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.2482638888888889,
+          "gold_minus_other_mean_logprob": 0.0016637715350091584,
+          "n": 576,
+          "rotation_accuracy": 0.2552083333333333,
+          "top_tie_rate": 0
+        }
+      }
+    },
+    "qwen": {
+      "pooled": {
+        "0": {
+          "direct_accuracy": 0.24891493055555555,
+          "gold_minus_other_mean_logprob": 0.0002893516246033638,
+          "n": 1152,
+          "rotation_accuracy": 0.24891493055555555,
+          "top_tie_rate": 0.0078125
+        },
+        "16": {
+          "direct_accuracy": 0.2506510416666667,
+          "gold_minus_other_mean_logprob": 0.0003255183636263283,
+          "n": 1152,
+          "rotation_accuracy": 0.2634548611111111,
+          "top_tie_rate": 0.008680555555555556
+        },
+        "4": {
+          "direct_accuracy": 0.2508680555555556,
+          "gold_minus_other_mean_logprob": 0.000578694567514055,
+          "n": 1152,
+          "rotation_accuracy": 0.22786458333333334,
+          "top_tie_rate": 0.0078125
+        }
+      },
+      "run-00": {
+        "0": {
+          "direct_accuracy": 0.24696180555555555,
+          "gold_minus_other_mean_logprob": -0.00039785749077721124,
+          "n": 576,
+          "rotation_accuracy": 0.22786458333333334,
+          "top_tie_rate": 0.012152777777777778
+        },
+        "16": {
+          "direct_accuracy": 0.2508680555555556,
+          "gold_minus_other_mean_logprob": -1.8085011603145772e-05,
+          "n": 576,
+          "rotation_accuracy": 0.2647569444444444,
+          "top_tie_rate": 0.017361111111111112
+        },
+        "4": {
+          "direct_accuracy": 0.24913194444444445,
+          "gold_minus_other_mean_logprob": -0.00012659346714688336,
+          "n": 576,
+          "rotation_accuracy": 0.2300347222222222,
+          "top_tie_rate": 0.015625
+        }
+      },
+      "run-01": {
+        "0": {
+          "direct_accuracy": 0.2508680555555556,
+          "gold_minus_other_mean_logprob": 0.0009765607399839388,
+          "n": 576,
+          "rotation_accuracy": 0.2699652777777778,
+          "top_tie_rate": 0.003472222222222222
+        },
+        "16": {
+          "direct_accuracy": 0.2504340277777778,
+          "gold_minus_other_mean_logprob": 0.0006691217388558023,
+          "n": 576,
+          "rotation_accuracy": 0.2621527777777778,
+          "top_tie_rate": 0
+        },
+        "4": {
+          "direct_accuracy": 0.2526041666666667,
+          "gold_minus_other_mean_logprob": 0.0012839826021749934,
+          "n": 576,
+          "rotation_accuracy": 0.22569444444444445,
+          "top_tie_rate": 0
+        }
+      }
+    }
+  }
+}

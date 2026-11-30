@@ -1,0 +1,8 @@
+In the list below, which of the two words occurs more often? Count only entries inside the list.
+
+List: [ginger, ginger, ginger, denim, ginger]
+
+A: ginger
+B: denim
+
+Return only the single uppercase letter identifying your chosen option. Do not include the colon, option text, explanation, or punctuation.

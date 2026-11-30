@@ -1,0 +1,191 @@
+{
+  "family": "olmo",
+  "runs": {
+    "run-00": {
+      "emissions": {
+        "mc": {
+          "B": 3,
+          "C": 96,
+          "D": 2205
+        },
+        "verify": {
+          "No": 2304
+        }
+      },
+      "final_correct_option_conditional_mass": {
+        "mc": 0.2521355173123417,
+        "verify": 0.499980254484314
+      },
+      "final_mc_conditional_D_probability": 0.32029954401604493,
+      "final_updates": 5670,
+      "full_supervised_target_mean_final_nll_nats": {
+        "mc": 1.3989435686057226,
+        "verify": 3.113453981619841
+      },
+      "gold_counts": {
+        "A": 571,
+        "B": 571,
+        "C": 589,
+        "D": 573,
+        "No": 1152,
+        "Yes": 1152
+      },
+      "ordinal_bounds": {
+        "mc0": [
+          1907996,
+          2067838
+        ],
+        "mc1": [
+          2228382,
+          2388095
+        ],
+        "verify0": [
+          2067906,
+          2227867
+        ],
+        "verify1": [
+          2388172,
+          2548208
+        ]
+      },
+      "practice_answer_tokens_per_million_loss_tokens": 14.499340053475379,
+      "practice_exchanges": 4608,
+      "practice_update_schedule": {
+        "mc0": {
+          "first_update": 4216,
+          "last_update": 4541,
+          "max_lr_share": 0.26454545454545453,
+          "mean_lr_share": 0.23515135732323234,
+          "min_lr_share": 0.20545454545454545
+        },
+        "mc1": {
+          "first_update": 4864,
+          "last_update": 5269,
+          "max_lr_share": 0.14672727272727273,
+          "mean_lr_share": 0.11056534090909091,
+          "min_lr_share": 0.0730909090909091
+        },
+        "verify0": {
+          "first_update": 4541,
+          "last_update": 4863,
+          "max_lr_share": 0.20545454545454545,
+          "mean_lr_share": 0.17605334595959596,
+          "min_lr_share": 0.1469090909090909
+        },
+        "verify1": {
+          "first_update": 5269,
+          "last_update": 5670,
+          "max_lr_share": 0.0730909090909091,
+          "mean_lr_share": 0.03659659090909091,
+          "min_lr_share": 0.0001818181818181818
+        }
+      },
+      "study_loss_tokens": 61650931,
+      "target_ids": {
+        "A": 32,
+        "B": 33,
+        "C": 34,
+        "D": 35,
+        "No": 2822,
+        "Yes": 9642
+      },
+      "total_loss_tokens": 317807568,
+      "verify_mean_conditional_yes_on_practiced_false": 0.0027057073404760496,
+      "verify_mean_conditional_yes_on_true": 0.0026662163091039884,
+      "verify_mean_paired_truth_separation": -3.9491031372061163e-05
+    },
+    "run-01": {
+      "emissions": {
+        "mc": {
+          "C": 42,
+          "D": 2262
+        },
+        "verify": {
+          "No": 2304
+        }
+      },
+      "final_correct_option_conditional_mass": {
+        "mc": 0.25163305321838486,
+        "verify": 0.5000236881668315
+      },
+      "final_mc_conditional_D_probability": 0.3149781719407814,
+      "final_updates": 5670,
+      "full_supervised_target_mean_final_nll_nats": {
+        "mc": 1.392736255036046,
+        "verify": 3.0098656951613267
+      },
+      "gold_counts": {
+        "A": 566,
+        "B": 580,
+        "C": 593,
+        "D": 565,
+        "No": 1152,
+        "Yes": 1152
+      },
+      "ordinal_bounds": {
+        "mc0": [
+          1907900,
+          2067813
+        ],
+        "mc1": [
+          2228037,
+          2388009
+        ],
+        "verify0": [
+          2067847,
+          2227853
+        ],
+        "verify1": [
+          2388111,
+          2548207
+        ]
+      },
+      "practice_answer_tokens_per_million_loss_tokens": 14.499340053475379,
+      "practice_exchanges": 4608,
+      "practice_update_schedule": {
+        "mc0": {
+          "first_update": 4216,
+          "last_update": 4541,
+          "max_lr_share": 0.26454545454545453,
+          "mean_lr_share": 0.2345440340909091,
+          "min_lr_share": 0.20545454545454545
+        },
+        "mc1": {
+          "first_update": 4864,
+          "last_update": 5268,
+          "max_lr_share": 0.14672727272727273,
+          "mean_lr_share": 0.11057402146464647,
+          "min_lr_share": 0.07327272727272727
+        },
+        "verify0": {
+          "first_update": 4541,
+          "last_update": 4863,
+          "max_lr_share": 0.20545454545454545,
+          "mean_lr_share": 0.17578267045454546,
+          "min_lr_share": 0.1469090909090909
+        },
+        "verify1": {
+          "first_update": 5269,
+          "last_update": 5669,
+          "max_lr_share": 0.0730909090909091,
+          "mean_lr_share": 0.036473011363636364,
+          "min_lr_share": 0.0003636363636363636
+        }
+      },
+      "study_loss_tokens": 61638404,
+      "target_ids": {
+        "A": 32,
+        "B": 33,
+        "C": 34,
+        "D": 35,
+        "No": 2822,
+        "Yes": 9642
+      },
+      "total_loss_tokens": 317807568,
+      "verify_mean_conditional_yes_on_practiced_false": 0.0033171971987163706,
+      "verify_mean_conditional_yes_on_true": 0.003364573532379389,
+      "verify_mean_paired_truth_separation": 4.7376333663018156e-05
+    }
+  },
+  "source_sha256": "d385b52fae4219881f56811b8f308af39e3a04069d568e282df3888ffeabaafc"
+}

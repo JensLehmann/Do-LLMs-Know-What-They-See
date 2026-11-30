@@ -1,0 +1,63 @@
+{
+  "source_files": {
+    "controlled-32b-statistics.json": "85a853ce14dd1516dee95b4effc9eedbbe3ef75cb26ab9f5c7cd3f82a6590642",
+    "controlled-qwen-statistics.json": "e33eb35f9904925e55e6688df3d1b8ef55b6ebf926c7a198328f8fca47866830"
+  },
+  "rows": [
+    {
+      "metric": "plain_content",
+      "contrast": "F16_minus_F0",
+      "olmo": {
+        "estimate": 0.8269675925925926,
+        "centered_t_95": [
+          0.7859116600494425,
+          0.8680235251357427
+        ]
+      },
+      "qwen": {
+        "estimate": 0.6258680555555557,
+        "centered_t_95": [
+          0.5363017704354549,
+          0.7154343406756565
+        ]
+      }
+    },
+    {
+      "metric": "choice_strict",
+      "contrast": "F16_minus_F0",
+      "olmo": {
+        "estimate": 0.006365740740740744,
+        "centered_t_95": [
+          -0.03185483983492091,
+          0.044586321316402396
+        ]
+      },
+      "qwen": {
+        "estimate": 0.0014467592592592605,
+        "centered_t_95": [
+          -0.042412519155215135,
+          0.04530603767373365
+        ]
+      }
+    },
+    {
+      "metric": "familiarity_fact",
+      "contrast": "F16_minus_F4",
+      "olmo": {
+        "estimate": -0.00032864228850293446,
+        "centered_t_95": [
+          -0.003955587924626912,
+          0.0032983033476210433
+        ]
+      },
+      "qwen": {
+        "estimate": 0.0005396860831917086,
+        "centered_t_95": [
+          -0.0025019939636801466,
+          0.0035813661300635635
+        ]
+      }
+    }
+  ],
+  "interpretation": "Existing pointwise corrected-t intervals; no new statistical computation. Familiarity contrasts F16 minus F4; acquisition contrasts F16 minus F0."
+}

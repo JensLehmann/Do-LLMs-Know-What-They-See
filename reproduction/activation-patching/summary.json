@@ -1,0 +1,186 @@
+{
+  "sites": {
+    "prefill": "56/block/last",
+    "recall": "56/block/last"
+  },
+  "heldout": {
+    "prefill_rescue": {
+      "mean": 0.16348725725482735,
+      "conditional_interval": [
+        0.14212353802156738,
+        0.18670480223049202
+      ],
+      "units": 48
+    },
+    "prefill_matched_minus_unrelated": {
+      "mean": 0.026671144800881546,
+      "conditional_interval": [
+        0.0026549709003625675,
+        0.050787967645252736
+      ],
+      "units": 48
+    },
+    "identity_error": {
+      "mean": 0.0,
+      "conditional_interval": [
+        0.0,
+        0.0
+      ],
+      "units": 48
+    },
+    "recall_rescue_F16": {
+      "mean": 4.101261945926429,
+      "conditional_interval": [
+        3.233649752649217,
+        5.027252451195573
+      ],
+      "units": 48
+    },
+    "direct_familiarity_F16": {
+      "mean": 0.37796241013954085,
+      "conditional_interval": [
+        0.3552409115596674,
+        0.40038925868769487
+      ],
+      "units": 48
+    },
+    "direct_words_F16": {
+      "mean": 0.31636492108568026,
+      "conditional_interval": [
+        0.30757322238555723,
+        0.3254772404224571
+      ],
+      "units": 48
+    },
+    "recall_to_report_F16": {
+      "mean": 0.01612998085086777,
+      "conditional_interval": [
+        0.0038522847297523793,
+        0.02830092332775772
+      ],
+      "units": 48
+    },
+    "across_opposite_dose_F16": {
+      "mean": 0.004668117733672261,
+      "conditional_interval": [
+        -0.0004898493508032211,
+        0.010266049248942484
+      ],
+      "units": 48
+    },
+    "across_matched_dose_F16": {
+      "mean": -0.002022361227621635,
+      "conditional_interval": [
+        -0.0038950908153007426,
+        -9.042027328784394e-05
+      ],
+      "units": 48
+    },
+    "direct_familiarity_F0": {
+      "mean": 0.37928629061207175,
+      "conditional_interval": [
+        0.35701291464890045,
+        0.40176300769671797
+      ],
+      "units": 48
+    },
+    "direct_words_F0": {
+      "mean": 0.3216240637920504,
+      "conditional_interval": [
+        0.31214389639204115,
+        0.3309523678818927
+      ],
+      "units": 48
+    },
+    "recall_to_report_F0": {
+      "mean": 0.006752995535255953,
+      "conditional_interval": [
+        -0.004285486742931728,
+        0.017859448577473784
+      ],
+      "units": 48
+    },
+    "across_matched_dose_F0": {
+      "mean": -0.0004884908751895031,
+      "conditional_interval": [
+        -0.0023052479955367744,
+        0.0012819839544439054
+      ],
+      "units": 48
+    },
+    "across_opposite_dose_F0": {
+      "mean": -0.005941714082534115,
+      "conditional_interval": [
+        -0.011836525477701799,
+        -0.0005714052609012778
+      ],
+      "units": 48
+    },
+    "recall_to_report_interaction": {
+      "mean": 0.009376985315611819,
+      "conditional_interval": [
+        -0.00576676763236416,
+        0.024186587541013674
+      ],
+      "units": 48
+    },
+    "across_rescue": {
+      "mean": -0.005304915908103188,
+      "conditional_interval": [
+        -0.010857886859836678,
+        -0.00017225996319515736
+      ],
+      "units": 48
+    },
+    "across_control": {
+      "mean": 0.0007669351762160659,
+      "conditional_interval": [
+        -0.0006240711644447098,
+        0.002195563491356247
+      ],
+      "units": 48
+    },
+    "across_adjusted": {
+      "mean": -0.0060718510843192535,
+      "conditional_interval": [
+        -0.012087731118663214,
+        -0.0005721159444268189
+      ],
+      "units": 48
+    },
+    "original_prefill_rescue": {
+      "mean": 0.2468668781366432,
+      "conditional_interval": [
+        0.21192764875571204,
+        0.2839995412679855
+      ],
+      "units": 48
+    }
+  },
+  "per_run": {
+    "run-00": {
+      "prefill_rescue": 0.19042850115026036,
+      "recall_rescue_F16": 3.2840319042404493
+    },
+    "run-01": {
+      "prefill_rescue": 0.15743314397210875,
+      "recall_rescue_F16": 4.425758285557523
+    },
+    "run-02": {
+      "prefill_rescue": 0.14786967200537524,
+      "recall_rescue_F16": 3.7508732662810123
+    },
+    "run-03": {
+      "prefill_rescue": 0.15465067808205882,
+      "recall_rescue_F16": 4.725330152490642
+    },
+    "run-04": {
+      "prefill_rescue": 0.16575967582563558,
+      "recall_rescue_F16": 2.862163739775618
+    },
+    "run-05": {
+      "prefill_rescue": 0.16478187249352536,
+      "recall_rescue_F16": 5.4325120829744264
+    }
+  }
+}

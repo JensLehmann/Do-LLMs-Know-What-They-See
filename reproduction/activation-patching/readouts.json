@@ -1,0 +1,258 @@
+{
+ "bare/8/block/subject": {
+  "mean": 0.4270833333333333,
+  "conditional_interval": [
+   0.3020833333333333,
+   0.5520833333333334
+  ],
+  "units": 48
+ },
+ "bare/24/block/subject": {
+  "mean": 0.4375,
+  "conditional_interval": [
+   0.34375,
+   0.53125
+  ],
+  "units": 48
+ },
+ "bare/40/block/subject": {
+  "mean": 0.4583333333333333,
+  "conditional_interval": [
+   0.3541666666666667,
+   0.5729166666666666
+  ],
+  "units": 48
+ },
+ "bare/56/block/subject": {
+  "mean": 0.4375,
+  "conditional_interval": [
+   0.3333333333333333,
+   0.5416666666666666
+  ],
+  "units": 48
+ },
+ "bare/8/block/candidate": {
+  "mean": 0.46875,
+  "conditional_interval": [
+   0.34375,
+   0.59375
+  ],
+  "units": 48
+ },
+ "bare/24/block/candidate": {
+  "mean": 0.4895833333333333,
+  "conditional_interval": [
+   0.3958333333333333,
+   0.5833333333333334
+  ],
+  "units": 48
+ },
+ "bare/40/block/candidate": {
+  "mean": 0.4270833333333333,
+  "conditional_interval": [
+   0.3020833333333333,
+   0.5520833333333334
+  ],
+  "units": 48
+ },
+ "bare/56/block/candidate": {
+  "mean": 0.4166666666666667,
+  "conditional_interval": [
+   0.2916666666666667,
+   0.5416666666666666
+  ],
+  "units": 48
+ },
+ "bare/8/block/last": {
+  "mean": 0.5520833333333334,
+  "conditional_interval": [
+   0.46875,
+   0.6458333333333334
+  ],
+  "units": 48
+ },
+ "bare/24/block/last": {
+  "mean": 0.5833333333333334,
+  "conditional_interval": [
+   0.4895833333333333,
+   0.6875
+  ],
+  "units": 48
+ },
+ "bare/40/block/last": {
+  "mean": 0.5416666666666666,
+  "conditional_interval": [
+   0.4270833333333333,
+   0.65625
+  ],
+  "units": 48
+ },
+ "bare/56/block/last": {
+  "mean": 0.5416666666666666,
+  "conditional_interval": [
+   0.4270833333333333,
+   0.65625
+  ],
+  "units": 48
+ },
+ "fam/8/block/subject": {
+  "mean": 0.4270833333333333,
+  "conditional_interval": [
+   0.3020833333333333,
+   0.5520833333333334
+  ],
+  "units": 48
+ },
+ "fam/24/block/subject": {
+  "mean": 0.4895833333333333,
+  "conditional_interval": [
+   0.3854166666666667,
+   0.59375
+  ],
+  "units": 48
+ },
+ "fam/40/block/subject": {
+  "mean": 0.4895833333333333,
+  "conditional_interval": [
+   0.375,
+   0.6041666666666666
+  ],
+  "units": 48
+ },
+ "fam/56/block/subject": {
+  "mean": 0.46875,
+  "conditional_interval": [
+   0.3645833333333333,
+   0.5729166666666666
+  ],
+  "units": 48
+ },
+ "fam/8/block/candidate": {
+  "mean": 0.5,
+  "conditional_interval": [
+   0.375,
+   0.625
+  ],
+  "units": 48
+ },
+ "fam/24/block/candidate": {
+  "mean": 0.4166666666666667,
+  "conditional_interval": [
+   0.3229166666666667,
+   0.5104166666666666
+  ],
+  "units": 48
+ },
+ "fam/40/block/candidate": {
+  "mean": 0.4270833333333333,
+  "conditional_interval": [
+   0.3020833333333333,
+   0.5520833333333334
+  ],
+  "units": 48
+ },
+ "fam/56/block/candidate": {
+  "mean": 0.4270833333333333,
+  "conditional_interval": [
+   0.3125,
+   0.5520833333333334
+  ],
+  "units": 48
+ },
+ "fam/8/block/last": {
+  "mean": 0.4270833333333333,
+  "conditional_interval": [
+   0.3125,
+   0.5416666666666666
+  ],
+  "units": 48
+ },
+ "fam/24/block/last": {
+  "mean": 0.5104166666666666,
+  "conditional_interval": [
+   0.4270833333333333,
+   0.6041666666666666
+  ],
+  "units": 48
+ },
+ "fam/40/block/last": {
+  "mean": 0.4375,
+  "conditional_interval": [
+   0.34375,
+   0.53125
+  ],
+  "units": 48
+ },
+ "fam/56/block/last": {
+  "mean": 0.4270833333333333,
+  "conditional_interval": [
+   0.3333333333333333,
+   0.5104166666666666
+  ],
+  "units": 48
+ },
+ "Q/8/block/subject": {
+  "mean": 0.4270833333333333,
+  "conditional_interval": [
+   0.3020833333333333,
+   0.5520833333333334
+  ],
+  "units": 48
+ },
+ "Q/24/block/subject": {
+  "mean": 0.4479166666666667,
+  "conditional_interval": [
+   0.34375,
+   0.5520833333333334
+  ],
+  "units": 48
+ },
+ "Q/40/block/subject": {
+  "mean": 0.4479166666666667,
+  "conditional_interval": [
+   0.3229166666666667,
+   0.5729166666666666
+  ],
+  "units": 48
+ },
+ "Q/56/block/subject": {
+  "mean": 0.4375,
+  "conditional_interval": [
+   0.3229166666666667,
+   0.5520833333333334
+  ],
+  "units": 48
+ },
+ "Q/8/block/last": {
+  "mean": 0.4479166666666667,
+  "conditional_interval": [
+   0.34375,
+   0.5416666666666666
+  ],
+  "units": 48
+ },
+ "Q/24/block/last": {
+  "mean": 0.4479166666666667,
+  "conditional_interval": [
+   0.3645833333333333,
+   0.5208333333333334
+  ],
+  "units": 48
+ },
+ "Q/40/block/last": {
+  "mean": 0.4479166666666667,
+  "conditional_interval": [
+   0.3333333333333333,
+   0.5625
+  ],
+  "units": 48
+ },
+ "Q/56/block/last": {
+  "mean": 0.46875,
+  "conditional_interval": [
+   0.375,
+   0.5625
+  ],
+  "units": 48
+ }
+}

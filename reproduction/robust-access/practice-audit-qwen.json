@@ -1,0 +1,133 @@
+{
+  "family": "qwen",
+  "runs": {
+    "run-00": {
+      "emissions": {
+        "mc": {
+          "B": 37,
+          "C": 15,
+          "D": 2252
+        },
+        "verify": {
+          "No": 2304
+        }
+      },
+      "final_correct_option_conditional_mass": {
+        "mc": 0.2503479614929946,
+        "verify": 0.500037027573571
+      },
+      "final_mc_conditional_D_probability": 0.2989396834213213,
+      "final_updates": 5059,
+      "full_supervised_target_mean_final_nll_nats": {
+        "mc": 1.3978686043475237,
+        "verify": 2.197303090294655
+      },
+      "gold_counts": {
+        "A": 571,
+        "B": 571,
+        "C": 589,
+        "D": 573,
+        "No": 1152,
+        "Yes": 1152
+      },
+      "ordinal_bounds": {
+        "mc0": [
+          1907996,
+          2067838
+        ],
+        "mc1": [
+          2228382,
+          2388095
+        ],
+        "verify0": [
+          2067906,
+          2227867
+        ],
+        "verify1": [
+          2388172,
+          2548208
+        ]
+      },
+      "practice_answer_tokens_per_million_loss_tokens": 16.23899475519587,
+      "practice_exchanges": 4608,
+      "study_loss_tokens": 54828968,
+      "target_ids": {
+        "A": 32,
+        "B": 33,
+        "C": 34,
+        "D": 35,
+        "No": 2665,
+        "Yes": 9175
+      },
+      "total_loss_tokens": 283761407,
+      "verify_mean_conditional_yes_on_practiced_false": 0.012483491280749062,
+      "verify_mean_conditional_yes_on_true": 0.01255754642789106,
+      "verify_mean_paired_truth_separation": 7.405514714199829e-05
+    },
+    "run-01": {
+      "emissions": {
+        "mc": {
+          "A": 1,
+          "B": 1,
+          "C": 34,
+          "D": 2268
+        },
+        "verify": {
+          "No": 2304
+        }
+      },
+      "final_correct_option_conditional_mass": {
+        "mc": 0.2501339701597747,
+        "verify": 0.5000033791673443
+      },
+      "final_mc_conditional_D_probability": 0.2915572290019174,
+      "final_updates": 5059,
+      "full_supervised_target_mean_final_nll_nats": {
+        "mc": 1.3918200205080211,
+        "verify": 3.037024630245469
+      },
+      "gold_counts": {
+        "A": 566,
+        "B": 580,
+        "C": 593,
+        "D": 565,
+        "No": 1152,
+        "Yes": 1152
+      },
+      "ordinal_bounds": {
+        "mc0": [
+          1907900,
+          2067813
+        ],
+        "mc1": [
+          2228037,
+          2388009
+        ],
+        "verify0": [
+          2067847,
+          2227853
+        ],
+        "verify1": [
+          2388111,
+          2548207
+        ]
+      },
+      "practice_answer_tokens_per_million_loss_tokens": 16.23899475519587,
+      "practice_exchanges": 4608,
+      "study_loss_tokens": 54825456,
+      "target_ids": {
+        "A": 32,
+        "B": 33,
+        "C": 34,
+        "D": 35,
+        "No": 2665,
+        "Yes": 9175
+      },
+      "total_loss_tokens": 283761407,
+      "verify_mean_conditional_yes_on_practiced_false": 0.0023381741900270155,
+      "verify_mean_conditional_yes_on_true": 0.00234493252471552,
+      "verify_mean_paired_truth_separation": 6.7583346885042495e-06
+    }
+  },
+  "source_sha256": "05bc8ab051366a55a6a47038907c01f79ebfa8b01bddf106275266eda8638604"
+}

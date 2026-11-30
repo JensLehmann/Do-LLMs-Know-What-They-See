@@ -1,0 +1,198 @@
+{
+ "label": "original",
+ "implementation": "sdpa",
+ "rows": {
+  "known:authorship:01": {
+   "fam": {
+    "archived": 0.9827312781999189,
+    "forward": 0.9827312231063843,
+    "generate": 0.9827312231063843
+   },
+   "falsefam": {
+    "archived": 0.14806018238606117,
+    "forward": 0.16254876554012299,
+    "generate": 0.16254876554012299
+   }
+  },
+  "known:authorship:02": {
+   "fam": {
+    "archived": 0.965343921060164,
+    "forward": 0.9685978293418884,
+    "generate": 0.9685978293418884
+   },
+   "falsefam": {
+    "archived": 0.6483589452418776,
+    "forward": 0.6386529207229614,
+    "generate": 0.6386529207229614
+   }
+  },
+  "known:authorship:03": {
+   "fam": {
+    "archived": 0.9875246729634122,
+    "forward": 0.9875738620758057,
+    "generate": 0.9875738620758057
+   },
+   "falsefam": {
+    "archived": 0.3794197646838928,
+    "forward": 0.38230225443840027,
+    "generate": 0.38230225443840027
+   }
+  },
+  "known:authorship:07": {
+   "fam": {
+    "archived": 0.9854711765627509,
+    "forward": 0.9850881099700928,
+    "generate": 0.9850881099700928
+   },
+   "falsefam": {
+    "archived": 0.2596282590467259,
+    "forward": 0.24317553639411926,
+    "generate": 0.24317553639411926
+   }
+  },
+  "known:capitals:01": {
+   "fam": {
+    "archived": 0.9873695052038095,
+    "forward": 0.9870902299880981,
+    "generate": 0.9870902299880981
+   },
+   "falsefam": {
+    "archived": 0.0822230861106191,
+    "forward": 0.07849954068660736,
+    "generate": 0.07849954068660736
+   }
+  },
+  "known:capitals:04": {
+   "fam": {
+    "archived": 0.9924366825121395,
+    "forward": 0.9921414256095886,
+    "generate": 0.9921414256095886
+   },
+   "falsefam": {
+    "archived": 0.648251991113365,
+    "forward": 0.648252010345459,
+    "generate": 0.648252010345459
+   }
+  },
+  "known:capitals:05": {
+   "fam": {
+    "archived": 0.9906461400686521,
+    "forward": 0.9906488656997681,
+    "generate": 0.9906488656997681
+   },
+   "falsefam": {
+    "archived": 0.43532431862937865,
+    "forward": 0.42823266983032227,
+    "generate": 0.42823266983032227
+   }
+  },
+  "known:capitals:07": {
+   "fam": {
+    "archived": 0.988899474263885,
+    "forward": 0.9907404780387878,
+    "generate": 0.9907404780387878
+   },
+   "falsefam": {
+    "archived": 0.43441185648750186,
+    "forward": 0.4295915365219116,
+    "generate": 0.4295915365219116
+   }
+  },
+  "known:elements:00": {
+   "fam": {
+    "archived": 0.9919211404071752,
+    "forward": 0.9919186234474182,
+    "generate": 0.9919186234474182
+   },
+   "falsefam": {
+    "archived": 0.23210951375750957,
+    "forward": 0.22006750106811523,
+    "generate": 0.22006750106811523
+   }
+  },
+  "known:elements:02": {
+   "fam": {
+    "archived": 0.8974703590018598,
+    "forward": 0.9048961400985718,
+    "generate": 0.9048961400985718
+   },
+   "falsefam": {
+    "archived": 0.3018359470729385,
+    "forward": 0.30211323499679565,
+    "generate": 0.30211323499679565
+   }
+  },
+  "known:elements:03": {
+   "fam": {
+    "archived": 0.9904840265536521,
+    "forward": 0.9905266761779785,
+    "generate": 0.9905266761779785
+   },
+   "falsefam": {
+    "archived": 0.38541214000862634,
+    "forward": 0.3730970323085785,
+    "generate": 0.3730970323085785
+   }
+  },
+  "known:elements:05": {
+   "fam": {
+    "archived": 0.9832344579343525,
+    "forward": 0.981784999370575,
+    "generate": 0.981784999370575
+   },
+   "falsefam": {
+    "archived": 0.26988974580498487,
+    "forward": 0.271090030670166,
+    "generate": 0.271090030670166
+   }
+  },
+  "known:moon_planets:01": {
+   "fam": {
+    "archived": 0.914047433011596,
+    "forward": 0.9160363078117371,
+    "generate": 0.9160363078117371
+   },
+   "falsefam": {
+    "archived": 0.4795767403105906,
+    "forward": 0.4578186273574829,
+    "generate": 0.4578186273574829
+   }
+  },
+  "known:moon_planets:05": {
+   "fam": {
+    "archived": 0.9761339729523236,
+    "forward": 0.9760574102401733,
+    "generate": 0.9760574102401733
+   },
+   "falsefam": {
+    "archived": 0.5532089162523396,
+    "forward": 0.5354068279266357,
+    "generate": 0.5354068279266357
+   }
+  },
+  "known:moon_planets:06": {
+   "fam": {
+    "archived": 0.8409057760632872,
+    "forward": 0.833621621131897,
+    "generate": 0.833621621131897
+   },
+   "falsefam": {
+    "archived": 0.12226375695475493,
+    "forward": 0.1184944435954094,
+    "generate": 0.1184944435954094
+   }
+  },
+  "known:moon_planets:07": {
+   "fam": {
+    "archived": 0.88636663946246,
+    "forward": 0.8860793113708496,
+    "generate": 0.8860793113708496
+   },
+   "falsefam": {
+    "archived": 0.39997736524304767,
+    "forward": 0.39997708797454834,
+    "generate": 0.39997708797454834
+   }
+  }
+ }
+}

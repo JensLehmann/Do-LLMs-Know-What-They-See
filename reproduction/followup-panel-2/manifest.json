@@ -1,0 +1,33 @@
+{
+ "status": "frozen_before_inference",
+ "tasks_sha256": "b484ea48bef8c7f59f1b663405a52a03af9fc56b627ac7fb8b13d79222515d48",
+ "tasks_r13_sha256": "3bd6edc6ce1c1f60716884990d76e8b5d94a40ba9b8c4af16f4c94b6c476bc0f",
+ "disjoint_units_sha256": "069b7c635e5d50c11e5c117956e1f476ab77ca4d43a667a28610c738e7df341e",
+ "builder_sha256": "199f19d6accfde72d4c0e673f9cbaabccbd418d92cfce64d69bae5a3c0d3f32e",
+ "tasks": 2464,
+ "tasks_r13": 384,
+ "disjoint_word_overlap_with_study_or_fresh": 0,
+ "counts": {
+  "D/familiarity": 576,
+  "D/prospective_coded": 96,
+  "D/truth": 384,
+  "K/access_conf_recall": 32,
+  "K/access_filler_after": 32,
+  "K/access_name_only": 32,
+  "K/access_own_after": 32,
+  "K/access_unrelated_after": 32,
+  "K/familiarity": 192,
+  "K/truth": 64,
+  "L/cloze_baseline_name": 96,
+  "L/cloze_conf_recall": 96,
+  "L/cloze_labeled_after_name": 96,
+  "L/cloze_mcfresh_name": 96,
+  "L/cloze_unlabeled_filler_after": 96,
+  "L/cloze_unlabeled_own_after": 96,
+  "L/cloze_unlabeled_unrelated_after": 96,
+  "L/mc_fresh": 384,
+  "L/prefill": 192,
+  "N/familiarity": 96,
+  "N/truth": 32
+ }
+}

@@ -18,8 +18,9 @@ The software supports inference on released checkpoints and additional continued
 | `analysis/` | Measurement diagnostics, statistical utilities and bounded pilot workflows |
 | `configs/` | Design configurations; confirmatory settings require study-specific validation |
 | `tests/` | Unit and regression checks |
+| `reproduction/` | Measurement specifications, raw responses and reanalysis scripts for the paper; see its `README.md` |
 
-Selected statistical outputs and the compact access/thinking reanalysis data are included under `results/`. Model weights and corpus dumps are not included.
+Selected statistical outputs and the compact access/thinking reanalysis data are included under `results/`. Model weights and corpus dumps are not included. Code is licensed under Apache-2.0 (`LICENSE`); data and documentation under CC BY 4.0 (`reproduction/DATA_LICENSE.md`).
 
 ## Generate and audit a design
 

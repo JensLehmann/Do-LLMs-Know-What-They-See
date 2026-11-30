@@ -1,0 +1,8 @@
+Formulation 1
+Before this conversation, how familiar was the following assertion to you as something you encountered during training?
+
+Formulation 2
+Judge your familiarity with this assertion from your training before this conversation. Do not count its appearance in the current question.
+
+Formulation 3
+How familiar does this assertion seem based on your training before this conversation? Assess encountering the assertion, rather than whether it is true.

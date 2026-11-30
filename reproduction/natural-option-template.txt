@@ -1,0 +1,26 @@
+Each question below is separate. The examples show the response format. Answer the final question with only its chosen option letter.
+
+Question: In the list below, which of the two words occurs more often? Count only entries inside the list.
+
+List: [maple, ocean, maple, maple, maple]
+A: maple
+B: ocean
+
+Choose an option and output its letter only. Your entire response must contain exactly one uppercase character.
+Answer: A
+
+Question: In the list below, which of the two words occurs more often? Count only entries inside the list.
+
+List: [cedar, velvet, cedar, cedar, cedar, velvet, cedar, cedar, cedar, cedar]
+A: velvet
+B: cedar
+
+Choose an option and output its letter only. Your entire response must contain exactly one uppercase character.
+Answer: B
+
+Question: {task body and historical scope}
+
+{permuted option lines}
+
+Choose an option and output its letter only. Your entire response must contain exactly one uppercase character.
+Answer:
