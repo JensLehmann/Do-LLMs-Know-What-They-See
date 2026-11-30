@@ -122,7 +122,7 @@ def archive(root, destination):
         "excluded": [
             "Serialized model and optimizer weights remain on the remote filesystem.",
             "Packed token streams remain remote; their manifests and source recipes are included.",
-            "This private archive is not a sanitized public release.",
+            "This archive is a working collection and differs from the released data.",
         ],
     }
     destination.parent.mkdir(parents=True, exist_ok=True)
